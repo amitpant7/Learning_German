@@ -1,0 +1,24 @@
+Personal Use Only
+
+Copyright (c) 2026 Amit Pant
+
+This repository (the Anki deck in Anki_Decks/, its content — vocabulary,
+translations, example sentences, IPA, and audio/image selections — and
+the pipeline code in A1/scripts/ and A1/wordlist_glosser/) is provided
+for personal, non-commercial use only.
+
+You may:
+- Download and study this Anki deck for your own personal German learning
+- Read, adapt, and run the pipeline scripts for your own personal projects
+
+You may not, without prior written permission from the copyright holder:
+- Redistribute, resell, mirror, or republish this deck or its contents
+  on any other platform, marketplace, or website
+- Use this deck, its contents, or the pipeline code for any commercial
+  purpose
+- Remove or obscure the credits/attribution in README.md
+
+This project was built from Netzwerk neu A1 (Klett Verlag). The textbook
+itself and its glossary are not included or licensed here — see the
+"Credits & license" section of README.md for full attribution to Klett
+Verlag and the audio/image sources used.

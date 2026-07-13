@@ -14,7 +14,7 @@ It does **not** include the sibling `Suspended - German` deck (reserve vocabular
      "version": 6,
      "params": {
        "deck": "Learning German A1",
-       "path": "/absolute/path/to/A1/anki_decks/German_A1_Vocab.apkg",
+       "path": "/absolute/path/to/Anki_Decks/German_A1_Vocab.apkg",
        "includeSched": false
      }
    }'
@@ -25,7 +25,7 @@ It does **not** include the sibling `Suspended - German` deck (reserve vocabular
    ```python
    import zipfile, sqlite3, json, shutil, os
 
-   src = "/absolute/path/to/A1/anki_decks/German_A1_Vocab.apkg"
+   src = "/absolute/path/to/Anki_Decks/German_A1_Vocab.apkg"
    work = "/tmp/apkg_rename"
    shutil.rmtree(work, ignore_errors=True)
    os.makedirs(work)

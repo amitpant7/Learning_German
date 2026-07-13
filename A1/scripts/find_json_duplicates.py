@@ -3,9 +3,10 @@
 Find duplicate German words across all kapitel vocab.json files.
 
 Usage:
-    python3 scripts/find_json_duplicates.py [kapitel_N/vocab.json ...]
+    python3 scripts/find_json_duplicates.py [wordlist_glosser/kapitel_N/vocab.json ...]
 
-If no args given, scans all kapitel_*/vocab.json automatically.
+If no args given, scans all wordlist_glosser/kapitel_*/vocab.json automatically
+(run from A1/, the same place every other script here runs from).
 """
 
 import glob
@@ -52,9 +53,9 @@ def main():
     if len(sys.argv) > 1:
         files = sys.argv[1:]
     else:
-        files = sorted(glob.glob("kapitel_*/vocab.json"))
+        files = sorted(glob.glob("wordlist_glosser/kapitel_*/vocab.json"))
         if not files:
-            files = sorted(glob.glob("*/vocab.json"))
+            files = sorted(glob.glob("kapitel_*/vocab.json"))
 
     if not files:
         print("No vocab.json files found. Pass paths as arguments or run from project root.")

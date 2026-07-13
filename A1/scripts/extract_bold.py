@@ -116,7 +116,7 @@ def classify(pdf_path, start_page, end_page):
 
 def main():
     ap = argparse.ArgumentParser()
-    ap.add_argument("--pdf", default="../A1/A1_Glossar_Englisch.pdf")
+    ap.add_argument("--pdf", default="A1_Glossar_Englisch.pdf")
     ap.add_argument("--start-page", type=int, required=True, help="1-indexed PDF page")
     ap.add_argument("--end-page", type=int, required=True, help="1-indexed PDF page, inclusive")
     args = ap.parse_args()

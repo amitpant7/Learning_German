@@ -2,20 +2,20 @@
 
 A from-scratch Anki deck for **Netzwerk neu A1** (Klett Verlag), built chapter by chapter with vocabulary, grammar, real conversational phrases, and verb drills — enriched with audio, IPA, and images. Built and maintained with [Claude Code](https://claude.com/claude-code) as an AI authoring/tooling co-pilot, with a full human review pass on every chapter.
 
-This repo contains the exported deck (`A1/anki_decks/`) and, since I wanted this to be genuinely reusable rather than just a data dump, the entire pipeline that built it (`A1/wordlist_glosser/`) — the scripts, per-chapter data, and decisions behind every card.
+This repo contains the exported deck (`Anki_Decks/`) and, since I wanted this to be genuinely reusable rather than just a data dump, the entire pipeline that built it (`A1/scripts/` + `A1/wordlist_glosser/`) — the scripts, per-chapter data, and decisions behind every card.
 
 ---
 
 ## 1. Get the deck
 
-Download **[`A1/anki_decks/German_A1_Vocab.apkg`](A1/anki_decks/German_A1_Vocab.apkg)** — that's the only file you need.
+Download **[`Anki_Decks/German_A1_Vocab.apkg`](Anki_Decks/German_A1_Vocab.apkg)** — that's the only file you need.
 
 1. Open Anki → **File → Import…** → select `German_A1_Vocab.apkg`.
 2. Audio and images are bundled inside the package — nothing else to download or configure.
 3. It imports as a deck called **German A1 Vocab**, with subdecks per chapter (`Kapitel 1 - Vocabulary`, `Kapitel 1 - Grammar`, …), plus `Phrases` and `Verbformen`.
 4. It ships with no review history (a clean slate). [FSRS v6](https://github.com/open-spaced-repetition/fsrs4anki) is recommended for scheduling — Anki ≥ 23.10, enable it per-deck in Deck Options → Advanced.
 
-See [`A1/anki_decks/NOTES.md`](A1/anki_decks/NOTES.md) if you want to regenerate the export yourself from the pipeline.
+See [`Anki_Decks/NOTES.md`](Anki_Decks/NOTES.md) if you want to regenerate the export yourself from the pipeline.
 
 ---
 
@@ -104,7 +104,7 @@ Counts below are **words (vocabulary notes)**, not cards — every word generate
 **Grammar, for what it's worth:** the grammar cards are there as a reference and drill supplement alongside the vocabulary — nothing about the deck requires studying them in any particular order or method, use whatever sequence fits how you learn.
 
 **Built with an auditable pipeline, not hand-typed**
-- Every chapter went through a reproducible process: PDF glossary → word list → audio/IPA lookup → authored JSON → Anki notes → generated audio → sourced images (see `A1/wordlist_glosser/`)
+- Every chapter went through a reproducible process: PDF glossary → word list → audio/IPA lookup → authored JSON → Anki notes → generated audio → sourced images (see `A1/scripts/` + `A1/wordlist_glosser/`)
 - A duplicate-checker cross-references every new chapter's words against everything already in the deck before any card is created
 
 ---
@@ -113,14 +113,16 @@ Counts below are **words (vocabulary notes)**, not cards — every word generate
 
 ```
 German/
+├── Anki_Decks/                # The release: German_A1_Vocab.apkg, NOTES.md, AnkiWeb listing text
+│                               # (top-level, sibling of A1/ — a future A2/ deck's export lands here too)
 ├── A1/
-│   ├── anki_decks/            # The release: German_A1_Vocab.apkg + notes on what's inside
-│   ├── wordlist_glosser/      # The pipeline that built the deck
-│   │   ├── scripts/           # check_duplicates, lookup_audio, create_notes, generate_audio, extract_bold, ...
-│   │   ├── kapitel_3/ … kapitel_12/   # per-chapter words.txt / audio.json / vocab.json / grammar.json
-│   │   ├── phrases/           # phrases.json + note/audio generation scripts
-│   │   ├── verb_drills/       # verbs.json + note generation script
-│   │   └── word_maps/         # Wortnetz PDFs
+│   ├── scripts/                # ALL shared/reusable pipeline scripts: check_duplicates, lookup_audio,
+│   │                            # create_notes, generate_audio, extract_bold, create_verb_notes, ...
+│   ├── word_maps/               # Wortnetz PDFs
+│   ├── wordlist_glosser/        # Per-chapter pipeline data
+│   │   ├── kapitel_3/ … kapitel_12/   # words.txt / audio.json / vocab.json / grammar.json
+│   │   ├── phrases/             # phrases.json/.txt + its own create/generate-audio scripts
+│   │   └── verb_drills/         # verbs.json
 │   └── (the Klett Verlag glossary PDF and photographed textbook reference pages also live here,
 │        but are gitignored — not published, see §6 Credits & license)
 ├── CLAUDE.md                  # full build log / conventions (chapter-by-chapter dev notes)
@@ -133,7 +135,7 @@ German/
 
 You only need this section if you want to regenerate the deck or add a new chapter yourself — skip it if you just want to study (see §1).
 
-1. `cd A1/wordlist_glosser` — every relative path in `CLAUDE.md`'s workflow and the pipeline scripts is relative to this folder.
+1. `cd A1` — every relative path in `CLAUDE.md`'s workflow and the pipeline scripts (`scripts/...`, `wordlist_glosser/kapitel_N/...`) is relative to this folder.
 2. Requires [Anki](https://apps.ankiweb.net/) + the [AnkiConnect](https://ankiweb.net/shared/info/2055492159) add-on running locally (`localhost:8765`).
 3. Requires the source glossary PDF at `A1/A1_Glossar_Englisch.pdf` (not included — see §6); everything else needed is already in this repo.
 4. Follow the phase-by-phase workflow in `CLAUDE.md` ("Workflow for Each New Chapter") or invoke the `process-new-kapitel` Claude Code skill.
@@ -154,4 +156,4 @@ Built from **Netzwerk neu A1** (Klett Verlag, 2020) — the textbook and its glo
 | [Anki](https://apps.ankiweb.net/) / [AnkiConnect](https://ankiweb.net/shared/info/2055492159) | Platform and the API this pipeline is built on |
 | [Claude Code](https://claude.com/claude-code) (Anthropic) | AI-assisted content drafting and pipeline tooling, human-reviewed each chapter |
 
-No formal license is attached yet. The pipeline code in `A1/wordlist_glosser/scripts/` is free to reuse or adapt. If you reuse the deck itself, please keep credit to *Netzwerk neu A1* / Klett Verlag as the source material, alongside the audio/image sources above.
+**License: [Personal use only](LICENSE)** — free to download and study from, not for redistribution, resale, or commercial use. See [`LICENSE`](LICENSE) for the full terms.

@@ -7,7 +7,7 @@ Personal Anki deck for learning German from **Netzwerk neu A1** (Klett Verlag), 
 
 ## Repository Layout
 
-**Reorganized 2026-07-13** — everything except `CLAUDE.md`, `README.md`, and `.claude/` lives under `A1/` (so a future `A2/` can sit alongside it as its own self-contained course level):
+**Reorganized 2026-07-13** — everything except `CLAUDE.md`, `README.md`, and `.claude/` lives under `A1/` (so a future `A2/` can sit alongside it as its own self-contained course level), with the exported deck(s) in a shared top-level `Anki_Decks/`. Restructured again the same day (user-driven, via file manager) to pull the shared/reusable scripts and word-map outputs up out of `wordlist_glosser/` to sit directly under `A1/`, leaving `wordlist_glosser/` holding only the per-chapter data + the phrases/verb-drill JSON:
 
 ```
 German/
@@ -16,17 +16,20 @@ German/
 │   ├── A1_SD1_Wortliste_02.pdf                    (gitignored, Klett copyright)
 │   ├── NWneu_A1_UeB_K7-12_loesungen.pdf           (gitignored, Klett copyright)
 │   ├── article_forms.png, pronouns.png            (gitignored — photographed textbook reference pages)
-│   ├── learn-german.md, prepositions_guide.md, prompt.txt   (original guides, published)
-│   ├── wordlist_glosser/    # The extraction pipeline: PDF glossary → JSON → Anki notes
-│   │   ├── scripts/                     (shared across all chapters)
-│   │   ├── kapitel_3/ … kapitel_12/     (per-chapter words.txt/audio.json/vocab.json/grammar.json — K1/K2 predate this convention, no folders)
-│   │   └── phrases/, verb_drills/, word_maps/
-│   └── anki_decks/          # Exported .apkg + notes on what's in it (what gets published to GitHub)
+│   ├── learn-german.md, prepositions_guide.md     (original guides, published)
+│   ├── scripts/            # ALL shared/reusable pipeline scripts, incl. create_verb_notes.py (moved from verb_drills/)
+│   ├── word_maps/          # Wortnetz PDFs (moved from wordlist_glosser/word_maps)
+│   └── wordlist_glosser/   # Per-chapter pipeline data
+│       ├── kapitel_3/ … kapitel_12/     (words.txt/audio.json/vocab.json/grammar.json — K1/K2 predate this convention, no folders; one-off per-chapter helper scripts like build_vocab.py stay here too)
+│       ├── phrases/                     (phrases.json/.txt + its own create_phrase_notes.py / generate_phrase_audio.py — kept together since they're phrase-specific, not shared)
+│       └── verb_drills/                 (just verbs.json now)
+├── Anki_Decks/               # Exported .apkg(s) + notes on what's inside + AnkiWeb listing text
+│                             # (top-level, sibling of A1/ — a future A2/ deck's export lands here too)
 ├── CLAUDE.md, README.md
 └── .claude/
 ```
 
-**Path convention:** every relative path in this file (`scripts/...`, `kapitel_N/...`, `phrases/...`, `verb_drills/...`, `word_maps/...`) is relative to **`A1/wordlist_glosser/`**, not the project root — `cd A1/wordlist_glosser` before running any command below. The source PDF is referenced as `../A1_Glossar_Englisch.pdf` from there (see `extract_bold.py`'s `--pdf` default).
+**Path convention:** commands below assume **`cd A1`** first (not `A1/wordlist_glosser`). Scripts are `scripts/foo.py`; per-chapter data is `wordlist_glosser/kapitel_N/...`; the source PDF is `A1_Glossar_Englisch.pdf` directly (see `extract_bold.py`'s `--pdf` default — no `../` needed from `A1/`).
 
 **Anki deck naming:** the personal deck is `Learning German A1` (renamed from `Learning German` 2026-07-13, in prep for a future `Learning German A2`). K10–K12's subdeck names intentionally keep an underscore (`Kapitel_ 10`, `Kapitel_11`, `Kapitel_12`) unlike K1–9's `Kapitel N` — this is deliberate, confirmed by the user, not a typo; don't "fix" it. The GitHub-published `.apkg` export is titled **`German A1 Vocab`** internally (a separate, friendlier name chosen for the public release — the personal deck itself stays `Learning German A1`).
 
@@ -249,7 +252,7 @@ Accept the consequence: some images will be wrong-sense, cluttered, or otherwise
 
 ---
 
-## Scripts (`wordlist_glosser/scripts/`)
+## Scripts (`scripts/`, directly under `A1/` — run everything from `A1/` as cwd)
 
 | Script | Purpose |
 |--------|---------|
@@ -258,12 +261,12 @@ Accept the consequence: some images will be wrong-sense, cluttered, or otherwise
 | `lookup_ipa_wiktionary.py` | Fetch IPA from de.wiktionary.org (first `{{Lautschrift}}`); 429-backoff + 1s delay. Wiktionary rate-limits hard — prefer German 360 first, use this for gaps |
 | `create_notes.py` | Bulk-create notes from a Claude-produced JSON file. Always use this (or direct MCP calls with exact field names) — never hand-build field dicts, see K8 incident above |
 | `generate_audio.py` | Fill blank Audio fields: Wiktionary → edge-tts fallback. **LG-Vocab only** — its text extraction truncates at commas, never use it on phrases |
-| `phrases/create_phrase_notes.py` | Create LG-Phrase notes from `phrases/phrases.json`; regenerates `phrases/phrases.txt` |
-| `phrases/generate_phrase_audio.py` | Fill blank LG-Phrase Audio: German 360 exact phrase-filename match (real human) → edge-tts full sentence |
-| `verb_drills/create_verb_notes.py` | Create LG-VerbForm model + Verbformen deck + 26 drill notes from `verb_drills/verbs.json` |
-| `kapitel_10/fetch_candidates.py` | Fetch Openverse image candidates for a shortlist (copy into new chapter folders — used again for K11) |
-| `kapitel_5/build_vocab.py` | Authored content + audio.json + ipa.json → vocab.json; also emits `suspend_list.txt`. Re-run to regenerate |
-| `extract_bold.py` | **Use for every bold-only/bold-split chapter.** Extracts genuinely-bold glossary headwords via PyMuPDF font-weight data instead of eyeballing the rendered PDF — see K11 note above for why visual bold-reading is unreliable (stress-mark underlining looks like non-bold). `python3 scripts/extract_bold.py --start-page N --end-page M` |
+| `create_verb_notes.py` | Create LG-VerbForm model + Verbformen deck + 26 drill notes from `wordlist_glosser/verb_drills/verbs.json` |
+| `extract_bold.py` | **Use for every bold-only/bold-split chapter.** Extracts genuinely-bold glossary headwords via PyMuPDF font-weight data instead of eyeballing the rendered PDF — see K11 note above for why visual bold-reading is unreliable (stress-mark underlining looks like non-bold). `python3 scripts/extract_bold.py --start-page N --end-page M` (PDF default: `A1_Glossar_Englisch.pdf`, i.e. run from `A1/`) |
+| `wordlist_glosser/phrases/create_phrase_notes.py` | Create LG-Phrase notes from `phrases.json`; regenerates `phrases.txt` (kept alongside the phrases data, not in `scripts/`, since it's phrase-specific) |
+| `wordlist_glosser/phrases/generate_phrase_audio.py` | Fill blank LG-Phrase Audio: German 360 exact phrase-filename match (real human) → edge-tts full sentence |
+| `wordlist_glosser/kapitel_10/fetch_candidates.py` | Fetch Openverse image candidates for a shortlist (one-off per-chapter script, copied into new chapter folders as needed — used again for K11) |
+| `wordlist_glosser/kapitel_5/build_vocab.py` | Authored content + audio.json + ipa.json → vocab.json; also emits `suspend_list.txt`. Re-run to regenerate |
 
 Suspension of a subset is done post-creation via AnkiConnect `suspend` on cards matched by German field against a `suspend_list.txt`.
 
