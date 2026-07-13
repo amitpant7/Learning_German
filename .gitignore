@@ -2,7 +2,12 @@
 .env
 
 # Copyrighted Klett Verlag source material — not ours to redistribute
-A1/
+# (only these specific files; A1/wordlist_glosser and A1/anki_export ARE published)
+/A1/A1_Glossar_Englisch.pdf
+/A1/A1_SD1_Wortliste_02.pdf
+/A1/NWneu_A1_UeB_K7-12_loesungen.pdf
+/A1/article_forms.png
+/A1/pronouns.png
 
 # Local Claude Code settings (personal permissions, not shared config)
 .claude/settings.local.json

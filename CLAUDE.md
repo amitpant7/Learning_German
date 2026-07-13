@@ -7,34 +7,36 @@ Personal Anki deck for learning German from **Netzwerk neu A1** (Klett Verlag), 
 
 ## Repository Layout
 
-**Reorganized 2026-07-13** — everything now lives under two sibling top-level folders instead of loose in the project root:
+**Reorganized 2026-07-13** — everything except `CLAUDE.md`, `README.md`, and `.claude/` lives under `A1/` (so a future `A2/` can sit alongside it as its own self-contained course level):
 
 ```
 German/
-├── A1/                  # Course source material (Klett copyrighted — kept out of git, see .gitignore)
-│   ├── A1_Glossar_Englisch.pdf       (the Glossar this whole project is built from)
-│   ├── A1_SD1_Wortliste_02.pdf
-│   ├── NWneu_A1_UeB_K7-12_loesungen.pdf
-│   ├── learn-german.md, prepositions_guide.md, prompt.txt
-│   └── article_forms.png, pronouns.png   (photographed textbook reference pages)
-├── wordlist_glosser/    # The extraction pipeline: PDF glossary → JSON → Anki notes
-│   ├── scripts/                     (shared across all chapters)
-│   ├── kapitel_3/ … kapitel_12/     (per-chapter words.txt/audio.json/vocab.json/grammar.json — K1/K2 predate this convention, no folders)
-│   ├── phrases/, verb_drills/, word_maps/
-├── anki_export/         # Exported .apkg + the public-facing README (what gets published to GitHub)
+├── A1/                       # Everything for this course level
+│   ├── A1_Glossar_Englisch.pdf       (the Glossar this whole project is built from — gitignored, Klett copyright)
+│   ├── A1_SD1_Wortliste_02.pdf                    (gitignored, Klett copyright)
+│   ├── NWneu_A1_UeB_K7-12_loesungen.pdf           (gitignored, Klett copyright)
+│   ├── article_forms.png, pronouns.png            (gitignored — photographed textbook reference pages)
+│   ├── learn-german.md, prepositions_guide.md, prompt.txt   (original guides, published)
+│   ├── wordlist_glosser/    # The extraction pipeline: PDF glossary → JSON → Anki notes
+│   │   ├── scripts/                     (shared across all chapters)
+│   │   ├── kapitel_3/ … kapitel_12/     (per-chapter words.txt/audio.json/vocab.json/grammar.json — K1/K2 predate this convention, no folders)
+│   │   └── phrases/, verb_drills/, word_maps/
+│   └── anki_decks/          # Exported .apkg + notes on what's in it (what gets published to GitHub)
 ├── CLAUDE.md, README.md
 └── .claude/
 ```
 
-**Path convention:** every relative path in this file (`scripts/...`, `kapitel_N/...`, `phrases/...`, `verb_drills/...`, `word_maps/...`) is relative to **`wordlist_glosser/`**, not the project root — `cd wordlist_glosser` before running any command below. The source PDF is referenced as `../A1/A1_Glossar_Englisch.pdf` from there (see `extract_bold.py`'s `--pdf` default).
+**Path convention:** every relative path in this file (`scripts/...`, `kapitel_N/...`, `phrases/...`, `verb_drills/...`, `word_maps/...`) is relative to **`A1/wordlist_glosser/`**, not the project root — `cd A1/wordlist_glosser` before running any command below. The source PDF is referenced as `../A1_Glossar_Englisch.pdf` from there (see `extract_bold.py`'s `--pdf` default).
+
+**Anki deck naming:** the personal deck is `Learning German A1` (renamed from `Learning German` 2026-07-13, in prep for a future `Learning German A2`). K10–K12's subdeck names intentionally keep an underscore (`Kapitel_ 10`, `Kapitel_11`, `Kapitel_12`) unlike K1–9's `Kapitel N` — this is deliberate, confirmed by the user, not a typo; don't "fix" it. The GitHub-published `.apkg` export is titled **`German A1 Vocab`** internally (a separate, friendlier name chosen for the public release — the personal deck itself stays `Learning German A1`).
 
 ---
 
 ## Status Overview
 
-**Note (2026-07-09):** All deliberately-suspended cards (bold/non-bold split leftovers, plus K3/K4's not-yet-reviewed backlog) were moved out of `Learning German` into a separate top-level holding deck, `Suspended - German` (349 notes / 689 cards) — see [Suspended Cards Holding Deck](#suspended-cards-holding-deck). The table below shows what's now **active in Learning German only**; suspended counts moved with the cards. This pass also caught several stale numbers in the old table (live Anki state didn't match the docs) — figures below are verified against the collection, not carried over from memory.
+**Note (2026-07-09):** All deliberately-suspended cards (bold/non-bold split leftovers, plus K3/K4's not-yet-reviewed backlog) were moved out of `Learning German A1` into a separate top-level holding deck, `Suspended - German` (349 notes / 689 cards) — see [Suspended Cards Holding Deck](#suspended-cards-holding-deck). The table below shows what's now **active in Learning German A1 only**; suspended counts moved with the cards. This pass also caught several stale numbers in the old table (live Anki state didn't match the docs) — figures below are verified against the collection, not carried over from memory.
 
-| Kapitel | Theme | Vocab active (Learning German) | Grammar active (Learning German) | In `Suspended - German` | Scope model |
+| Kapitel | Theme | Vocab active (Learning German A1) | Grammar active (Learning German A1) | In `Suspended - German` | Scope model |
 |---|---|---|---|---|---|
 | 1 | Guten Tag! | 83 | 9 | 0 (5 leech cards remain suspended in-deck, not moved — see note) | all active |
 | 2 | Freunde, Kollegen und ich | 103 | 10 | 0 (11 leech cards remain suspended in-deck, not moved — see note) | all active |
@@ -62,7 +64,7 @@ K1 and K2 each have a handful of suspended cards (5 and 11 respectively) despite
 
 ### Suspended Cards Holding Deck
 
-On 2026-07-09, all cards suspended for deliberate scope reasons (bold/non-bold split leftovers in K5/K8/K9/K10, plus the not-yet-reviewed backlog in K3/K4) were moved from their chapter subdecks into a new top-level deck, `Suspended - German` (sibling of `Learning German`, not nested under it). 349 notes / 689 cards, verified all still suspended post-move (none accidentally activated). Leech-suspended cards in K1/K2 were deliberately excluded and left in their original chapter decks.
+On 2026-07-09, all cards suspended for deliberate scope reasons (bold/non-bold split leftovers in K5/K8/K9/K10, plus the not-yet-reviewed backlog in K3/K4) were moved from their chapter subdecks into a new top-level deck, `Suspended - German` (sibling of `Learning German A1`, not nested under it). 349 notes / 689 cards, verified all still suspended post-move (none accidentally activated). Leech-suspended cards in K1/K2 were deliberately excluded and left in their original chapter decks.
 
 **Why:** the user wanted deliberately-deprioritized vocab out of the main deck's card counts/browsing view without losing the scheduling history or the ability to bring individual chapters back.
 
@@ -81,7 +83,7 @@ On 2026-07-09, all cards suspended for deliberate scope reasons (bold/non-bold s
 - **K9 spillover (found 2026-07-06)**: K9's glossary spills onto PDF p. 38 before the Kapitel 10 header — the original K9 session (pp. 35–37) missed 8 words. 5 added to the K9 decks (`kapitel_9/spillover_vocab.json`): zufrieden, zurzeit, Heft active; WG, Wohn-Situation suspended. Skipped as meta: Textbaustein, Gefallen, Missfallen. **Lesson: chapter glossaries don't respect page boundaries — always read one page past the next Kapitel header.**
 - **K10**: the **Perfekt chapter** — grammar is 9 cards centered on past tense (Partizip II regular/irregular, haben/sein auxiliary, separable/inseparable ge-, war/hatte, Satzklammer, "ago" with vor/her, durch+Akk). Skipped 11 dupes (geben, Punkt, haben, laufen, leer, mal, sein, nehmen, freundlich, wirklich, verbinden — glossary re-lists them with Perfekt examples) + 5 exercise/meta terms (Kursstatistik, Unicafé, Ortsveränderung, vorspielen, wie bitte — the last covered by the Phrases deck). 8 m/f pairs combined (Künstler(in), Professor(in), Sekretär(in), …). Audio: 19 German 360 + 67 edge-tts (Wiktionary 0, rate-limited again). Images: 11 of 17 shortlisted (~13% of chapter, abstract jobs/study theme; skipped Kaufhaus, Werkstatt, Weihnachtsmarkt, Händler, Professor, Heft after 2 bad candidates each — see `kapitel_10/image_words.json`).
 - **K11**: the **clothing/shopping chapter** ("Die Jacke gefällt mir!"). **Bold-detection incident**: a first pass visually eyeballed the PDF and mistook the glossary's per-word stress-mark underlining (rendered in a lighter font on nearly every headword) for a signal that most words weren't bold — this produced a 32-word list with **zero clothing nouns** (Jacke, Hemd, Hose, Rock, Kleid, Mantel, Schuh, Stiefel, Tasche, etc. all wrongly excluded) from a chapter about clothes. Caught before notes were created; re-extracted bold spans programmatically via PyMuPDF font-weight data (`scripts/extract_bold.py`, new — see Scripts table) and cross-validated against K6's already-known 66-word list before trusting it. Correct list: 62 words (vs. K6's 66 — right order of magnitude). Guardrail added to the `process-new-kapitel` skill Phase 1: always extract bold programmatically for bold-only/split chapters, never eyeball the rendered PDF. 8 genuine dupes skipped (weit, gleich, also, Uhr, Tafel, öffnen, schließen, einfach — same sense in K3/K4/K7/K8/K9). Known gap: **weit** (K9, glossed "far") isn't re-taught here with its clothing sense ("loose/baggy", contrasting with K11's `eng` "tight") — noted in `eng`'s Pronunciation_Tip rather than editing the K9 note. Grammar: 2 cards — dative verbs (gefallen/passen/stehen + Dat., "Die Jacke gefällt mir") and welcher/dieser as der-words (declines like K7's article table, now including Dativ). Audio: 31 German 360 + 31 edge-tts (Wiktionary 0, rate-limited again). Images: 13 of 28 shortlisted (~46%) — Openverse had an unusually low hit rate for clothing/stationery product shots (cluttered amateur photos, wrong sense, watermarks); Wikimedia Commons was the more productive source (10 of 13 accepts) — noted in the skill as a first-class fallback, not last-resort. Skipped after real attempts on both sources (not lack of effort): Rock, T-Shirt, Anzug, Kleid, Bluse, Jeans, Mütze, Zeitschrift, Schild, Laden, fernsehen, CD, Papier, geschlossen (this last had a clean candidate but with readable English "Closed" text on the sign itself — rejected per the no-English-text rule). `die Kosmetik (Sg.)` simplified from the glossary's unusual `-a` plural notation. Skipped as book's own passive/non-bold vocab (not an extraction miss): Hut, Schal, Sweatshirt, Tuch, Klamotten, and the Kaufhaus department-category nouns (Damenmode, Herrenmode, Sportkleidung, etc.).
-- **K12**: the final chapter in this Glossar — **"Ab in den Urlaub!"** (travel/holidays), pp. 45–48. Bold-only scope (K6/K11 model). **`extract_bold.py` had two real bugs, now fixed** (script itself, not the PDF — see its updated docstring): (1) the glossary's underlined stress-vowel is drawn as vector art with no text-layer glyph at all, so PyMuPDF's text extraction silently dropped that one letter from nearly every headword ("ab"→"b", "Campingurlaub"→"C"+"mpingurlaub"); (2) the left-margin subsection number (e.g. "1b", "3a") is rendered in the same bold font as real bold headwords, just a different color, and the old per-line grouping sometimes merged that marker into an actually-non-bold headword's row, flagging it bold by mistake. Fixed by excluding the marker column (x0<100) from bold detection and re-clustering spans by y-coordinate so a row split by the vector-drawn vowel is treated as one row again. Validated against the rendered PDF (correctly recovers **Süden** as bold — missed in an early manual pass this session — and correctly leaves **Badeanzug** non-bold, which the old script had flagged bold via marker-bleed) and cross-checked against K11's page range: 70 bold rows − 8 already-documented dupes = 62, exactly matching K11's shipped vocab.json, so **no retroactive fix was needed there**. 90 bold rows found for K12 (89 unique headwords — „Karte" is bold twice, for two different senses, see below); 82 new notes created after dedup. Of 8 words `check_duplicates.py` flagged as already in the deck, 7 were genuine dupes and skipped after inspecting the existing note: Reiseführer (K1, person/tour-guide sense — close enough to this chapter's book sense to skip), Anmeldung (K6, same "registration" sense), so (K3, same discourse-particle sense), nehmen (K4, same "to take"), etwas (K4, same "a little"), Mann (K4 noun sense; this chapter's colloquial exclamation "Mann, bin ich froh!" was left out of Vocab as a good future Phrases-deck candidate, not added there this session), Angebot (K10, same "offer" sense). The 8th, Karte (K5, "card" sense), was NOT skipped — K12 glosses it a second time as "map", a genuinely distinct, essential A1 sense with no plural-based disambiguator available (unlike K7's Bank/Banken vs. Bank/Bänke split), so one new note was added for the map sense only; the payment-card usage in this chapter's own example text was left uncaptured, covered by the existing K5 note. Grammar: 5 cards — separable travel verbs + sein-Perfekt (einsteigen/umsteigen/aussteigen/abfahren/zurückfahren), denn vs. weil word order, cardinal directions with im, weather with impersonal es, erst vs. schon temporal contrast. Audio: 39 German 360 + 43 edge-tts (Wiktionary 0, rate-limited again — same pattern every chapter since K5). Images: 16 of 38 shortlisted (~19% of chapter, ~42% of shortlist) — **sourcing policy changed mid-chapter (2026-07-13)**: a background agent doing the old view-and-reject QA flow (up to 2 Openverse + 2 Wikimedia candidates per word, each viewed with vision) had cleared only ~10 of 38 words after generating ~19MB of transcript, almost entirely re-sent image bytes — user had it stopped over cost/time and directed a permanent process change (see "Sourcing" under Visual Memory below): no more vision QA per candidate, take the top Openverse result and use it directly. For K12 specifically, the user also said not to download anything further mid-chapter, so the 16 words already downloaded before the cutoff (Gepäck, Geschirr, Seife, Zelt, Doppelzimmer, Einzelzimmer, Bahnsteig, Gleis, Flughafen, Flug, Abfahrt, Ankunft, Haltestelle, Platz, Postkarte, Zoo) were attached as-is, unverified, and the remaining 22 shortlisted words (einsteigen, aussteigen, Ausweis, Pass, Sehenswürdigkeit, Berg, Dorf, Insel, Landschaft, Strand, Karte, sonnig, bewölkt, windig, schneien, Wolke, Schnee, Himmelsrichtung, Norden, Osten, Süden, Westen) got none — optional to revisit under the new lighter-touch policy. **Data-quality note**: live Anki has a stray naming inconsistency on K10/K11 decks (`Kapitel_ 10 - Grammar`, `Kapitel_11 - Vocabulary` — underscores that don't match this doc's documented `Kapitel N - X` convention or K1–9's actual decks); K12 was created following the documented convention, not the K10/K11 typo. Not fixed retroactively — would need a deck rename + confirm no scheduling data is disturbed.
+- **K12**: the final chapter in this Glossar — **"Ab in den Urlaub!"** (travel/holidays), pp. 45–48. Bold-only scope (K6/K11 model). **`extract_bold.py` had two real bugs, now fixed** (script itself, not the PDF — see its updated docstring): (1) the glossary's underlined stress-vowel is drawn as vector art with no text-layer glyph at all, so PyMuPDF's text extraction silently dropped that one letter from nearly every headword ("ab"→"b", "Campingurlaub"→"C"+"mpingurlaub"); (2) the left-margin subsection number (e.g. "1b", "3a") is rendered in the same bold font as real bold headwords, just a different color, and the old per-line grouping sometimes merged that marker into an actually-non-bold headword's row, flagging it bold by mistake. Fixed by excluding the marker column (x0<100) from bold detection and re-clustering spans by y-coordinate so a row split by the vector-drawn vowel is treated as one row again. Validated against the rendered PDF (correctly recovers **Süden** as bold — missed in an early manual pass this session — and correctly leaves **Badeanzug** non-bold, which the old script had flagged bold via marker-bleed) and cross-checked against K11's page range: 70 bold rows − 8 already-documented dupes = 62, exactly matching K11's shipped vocab.json, so **no retroactive fix was needed there**. 90 bold rows found for K12 (89 unique headwords — „Karte" is bold twice, for two different senses, see below); 82 new notes created after dedup. Of 8 words `check_duplicates.py` flagged as already in the deck, 7 were genuine dupes and skipped after inspecting the existing note: Reiseführer (K1, person/tour-guide sense — close enough to this chapter's book sense to skip), Anmeldung (K6, same "registration" sense), so (K3, same discourse-particle sense), nehmen (K4, same "to take"), etwas (K4, same "a little"), Mann (K4 noun sense; this chapter's colloquial exclamation "Mann, bin ich froh!" was left out of Vocab as a good future Phrases-deck candidate, not added there this session), Angebot (K10, same "offer" sense). The 8th, Karte (K5, "card" sense), was NOT skipped — K12 glosses it a second time as "map", a genuinely distinct, essential A1 sense with no plural-based disambiguator available (unlike K7's Bank/Banken vs. Bank/Bänke split), so one new note was added for the map sense only; the payment-card usage in this chapter's own example text was left uncaptured, covered by the existing K5 note. Grammar: 5 cards — separable travel verbs + sein-Perfekt (einsteigen/umsteigen/aussteigen/abfahren/zurückfahren), denn vs. weil word order, cardinal directions with im, weather with impersonal es, erst vs. schon temporal contrast. Audio: 39 German 360 + 43 edge-tts (Wiktionary 0, rate-limited again — same pattern every chapter since K5). Images: 16 of 38 shortlisted (~19% of chapter, ~42% of shortlist) — **sourcing policy changed mid-chapter (2026-07-13)**: a background agent doing the old view-and-reject QA flow (up to 2 Openverse + 2 Wikimedia candidates per word, each viewed with vision) had cleared only ~10 of 38 words after generating ~19MB of transcript, almost entirely re-sent image bytes — user had it stopped over cost/time and directed a permanent process change (see "Sourcing" under Visual Memory below): no more vision QA per candidate, take the top Openverse result and use it directly. For K12 specifically, the user also said not to download anything further mid-chapter, so the 16 words already downloaded before the cutoff (Gepäck, Geschirr, Seife, Zelt, Doppelzimmer, Einzelzimmer, Bahnsteig, Gleis, Flughafen, Flug, Abfahrt, Ankunft, Haltestelle, Platz, Postkarte, Zoo) were attached as-is, unverified, and the remaining 22 shortlisted words (einsteigen, aussteigen, Ausweis, Pass, Sehenswürdigkeit, Berg, Dorf, Insel, Landschaft, Strand, Karte, sonnig, bewölkt, windig, schneien, Wolke, Schnee, Himmelsrichtung, Norden, Osten, Süden, Westen) got none — optional to revisit under the new lighter-touch policy. **Naming note**: live Anki decks for K10–12 use `Kapitel_ 10 - Grammar`, `Kapitel_11 - Vocabulary`, `Kapitel_12 - Vocabulary`, etc. (underscores, unlike K1–9's `Kapitel N - X`). A 2026-07-13 pass briefly "corrected" this to match K1–9 during the `Learning German A1` → `Learning German A1 A1` rename, but the user confirmed the underscore form is **intentional, not a typo** — reverted back. Leave K10–12 as-is; don't re-"fix" this again.
 
 ### Cross-Topic Consolidation Cards
 Personal pronouns and possessive/article declension were originally taught piecemeal — one case per chapter (K1 nominative, K6 accusative, K7 dative for pronouns; K5 only partially for possessives), so reviewing them meant jumping between chapters to see the full pattern. Fixed 2026-07-06:
@@ -97,7 +99,7 @@ Personal pronouns and possessive/article declension were originally taught piece
 ## Deck Structure
 
 ```
-Learning German
+Learning German A1
 ├── Kapitel 1 - Vocabulary   (LG-Vocab note type)
 ├── Kapitel 1 - Grammar      (LG-Grammar note type)
 ├── Kapitel 2 - Vocabulary
@@ -105,7 +107,7 @@ Learning German
 ...
 └── Phrases                  (LG-Phrase note type, cross-chapter)
 
-Suspended - German            (flat, sibling of Learning German — holding deck for deliberately-suspended cards, see Status Overview)
+Suspended - German            (flat, sibling of Learning German A1 — holding deck for deliberately-suspended cards, see Status Overview)
 ```
 
 > Anki supports max 2 levels of nesting (parent::child). No 3-level nesting.
@@ -134,7 +136,7 @@ Suspended - German            (flat, sibling of Learning German — holding deck
 ### LG-Phrase (6 fields, 2 cards: English→German production, Listening)
 `German`, `English`, `Literal`, `Context`, `Audio`, `Source`
 
-- Lives only in `Learning German::Phrases` (76 notes, all active, added 2026-07-06). Topic grouping is via **tags**, not sub-decks: `classroom`, `social`, `introduction`, `restaurant`, `shopping`, `directions`, `phone`, `health`, `smalltalk` (+ shared `phrase` tag).
+- Lives only in `Learning German A1::Phrases` (76 notes, all active, added 2026-07-06). Topic grouping is via **tags**, not sub-decks: `classroom`, `social`, `introduction`, `restaurant`, `shopping`, `directions`, `phone`, `health`, `smalltalk` (+ shared `phrase` tag).
 - **Listening card front is `{{#Audio}}`-conditional** — the card only exists once Audio is filled.
 - Placeholder phrases are stored **concrete** („Ich komme aus Indien.“ not „Ich komme aus …“) so the audio and listening card work; the reusable pattern goes in `Context`.
 - `Literal` = word-for-word gloss, filled only where the literal reading is surprising („Freut mich!“ = "Pleases me!").
@@ -178,7 +180,7 @@ python3 scripts/create_notes.py kapitel_N_grammar.json
 
 **Phase 5 – Generate Audio**
 ```
-python3 scripts/generate_audio.py --deck "Learning German::Kapitel N - Vocabulary"
+python3 scripts/generate_audio.py --deck "Learning German A1::Kapitel N - Vocabulary"
 ```
 Fills blank Audio fields — Wiktionary (real human .ogg) first, then edge-tts.
 
@@ -224,8 +226,8 @@ Accept the consequence: some images will be wrong-sense, cluttered, or otherwise
 - **Cross-topic grammar gets one consolidation card, not one-per-case** — see [Cross-Topic Consolidation Cards](#cross-topic-consolidation-cards).
 - **Word maps (Wortnetz) are documents, not cards** — PDFs in `word_maps/`, regenerated per chapter batch. User explicitly declined card versions (2026-07-06). Built as HTML (source kept in `word_maps/`) → rendered with `google-chrome --headless --print-to-pdf`. Existing: K4–7, K8–10.
 - **Phrases: one subdeck + topic tags, no per-topic decks** — E→G production card + audio-front Listening card; no G→E card (recognition is free once you can produce).
-- **FSRS v6 scheduler**, single "Default" preset shared by all decks (only Learning German is actually studied). Params optimized 2026-07-06 against 2,220 reviews — re-optimize every few months via `optimize_fsrs_params`.
-- **Deliberately-suspended cards live in a separate `Suspended - German` deck, not buried in chapter subdecks** (2026-07-09) — keeps `Learning German`'s card counts/browsing reflective of what's actually being studied. Leech-suspended cards (K1/K2) stay in place since they're not a deliberate scope choice. See [Suspended Cards Holding Deck](#suspended-cards-holding-deck).
+- **FSRS v6 scheduler**, single "Default" preset shared by all decks (only Learning German A1 is actually studied). Params optimized 2026-07-06 against 2,220 reviews — re-optimize every few months via `optimize_fsrs_params`.
+- **Deliberately-suspended cards live in a separate `Suspended - German` deck, not buried in chapter subdecks** (2026-07-09) — keeps `Learning German A1`'s card counts/browsing reflective of what's actually being studied. Leech-suspended cards (K1/K2) stay in place since they're not a deliberate scope choice. See [Suspended Cards Holding Deck](#suspended-cards-holding-deck).
 
 ---
 
@@ -269,7 +271,7 @@ Suspension of a subset is done post-creation via AnkiConnect `suspend` on cards 
 
 ## Next Steps
 - [x] Kapitel 12 (PDF pp. 45+) — "Ab in den Urlaub!" (travel/holidays) — done 2026-07-13, see Status Overview + Chapter notes
-- [x] Verb drills — run 2026-07-13 now that Anki was open: 25 notes (a→ä, e→i, e→ie, sein/haben/wissen, 6 modals), new LG-VerbForm model + `Learning German::Verbformen` deck, all created successfully
+- [x] Verb drills — run 2026-07-13 now that Anki was open: 25 notes (a→ä, e→i, e→ie, sein/haben/wissen, 6 modals), new LG-VerbForm model + `Learning German A1::Verbformen` deck, all created successfully
 - [ ] Re-run FSRS optimization every few months (last: 2026-07-06) — now overdue given K12 + verb drills added ~194 new cards
 - [ ] Confirm K9's vocab scope choice (bold/non-bold split) with the user — applied by default when the confirmation question went unanswered; revisit if a different scope was actually wanted
 - [ ] Start K3 and K4 for real when ready: their suspended backlog (K3: 41 vocab + 4 grammar; K4: 53 vocab + 4 grammar) now lives in `Suspended - German` — move those cards back to the original chapter subdecks (`card_management` `change_deck`, filter by `Kapitel3`/`Kapitel4` tag) then `unsuspend`, rather than just unsuspending in place
@@ -277,6 +279,5 @@ Suspension of a subset is done post-creation via AnkiConnect `suspend` on cards 
 - [ ] Optional: revisit K8 body-part images that got skipped (Bein, Finger, Fuß, Hand, Mund, Nase, Kopf, Ohr, Haar, Zahn, Rücken) with a different image source (Pixabay/Wikimedia direct search)
 - [ ] Optional: revisit K9 images that got skipped (Balkon, Fernseher, Lampe, Schrank, Toilette, umziehen, Regal, Schreibtisch, Spülmaschine, Waschmaschine, Fachwerkhaus, Loft, Altbauwohnung, Garten, Kiste, unterschreiben, dunkel)
 - [ ] Optional: revisit K11 images that got skipped (Rock, T-Shirt, Anzug, Kleid, Bluse, Jeans, Mütze, Zeitschrift, Schild, Laden, fernsehen, CD, Papier, geschlossen) — Openverse + Wikimedia both tried, 14 words never found a clean single-subject candidate
-- [ ] Optional: fix the stray K10/K11 deck-naming inconsistency (`Kapitel_ 10`, `Kapitel_11` vs. the documented `Kapitel N` convention) — needs a deck rename in Anki, confirm scheduling data survives
 - [ ] Optional: add "Mann, bin ich froh!" (K12) to the Phrases deck as a colloquial exclamation — skipped as a Vocab dupe this session, flagged as a good Phrases candidate but not built
 - [ ] This was the last chapter in `A1_Glossar_Englisch.pdf` (Kapitel 1–12) — confirm with the user whether a Kapitel 13+ source exists before assuming the book continues

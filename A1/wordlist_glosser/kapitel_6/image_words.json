@@ -1,0 +1,129 @@
+{
+  "_comment": "K6 image-essential shortlist — 23 words (35%, the C>=2 cliff). German field -> {query (German sense), note}. Chosen image URL+license added after curation.",
+  "deck": "Learning German A1::Kapitel 6 - Vocabulary",
+  "words": {
+    "der Regen, -": {
+      "query": "heavy rain falling drops weather",
+      "rank": 1
+    },
+    "die Nacht, \"-e": {
+      "query": "night sky city lights dark",
+      "rank": 2
+    },
+    "das Geschenk, -e": {
+      "query": "wrapped gift box ribbon present",
+      "rank": 3
+    },
+    "das Eis (Sg.)": {
+      "query": "ice cream cone scoop",
+      "rank": 4
+    },
+    "die Speisekarte, -n": {
+      "query": "restaurant paper menu card",
+      "rank": 5
+    },
+    "der Ski, -": {
+      "query": "alpine skis snow skiing",
+      "rank": 6
+    },
+    "die Bank, \"-e": {
+      "query": "empty wooden park bench",
+      "rank": 7,
+      "note": "bench NOT money bank"
+    },
+    "warm": {
+      "query": "warm sunny summer sunshine",
+      "rank": 8,
+      "pair": "kalt"
+    },
+    "kalt": {
+      "query": "cold snow ice frost freezing",
+      "rank": 9,
+      "pair": "warm"
+    },
+    "voll": {
+      "query": "crowded packed full bar people",
+      "rank": 10
+    },
+    "laufen": {
+      "query": "person running jogging outdoors",
+      "rank": 11
+    },
+    "feiern": {
+      "query": "people celebrating party cheering",
+      "rank": 12
+    },
+    "draußen": {
+      "query": "people sitting outdoors outside cafe",
+      "rank": 13
+    },
+    "bestellen": {
+      "query": "waiter taking order restaurant table",
+      "rank": 14
+    },
+    "anrufen": {
+      "query": "person talking on mobile phone call",
+      "rank": 15
+    },
+    "das Datum, Daten": {
+      "query": "wall calendar date page",
+      "rank": 16
+    },
+    "Achtung (Sg.)": {
+      "query": "warning attention exclamation triangle sign",
+      "rank": 17
+    },
+    "wandern": {
+      "query": "person hiking mountain trail backpack",
+      "rank": 18
+    },
+    "verboten": {
+      "query": "prohibition forbidden no sign red circle",
+      "rank": 19
+    },
+    "schenken": {
+      "query": "person handing giving gift to someone",
+      "rank": 20,
+      "note": "act of giving, distinct from Geschenk box"
+    },
+    "die Natur (Sg.)": {
+      "query": "nature landscape forest mountains",
+      "rank": 21
+    },
+    "der Eintritt, -e": {
+      "query": "entrance admission ticket gate",
+      "rank": 22
+    },
+    "der Ausflug, \"-e": {
+      "query": "group day trip outing excursion walking",
+      "rank": 23
+    }
+  },
+  "_attached": {
+    "feiern": "k6_feiern.jpg",
+    "der Ski, -": "k6_Ski.jpg",
+    "wandern": "k6_wandern.jpg",
+    "schenken": "k6_schenken.jpg",
+    "das Datum, Daten": "k6_Datum.jpg",
+    "Achtung (Sg.)": "k6_Achtung.jpg",
+    "anrufen": "k6_anrufen.jpg",
+    "das Geschenk, -e": "k6_Geschenk.jpg",
+    "der Regen, -": "k6_Regen.jpg",
+    "verboten": "k6_verboten.jpg",
+    "das Eis (Sg.)": "k6_Eis.jpg",
+    "die Speisekarte, -n": "k6_Speisekarte.jpg",
+    "kalt": "k6_kalt.jpg",
+    "warm": "k6_warm.jpg",
+    "die Bank, \"-e": "k6_Bank.jpg",
+    "voll": "k6_voll.jpg",
+    "der Eintritt, -e": "k6_Eintritt.jpg",
+    "laufen": "k6_laufen.jpg",
+    "die Nacht, \"-e": "k6_Nacht.jpg",
+    "die Natur (Sg.)": "k6_Natur.jpg"
+  },
+  "_skipped_no_good_image": [
+    "bestellen",
+    "Ausflug",
+    "draußen"
+  ]
+}

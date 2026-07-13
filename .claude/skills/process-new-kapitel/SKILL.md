@@ -5,7 +5,7 @@ description: End-to-end workflow to add a new Kapitel (chapter) of the Netzwerk 
 
 # Process a New Kapitel
 
-Adds one chapter to the **Learning German** Anki deck. Read `CLAUDE.md` (project root) for full conventions — this skill is the operational checklist. **AnkiConnect must be running** (`curl -s localhost:8765 -d '{"action":"version","version":6}'`); if not, ask the user to open Anki.
+Adds one chapter to the **Learning German A1** Anki deck. Read `CLAUDE.md` (project root) for full conventions — this skill is the operational checklist. **AnkiConnect must be running** (`curl -s localhost:8765 -d '{"action":"version","version":6}'`); if not, ask the user to open Anki.
 
 **Path convention (since the 2026-07-13 reorg):** all relative paths below (`scripts/...`, `kapitel_N/...`) are relative to **`wordlist_glosser/`** — `cd wordlist_glosser` first. The source PDF lives at `../A1/A1_Glossar_Englisch.pdf` from there.
 
@@ -42,11 +42,11 @@ Grammar: practical `Question` front, short red `Rule`, one example block per pat
 Validate JSON parses; check words.txt count == vocab notes count.
 
 ## Phase 4 — Create Notes
-Decks must exist first (AnkiConnect `createDeck` for `Learning German::Kapitel N - Vocabulary` and `... - Grammar` — `create_notes.py` does NOT auto-create them, and `addNotes` does NOT auto-create decks either, so verify with `list_decks` before running the script — don't let notes silently land in an unintended deck).
+Decks must exist first (AnkiConnect `createDeck` for `Learning German A1::Kapitel N - Vocabulary` and `... - Grammar` — `create_notes.py` does NOT auto-create them, and `addNotes` does NOT auto-create decks either, so verify with `list_decks` before running the script — don't let notes silently land in an unintended deck).
 `python3 scripts/create_notes.py kapitel_N/vocab.json` then `... grammar.json`.
 
 ## Phase 5 — Generate Audio
-`python3 scripts/generate_audio.py --deck "Learning German::Kapitel N - Vocabulary"` (Wiktionary → edge-tts fallback; Wiktionary often 429-rate-limited → mostly edge-tts).
+`python3 scripts/generate_audio.py --deck "Learning German A1::Kapitel N - Vocabulary"` (Wiktionary → edge-tts fallback; Wiktionary often 429-rate-limited → mostly edge-tts).
 
 ## Phase 5b — Visual-Memory Images (selective, ~30–50%)
 See CLAUDE.md "Visual Memory" section for the full rubric. Summary:
@@ -57,7 +57,7 @@ See CLAUDE.md "Visual Memory" section for the full rubric. Summary:
 5. `storeMediaFile` each winner, `updateNoteFields` to set `Image` = `<img src="...">`.
 
 ## Phase 6 — Verify
-Re-pull notes from Anki: no missing German/English/Example/IPA; verb notes have Conjugation_Forms (a real `3sg · Prät · Perf` string, not the word "verb"); `English` field holds a translation, not a `[sound:...]` tag; no `<`/junk in IPA; `Audio` field is non-empty whenever a sound tag exists and the referenced file actually exists in `collection.media` (`get_media_files_names` — a filled Audio field with no matching file means it was never generated); images render; suspension state matches the chosen scope; notes are in the correct `Learning German::Kapitel N - *` deck (not Default). Then `sync`.
+Re-pull notes from Anki: no missing German/English/Example/IPA; verb notes have Conjugation_Forms (a real `3sg · Prät · Perf` string, not the word "verb"); `English` field holds a translation, not a `[sound:...]` tag; no `<`/junk in IPA; `Audio` field is non-empty whenever a sound tag exists and the referenced file actually exists in `collection.media` (`get_media_files_names` — a filled Audio field with no matching file means it was never generated); images render; suspension state matches the chosen scope; notes are in the correct `Learning German A1::Kapitel N - *` deck (not Default). Then `sync`.
 
 ## Phase 7 — Update docs
 - `CLAUDE.md`: add the chapter's status block (counts, scope, audio breakdown, what was skipped); bump "Next Steps".
