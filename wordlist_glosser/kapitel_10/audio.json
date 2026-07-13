@@ -1,0 +1,432 @@
+{
+  "Studium": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "malen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Unterricht": {
+    "audio": "[sound:Unterricht.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Künstler": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Arbeitsplatz": {
+    "audio": "[sound:Arbeitsplatz.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Baustelle": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kaufhaus": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Werkstatt": {
+    "audio": "[sound:Werkstatt.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "verdienen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Feierabend": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "fleißig": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "letzte": {
+    "audio": "[sound:letzte.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Projekt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Prüfung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "trainieren": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "beide": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Aufgabe": {
+    "audio": "[sound:Aufgabe.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "arbeitslos": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Bewerbung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "durch": {
+    "audio": "[sound:durch.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Ehefrau": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Ehemann": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "eilig": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "fliegen": {
+    "audio": "[sound:fliegen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "früher": {
+    "audio": "[sound:früher.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Heimat": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Internet": {
+    "audio": "[sound:Internet.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Job": {
+    "audio": "[sound:Job.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Stelle": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Angebot": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Nachrichten": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "normal": {
+    "audio": "[sound:normal.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Spaziergang": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "her": {
+    "audio": "[sound:her.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Anruf": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "besetzt": {
+    "audio": "[sound:besetzt.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Anfang": {
+    "audio": "[sound:Anfang.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Ausland": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "berühmt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Ende": {
+    "audio": "[sound:Ende.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "stattfinden": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "verkaufen": {
+    "audio": "[sound:verkaufen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Veranstaltung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "betreuen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "segeln": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Segellehrer": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Radiosendung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Karriere": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Professor": {
+    "audio": "[sound:Professor.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Semester": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "vorbei sein": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "ebenso": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Statistik": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Studio": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "kaum": {
+    "audio": "[sound:kaum.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Anhang": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Liste": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "mischen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Agentur für Arbeit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Hotelchef": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Job-Portal": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "nur noch": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Profil": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Sekretär": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Tennisplatz": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Durchwahl": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "bestimmt": {
+    "audio": "[sound:bestimmt.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "melden": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Anschluss": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Computerfirma": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Computerproblem": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Attraktion": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Bühne": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Festspiel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Händler": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "insgesamt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Karussell": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kulturfestival": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Oper": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Stollen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Ware": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Weihnachtsmarkt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Zuschauer": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Statist": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Saison-Job": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "nachfragen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  }
+}

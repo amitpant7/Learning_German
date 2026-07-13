@@ -1,0 +1,657 @@
+{
+  "Chips": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Experiment": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "wegräumen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Bett": {
+    "audio": "[sound:Bett.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "egal": {
+    "audio": "[sound:egal.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "faul": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "fit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Freizeit": {
+    "audio": "[sound:Freizeit.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "hungrig": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "hurra": {
+    "audio": "[sound:hurra.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "losgehen": {
+    "audio": "[sound:losgehen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "regelmäßig": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "schaffen": {
+    "audio": "[sound:schaffen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "sicher": {
+    "audio": "[sound:sicher.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Süßigkeit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "täglich": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "gerade": {
+    "audio": "[sound:gerade.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Sprachnachricht": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "vermissen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "aktiv": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "anziehen": {
+    "audio": "[sound:anziehen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Comic": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Fitness-App": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "rausgehen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "sportlich": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Sportschuh": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "weitermachen": {
+    "audio": "[sound:weitermachen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Aufforderung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "App": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "ruhig": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "aufmachen": {
+    "audio": "[sound:aufmachen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "aufschreiben": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Fenster": {
+    "audio": "[sound:Fenster.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "leise": {
+    "audio": "[sound:leise.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Tafel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "vorlesen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "wiegen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Alter": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Gewicht": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Größe": {
+    "audio": "[sound:Größe.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Bauch": {
+    "audio": "[sound:Bauch.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Bein": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Finger": {
+    "audio": "[sound:Finger.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Fuß": {
+    "audio": "[sound:Fuß.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Hals": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Hand": {
+    "audio": "[sound:Hand.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Knie": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kopf": {
+    "audio": "[sound:Kopf.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Körper": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Rücken": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Körperteil": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "abwechseln": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Auge": {
+    "audio": "[sound:Auge.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Gesicht": {
+    "audio": "[sound:Gesicht.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Haar": {
+    "audio": "[sound:Haar.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Mund": {
+    "audio": "[sound:Mund.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Nase": {
+    "audio": "[sound:Nase.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Ohr": {
+    "audio": "[sound:Ohr.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Zahn": {
+    "audio": "[sound:Zahn.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "riechen": {
+    "audio": "[sound:riechen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Doktor": {
+    "audio": "[sound:Doktor.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Doktorin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Rezept": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Salbe": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Unfall": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Verband": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Apotheke": {
+    "audio": "[sound:Apotheke.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "bewegen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Besserung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "hinlegen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kontrolle": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "wehtun": {
+    "audio": "[sound:wehtun.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Wunde": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Arztbesuch": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Bauchschmerzen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "erkältet": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Fieber": {
+    "audio": "[sound:Fieber.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "husten": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "schlecht": {
+    "audio": "[sound:schlecht.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "baden": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Hustensaft": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Schmerz": {
+    "audio": "[sound:Schmerz.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Anweisung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Halsschmerzen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kopfschmerzen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Rückenschmerzen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Rolle": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Pflaster": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Tropfen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Honig": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Hühnersuppe": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Nelke": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Schnupfen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "vermuten": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Zahnschmerzen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "einschlafen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Forumsbeitrag": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Hausmittel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "inhalieren": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "jemand": {
+    "audio": "[sound:jemand.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "perfekt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Schlaftablette": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Suppenhuhn": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Tipp": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "aufhängen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Zettel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "anstrengend": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Blut": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Ergebnis": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "glücklich": {
+    "audio": "[sound:glücklich.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Labor": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Laborant": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Laborantin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Notarzt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Notärztin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Physiotherapeut": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Physiotherapeutin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Physiotherapie": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Sportler": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Sportlerin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Strategie": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Übung": {
+    "audio": "[sound:Übung.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "dazugehören": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Hilfe": {
+    "audio": "[sound:Hilfe.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Therapeut": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Therapeutin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Verletzte": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Ausdruck": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "ausdrücken": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Gebot": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Verbot": {
+    "audio": "[sound:Verbot.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  }
+}

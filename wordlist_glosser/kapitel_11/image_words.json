@@ -1,0 +1,114 @@
+{
+  "die Jacke, -n": {
+    "query": "jacket clothing product photo",
+    "status": ""
+  },
+  "das Hemd, -en": {
+    "query": "shirt clothing",
+    "status": ""
+  },
+  "die Hose, -n": {
+    "query": "trousers clothing",
+    "status": ""
+  },
+  "der Rock, \"-e": {
+    "query": "skirt clothing woman product photo",
+    "status": ""
+  },
+  "das T-Shirt, -s": {
+    "query": "t-shirt clothing",
+    "status": ""
+  },
+  "der Anzug, \"-e": {
+    "query": "business suit clothing product photo",
+    "status": ""
+  },
+  "das Kleid, -er": {
+    "query": "dress clothing woman product photo",
+    "status": ""
+  },
+  "der Pullover, -": {
+    "query": "sweater clothing",
+    "status": ""
+  },
+  "die Bluse, -n": {
+    "query": "blouse woman",
+    "status": ""
+  },
+  "die Jeans, -": {
+    "query": "blue jeans clothing product photo",
+    "status": ""
+  },
+  "der Mantel, \"-": {
+    "query": "winter coat clothing product photo",
+    "status": ""
+  },
+  "die Mütze, -n": {
+    "query": "winter beanie hat knitted",
+    "status": ""
+  },
+  "der Schuh, -e": {
+    "query": "single shoe product photo",
+    "status": ""
+  },
+  "der Stiefel, -": {
+    "query": "winter boot product photo",
+    "status": ""
+  },
+  "die Tasche, -n": {
+    "query": "handbag shoulder bag product photo",
+    "status": ""
+  },
+  "die Kamera, -s": {
+    "query": "camera photography product photo",
+    "status": ""
+  },
+  "der Kugelschreiber, -": {
+    "query": "ballpoint pen product photo",
+    "status": ""
+  },
+  "die Zeitschrift, -en": {
+    "query": "magazine print stack",
+    "status": ""
+  },
+  "der Bleistift, -e": {
+    "query": "pencil wood",
+    "status": ""
+  },
+  "das Schild, -er": {
+    "query": "shop sign storefront",
+    "status": ""
+  },
+  "der Laden, \"-": {
+    "query": "small shop storefront street",
+    "status": ""
+  },
+  "fern|sehen, er sieht fern, hat ferngesehen": {
+    "query": "family watching television living room",
+    "status": ""
+  },
+  "die CD, -s": {
+    "query": "compact disc CD product photo",
+    "status": ""
+  },
+  "der/die Jugendliche, -n": {
+    "query": "teenager young person portrait",
+    "status": "accepted_1"
+  },
+  "die Kasse, -n": {
+    "query": "cash register checkout counter",
+    "status": ""
+  },
+  "das Parfüm, -e/-s": {
+    "query": "perfume bottle product photo",
+    "status": ""
+  },
+  "das Papier, -e": {
+    "query": "blank paper sheet stack",
+    "status": ""
+  },
+  "geschlossen": {
+    "query": "closed sign shop door",
+    "status": ""
+  }
+}

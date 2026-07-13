@@ -1,0 +1,617 @@
+{
+  "Arbeitszimmer": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Bad": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Balkon": {
+    "audio": "[sound:Balkon.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Fernseher": {
+    "audio": "[sound:Fernseher.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Flur": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Gerät": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Herd": {
+    "audio": "[sound:Herd.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Kaffeemaschine": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kinderzimmer": {
+    "audio": "[sound:Kinderzimmer.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Küche": {
+    "audio": "[sound:Küche.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Kühlschrank": {
+    "audio": "[sound:Kühlschrank.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Lampe": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Möbel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Regal": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Schlafzimmer": {
+    "audio": "[sound:Schlafzimmer.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Schrank": {
+    "audio": "[sound:Schrank.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Schreibtisch": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Sessel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Sofa": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Spülmaschine": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Stuhl": {
+    "audio": "[sound:Stuhl.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Teppich": {
+    "audio": "[sound:Teppich.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Toilette": {
+    "audio": "[sound:Toilette.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Waschmaschine": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Wohnung": {
+    "audio": "[sound:Wohnung.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Wohnzimmer": {
+    "audio": "[sound:Wohnzimmer.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "oben": {
+    "audio": "[sound:oben.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Pflanze": {
+    "audio": "[sound:Pflanze.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Lieblingsort": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Lieblingszimmer": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "hell": {
+    "audio": "[sound:hell.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "maximal": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Quadratmeter": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Terrasse": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "ungefähr": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Wohnungssuche": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Zentrum": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Miete": {
+    "audio": "[sound:Miete.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Wunsch": {
+    "audio": "[sound:Wunsch.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Apartment": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "billig": {
+    "audio": "[sound:billig.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "direkt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Dusche": {
+    "audio": "[sound:Dusche.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "elegant": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "ideal": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "jung": {
+    "audio": "[sound:jung.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Nähe": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "renoviert": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Stock": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "top": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "vermieten": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Wohnfläche": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Wohnungsanzeige": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "zentral": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "dunkel": {
+    "audio": "[sound:dunkel.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "günstig": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "ausfüllen": {
+    "audio": "[sound:ausfüllen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "besichtigen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kiste": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Licht": {
+    "audio": "[sound:Licht.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "packen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "schließen": {
+    "audio": "[sound:schließen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Tür": {
+    "audio": "[sound:Tür.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "umziehen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Umzug": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "unterschreiben": {
+    "audio": "[sound:unterschreiben.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Vermieter": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Vermieterin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Vertrag": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "zumachen": {
+    "audio": "[sound:zumachen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "freuen": {
+    "audio": "[sound:freuen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "scheinen": {
+    "audio": "[sound:scheinen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "fehlend": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "bald": {
+    "audio": "[sound:bald.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Feier": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Glückwunsch": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Samstagabend": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Einweihungsfeier": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "hinter": {
+    "audio": "[sound:hinter.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "neben": {
+    "audio": "[sound:neben.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "über": {
+    "audio": "[sound:über.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "unter": {
+    "audio": "[sound:unter.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "zwischen": {
+    "audio": "[sound:zwischen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "aussehen": {
+    "audio": "[sound:aussehen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Begeisterung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "gemütlich": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "hässlich": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "nicht mehr": {
+    "audio": "[sound:nicht mehr.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Äußerung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "negativ": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "positiv": {
+    "audio": "[sound:positiv.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "braun": {
+    "audio": "[sound:braun.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "gelb": {
+    "audio": "[sound:gelb.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "grau": {
+    "audio": "[sound:grau.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "lila": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "orange": {
+    "audio": "[sound:Orange.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "schwarz": {
+    "audio": "[sound:schwarz.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "weiß": {
+    "audio": "[sound:weiß.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Altbauwohnung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "aus": {
+    "audio": "[sound:aus.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Decke": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Fachwerkhaus": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Garten": {
+    "audio": "[sound:Garten.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Hochhaus": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Holz": {
+    "audio": "[sound:Holz.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Loft": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Raum": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Reihenhaus": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Treppe": {
+    "audio": "[sound:Treppe.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Überschrift": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Bewohner": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Bewohnerin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Nachteil": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Vorteil": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Wohnform": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Baum": {
+    "audio": "[sound:Baum.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Blick": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Blume": {
+    "audio": "[sound:Blume.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "ein paar": {
+    "audio": "[sound:ein paar.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Erdgeschoss": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Lage": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "nie": {
+    "audio": "[sound:nie.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "weit": {
+    "audio": "[sound:weit.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  }
+}

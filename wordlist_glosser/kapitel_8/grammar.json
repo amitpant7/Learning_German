@@ -1,0 +1,87 @@
+{
+  "deck": "Learning German::Kapitel 8 - Grammar",
+  "model": "LG-Grammar",
+  "tags": ["Kapitel_8", "Netzwerk_A1"],
+  "notes": [
+    {
+      "Chapter": "8",
+      "Question": "How do you say what someone is supposed to / should do?",
+      "Rule": "sollen (er soll, hat gesollt) is the modal verb for outside obligations, instructions, or advice from someone else — not your own duty (that's müssen).",
+      "Example1_DE": "Der Arzt sagt, ich soll viel trinken.",
+      "Example1_EN": "The doctor says I should drink a lot.",
+      "Example2_DE": "Was soll ich machen?",
+      "Example2_EN": "What should I do?",
+      "Notes": "Like other modal verbs, the conjugated form takes 2nd position and the infinitive goes to the end (Satzklammer): Ich soll ... nehmen."
+    },
+    {
+      "Chapter": "8",
+      "Question": "What's the difference between dürfen and erlaubt sein?",
+      "Rule": "dürfen (er darf, hat gedurft) = to be allowed to (personal permission, conjugated modal verb). erlaubt sein = to be allowed (impersonal, describes a rule) — used with es ist / ist nicht erlaubt.",
+      "Example1_DE": "Ich darf heute nach Hause gehen.",
+      "Example1_EN": "I'm allowed to go home today.",
+      "Example2_DE": "Hier ist Rauchen nicht erlaubt.",
+      "Example2_EN": "Smoking is not allowed here.",
+      "Notes": "nicht dürfen = to not be allowed to (i.e. forbidden) — different from nicht müssen (= don't have to)."
+    },
+    {
+      "Chapter": "8",
+      "Question": "How do you say a body part hurts, or that you should rest yourself?",
+      "Rule": "Reflexive pronouns (mich, dich, sich, uns, euch, sich) are used with reflexive verbs like sich hinlegen and sich fühlen. For pain, German uses the dative construction: [Person im Dativ] tut [Körperteil] weh.",
+      "Example1_DE": "Ich muss mich hinlegen.",
+      "Example1_EN": "I have to lie down.",
+      "Example2_DE": "Mir tut der Kopf weh.",
+      "Example2_EN": "My head hurts. (lit. 'To me the head hurts.')",
+      "Notes": "The dative pronoun (mir, dir, ihm, ihr...) comes first in the wehtun construction. Compare: Ich habe Kopfschmerzen (I have a headache) — same meaning, different structure, both very common."
+    },
+    {
+      "Chapter": "8",
+      "Question": "How do you ask where it hurts, and answer with body parts?",
+      "Rule": "Wo tut es weh? or Was tut weh? are the standard doctor questions. Answer with [Der/Die/Das + Körperteil] tut weh, or with the -schmerzen compound nouns (Kopfschmerzen, Halsschmerzen, etc.).",
+      "Example1_DE": "Wo tut es weh?",
+      "Example1_EN": "Where does it hurt?",
+      "Example2_DE": "Mein Rücken tut weh. / Ich habe Rückenschmerzen.",
+      "Example2_EN": "My back hurts. / I have back pain.",
+      "Notes": "Compound -schmerzen nouns are always plural: die Kopfschmerzen, die Halsschmerzen, die Bauchschmerzen, die Rückenschmerzen, die Zahnschmerzen."
+    },
+    {
+      "Chapter": "8",
+      "Question": "How do you give instructions or advice at the doctor's / pharmacy?",
+      "Rule": "The imperative (Sie-form for formal instructions) is standard here: Verb + Sie + rest of sentence. Frequency words like einmal/zweimal/dreimal + täglich/wöchentlich specify dosage.",
+      "Example1_DE": "Nehmen Sie die Tabletten zweimal täglich.",
+      "Example1_EN": "Take the tablets twice daily.",
+      "Example2_DE": "Bleiben Sie im Bett und trinken Sie viel!",
+      "Example2_EN": "Stay in bed and drink a lot!",
+      "Notes": "Informal imperative (du-form) drops the pronoun and often the final -e: Trink viel Wasser! (not: Trinke du viel Wasser)."
+    },
+    {
+      "Chapter": "8",
+      "Question": "How do you wish someone a speedy recovery?",
+      "Rule": "Gute Besserung! is the fixed phrase for 'get well soon' — no verb needed, it's a set expression like Guten Appetit or Alles Gute.",
+      "Example1_DE": "Gute Besserung! Ich hoffe, es geht dir bald besser.",
+      "Example1_EN": "Get well soon! I hope you feel better soon.",
+      "Example2_DE": "Ich wünsche dir gute Besserung.",
+      "Example2_EN": "I wish you a speedy recovery.",
+      "Notes": "Also useful in this context: Wie geht es dir? (How are you?) and Es geht mir schlecht/besser (I feel bad/better)."
+    },
+    {
+      "Chapter": "8",
+      "Question": "How do separable-prefix verbs work with an- / auf- / weiter- / weg-?",
+      "Rule": "The prefix splits off and moves to the end of the clause in present/simple tenses (Satzklammer); in the perfect tense, ge- is inserted between the prefix and the stem.",
+      "Example1_DE": "Ich ziehe die Sportschuhe an. → Ich habe die Sportschuhe angezogen.",
+      "Example1_EN": "I put on my trainers. → I have put on my trainers.",
+      "Example2_DE": "Mach das Fenster auf! → Ich habe das Fenster aufgemacht.",
+      "Example2_EN": "Open the window! → I have opened the window.",
+      "Notes": "This chapter's separable verbs: anziehen, aufmachen, aufschreiben, aufhängen, abwechseln, dazugehören, einschlafen, hinlegen, losgehen, rausgehen, vorlesen, wegräumen, weitermachen, wehtun, ausdrücken."
+    },
+    {
+      "Chapter": "8",
+      "Question": "How do you talk about age, weight, and size in German?",
+      "Rule": "Use wie + adjective for questions (wie alt, wie schwer, wie groß) or the noun form with sein (das Alter, das Gewicht, die Größe).",
+      "Example1_DE": "Wie groß und wie schwer ist die Person?",
+      "Example1_EN": "How tall and how heavy is the person?",
+      "Example2_DE": "Mein Gewicht hat sich nicht verändert.",
+      "Example2_EN": "My weight hasn't changed.",
+      "Notes": "wiegen (to weigh) is a strong verb: er wiegt, wog, hat gewogen."
+    }
+  ]
+}

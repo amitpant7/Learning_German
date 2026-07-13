@@ -1,0 +1,127 @@
+{
+  "deck": "Learning German::Kapitel 4 - Grammar",
+  "model": "LG-Grammar",
+  "tags": ["Kapitel4"],
+  "notes": [
+    {
+      "Chapter": "4",
+      "Question": "What is the Accusative case, and when do you use it?",
+      "Rule": "The <b>Accusative</b> (Akkusativ) marks the direct object of a verb (who/what receives the action). The article changes <b>only for masculine</b>: der → <b>den</b>, ein → <b>einen</b>, mein → <b>meinen</b>, kein → <b>keinen</b>. Feminine, neuter and plural stay the same as Nominative.",
+      "Example1_DE": "Ich nehme <b>einen</b> Apfelsaft.",
+      "Example1_EN": "I'll take an apple juice. (Apfelsaft = m → einen)",
+      "Example2_DE": "Sie kauft <b>das</b> Brot und <b>die</b> Milch.",
+      "Example2_EN": "She buys the bread (n) and the milk (f). (no change)",
+      "Notes": "Triggered by transitive verbs: <b>essen, trinken, kaufen, nehmen, brauchen, sehen, möchten, haben</b> all take Akkusativ. Question word: <b>wen?</b> (who?) / <b>was?</b> (what?)."
+    },
+    {
+      "Chapter": "4",
+      "Question": "How do you politely ask for something? (möchten)",
+      "Rule": "Use <b>möchten</b> + Akkusativ to say 'I would like X'. Conjugation: ich <b>möchte</b>, du <b>möchtest</b>, er/sie/es <b>möchte</b>, wir <b>möchten</b>, ihr <b>möchtet</b>, sie/Sie <b>möchten</b>. Can also pair with an infinitive: 'Ich möchte essen.'",
+      "Example1_DE": "Ich <b>möchte</b> ein Brötchen, bitte.",
+      "Example1_EN": "I would like a bread roll, please.",
+      "Example2_DE": "Was <b>möchten</b> Sie trinken?",
+      "Example2_EN": "What would you like to drink?",
+      "Notes": "More polite than 'ich will' (I want). The default for ordering at restaurants and shops."
+    },
+    {
+      "Chapter": "4",
+      "Question": "How do you say 'I like X' vs 'I like doing X'?",
+      "Rule": "<b>mögen + noun</b> = to like (a thing). <b>gern(e) + verb</b> = to like doing (something). Conjugation of mögen: ich <b>mag</b>, du <b>magst</b>, er <b>mag</b>, wir <b>mögen</b>...",
+      "Example1_DE": "Ich <b>mag</b> Schokolade.",
+      "Example1_EN": "I like chocolate. (mögen + noun)",
+      "Example2_DE": "Ich trinke <b>gern</b> Tee.",
+      "Example2_EN": "I like to drink tea. (verb + gern)",
+      "Notes": "'gern' goes after the verb. To say you love something, intensify with <b>sehr gern</b> or <b>sehr</b>. Don't say 'Ich liebe Tee' for everyday liking — that's intense."
+    },
+    {
+      "Chapter": "4",
+      "Question": "Which verbs change their vowel from e to i/ie in du/er/sie/es forms?",
+      "Rule": "Strong verbs with <b>e → i</b> or <b>e → ie</b> in the 2nd and 3rd person singular: <b>essen</b> → du isst, er isst; <b>nehmen</b> → du nimmst, er nimmt; <b>helfen</b> → du hilfst, er hilft; <b>sehen</b> → du siehst, er sieht.",
+      "Example1_DE": "Was <b>isst</b> du zum Frühstück?",
+      "Example1_EN": "What do you eat for breakfast?",
+      "Example2_DE": "Er <b>nimmt</b> ein Brötchen.",
+      "Example2_EN": "He takes a bread roll.",
+      "Notes": "The vowel change only happens in du/er forms. In ich/wir/ihr/sie/Sie forms, the verb keeps the regular e: ich esse, wir essen, ihr esst."
+    },
+    {
+      "Chapter": "4",
+      "Question": "Which verbs change their vowel from a to ä in du/er forms?",
+      "Rule": "Strong verbs with <b>a → ä</b> umlaut in 2nd and 3rd person singular: <b>schlafen</b> → du schläfst, er schläft; <b>waschen</b> → du wäschst, er wäscht; <b>fahren</b> → du fährst, er fährt.",
+      "Example1_DE": "Er <b>schläft</b> bis halb neun.",
+      "Example1_EN": "He sleeps until half past eight.",
+      "Example2_DE": "Sie <b>wäscht</b> das Gemüse.",
+      "Example2_EN": "She washes the vegetables.",
+      "Notes": "Like e→i verbs, the change is only in du/er. The infinitive and ich/wir/ihr/sie forms keep regular a."
+    },
+    {
+      "Chapter": "4",
+      "Question": "What are separable verbs and how do they work?",
+      "Rule": "Verbs like <b>einkaufen, drankommen, zubereiten</b> have a prefix that <b>separates</b> and goes to the <b>end</b> of the clause in present tense. Examples: ein-kaufen → 'Ich <b>kaufe</b> im Supermarkt <b>ein</b>.'",
+      "Example1_DE": "Ich <b>kaufe</b> Lebensmittel <b>ein</b>.",
+      "Example1_EN": "I'm buying groceries.",
+      "Example2_DE": "Sie <b>bereitet</b> das Essen <b>zu</b>.",
+      "Example2_EN": "She is preparing the food.",
+      "Notes": "Common separable prefixes: <b>ab-, an-, auf-, aus-, ein-, mit-, vor-, zu-, zurück-</b>. In perfect tense the 'ge-' goes between: ein<b>ge</b>kauft, zu<b>ge</b>bereitet. <b>Inseparable</b>: be-, ver-, er-, ge-, ent-, zer-."
+    },
+    {
+      "Chapter": "4",
+      "Question": "How do you negate a noun? (kein/keine + Akkusativ)",
+      "Rule": "<b>kein/keine</b> negates a noun. Endings work like <b>ein/eine</b>. In Akkusativ: <b>keinen</b> (m), <b>keine</b> (f), <b>kein</b> (n), <b>keine</b> (pl).",
+      "Example1_DE": "Wir haben <b>keinen</b> Käse mehr.",
+      "Example1_EN": "We don't have any cheese anymore.",
+      "Example2_DE": "Ich esse <b>kein</b> Fleisch.",
+      "Example2_EN": "I don't eat meat.",
+      "Notes": "Use <b>kein</b> with nouns; use <b>nicht</b> to negate verbs, adjectives, or adverbs: 'Ich esse <b>nicht</b> gern Sushi'. 'kein... mehr' = 'no more...'."
+    },
+    {
+      "Chapter": "4",
+      "Question": "How do you say what your profession is? (als + profession)",
+      "Rule": "Use <b>als + profession (no article)</b> with verbs like arbeiten, working in a role: 'Sie arbeitet <b>als Lehrerin</b>.'",
+      "Example1_DE": "Max arbeitet seit zwei Jahren <b>als Koch</b>.",
+      "Example1_EN": "Max has been working as a cook for two years.",
+      "Example2_DE": "Sie arbeitet <b>als Ärztin</b> in Hamburg.",
+      "Example2_EN": "She works as a doctor in Hamburg.",
+      "Notes": "Compare with K2: 'Ich bin Lehrer' (no als, no article). Use <b>als</b> only with action verbs like arbeiten. <b>als</b> also = 'when' (past): 'Als ich klein war...'."
+    },
+    {
+      "Chapter": "4",
+      "Question": "How do you say 'for X time' or 'since X' (a duration)?",
+      "Rule": "<b>seit + Dativ</b> = for/since. Marks an action that started in the past and continues now. Use present tense in German! (English uses 'have been ___ing'.)",
+      "Example1_DE": "Max arbeitet <b>seit zwei Jahren</b> als Koch.",
+      "Example1_EN": "Max has been working as a cook for two years.",
+      "Example2_DE": "Ich wohne <b>seit dem Sommer</b> in Hamburg.",
+      "Example2_EN": "I have been living in Hamburg since summer.",
+      "Notes": "Dativ endings: seit ein<b>em</b> Jahr (m/n), seit ein<b>er</b> Woche (f), seit zwei Jahren (pl + n on noun). Always use present tense in German with seit, even when English uses past."
+    },
+    {
+      "Chapter": "4",
+      "Question": "How do you say 'at X o'clock'?",
+      "Rule": "<b>um + clock time</b> = at X o'clock. <b>um sieben Uhr</b> = at 7 o'clock. For half past, German uses <b>halb + the next hour</b>: 'halb acht' = 7:30 (half to 8), NOT 8:30!",
+      "Example1_DE": "Wir essen <b>um sieben</b> zusammen.",
+      "Example1_EN": "We eat together at seven.",
+      "Example2_DE": "Ich frühstücke <b>um halb acht</b>.",
+      "Example2_EN": "I have breakfast at half past seven (7:30).",
+      "Notes": "'Wie viel Uhr ist es?' = What time is it? Other patterns: 'um Viertel nach acht' (8:15), 'um Viertel vor neun' (8:45). Full digital clock — 'um 19:30 Uhr' (formal)."
+    },
+    {
+      "Chapter": "4",
+      "Question": "How do you say 'in the morning / afternoon / evening' (every day)?",
+      "Rule": "Add <b>-s</b> to the time-of-day noun for a generic adverb: der Morgen → <b>morgens</b>, der Vormittag → <b>vormittags</b>, der Mittag → <b>mittags</b>, der Nachmittag → <b>nachmittags</b>, der Abend → <b>abends</b>.",
+      "Example1_DE": "<b>Morgens</b> trinke ich Kaffee.",
+      "Example1_EN": "In the morning(s) I drink coffee.",
+      "Example2_DE": "<b>Abends</b> um sieben essen wir alle zusammen.",
+      "Example2_EN": "At seven in the evening we all eat together.",
+      "Notes": "Without -s, you need a preposition: 'am Morgen', 'am Abend' (for one specific morning/evening). The -s forms are 'every X' / 'as a rule'."
+    },
+    {
+      "Chapter": "4",
+      "Question": "When do you use 'wie viel' vs. 'wie viele'?",
+      "Rule": "<b>wie viel</b> + uncountable noun (mass nouns: Käse, Wasser, Geld, Zeit). <b>wie viele</b> + countable noun in the plural (Brötchen, Eier, Kinder).",
+      "Example1_DE": "<b>Wie viel</b> Käse möchten Sie?",
+      "Example1_EN": "How much cheese would you like?",
+      "Example2_DE": "<b>Wie viele</b> Brötchen brauchst du?",
+      "Example2_EN": "How many bread rolls do you need?",
+      "Notes": "Memory hook: 'wie viel' is one fixed mass; 'wie viele' (-e ending = plural) counts plural items. 'Wie viel Uhr ist es?' is a fixed phrase ('What time is it?')."
+    }
+  ]
+}

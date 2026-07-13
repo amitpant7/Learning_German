@@ -1,0 +1,592 @@
+{
+  "Stadttour": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Station": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Bahnhof": {
+    "audio": "[sound:Bahnhof.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Bauzeit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kirche": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Konzert": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Konzerthaus": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kosten": {
+    "audio": "[sound:kosten.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Meter": {
+    "audio": "[sound:Meter.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Mitte": {
+    "audio": "[sound:Mitte.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Rathaus": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Star": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Turm": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Fluss": {
+    "audio": "[sound:Fluss.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Hafen": {
+    "audio": "[sound:Hafen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Meer": {
+    "audio": "[sound:Meer.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Schiff": {
+    "audio": "[sound:Schiff.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Symbol": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Zug": {
+    "audio": "[sound:Zug.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Ausstellung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Brücke": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Ort": {
+    "audio": "[sound:Ort.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "See": {
+    "audio": "[sound:See.mp3]",
+    "ipa": "die See<",
+    "source": "german360"
+  },
+  "Hotel": {
+    "audio": "[sound:Hotel.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Plan": {
+    "audio": "[sound:Plan.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Haus": {
+    "audio": "[sound:Haus.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Kunsthalle": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Markt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Park": {
+    "audio": "[sound:Park.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Bus": {
+    "audio": "[sound:Bus.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Fahrrad": {
+    "audio": "[sound:Fahrrad.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "U-Bahn": {
+    "audio": "[sound:U-Bahn.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "S-Bahn": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Straßenbahn": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Flugzeug": {
+    "audio": "[sound:Flugzeug.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Fahrkarte": {
+    "audio": "[sound:Fahrkarte.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Konzertkarte": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Taxifahrt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Weg": {
+    "audio": "[sound:weg.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Wegbeschreibung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "links": {
+    "audio": "[sound:links.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "rechts": {
+    "audio": "[sound:rechts.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "geradeaus": {
+    "audio": "[sound:geradeaus.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "zu Fuß": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Ziel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "grüezi": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "grüß Gott": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "moin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Dank": {
+    "audio": "[sound:Dank.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Chor": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Event": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Festival": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Film": {
+    "audio": "[sound:Film.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Filmfan": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Orchester": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Produktion": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Publikum": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Requiem": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Theater-Festival": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Ticket": {
+    "audio": "[sound:Ticket.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Welt": {
+    "audio": "[sound:Welt.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Plakat": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Bild": {
+    "audio": "[sound:Bild.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Bildgeschichte": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "dirigieren": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Besucher": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Besucherin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Gast": {
+    "audio": "[sound:Gast.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Regisseur": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Regisseurin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Schauspieler": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Schauspielerin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Solist": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Solistin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Mensch": {
+    "audio": "[sound:Mensch.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "breit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "hoch": {
+    "audio": "[sound:hoch.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "lang": {
+    "audio": "[sound:lang.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "interessant": {
+    "audio": "[sound:interessant.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "richtig": {
+    "audio": "[sound:richtig.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "schön": {
+    "audio": "[sound:schön.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "doppelt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "passend": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "einfach": {
+    "audio": "[sound:einfach.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "schnell": {
+    "audio": "[sound:schnell.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "ähnlich": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "deutschsprachig": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "sehen": {
+    "audio": "[sound:sehen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "zeichnen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "aufstehen": {
+    "audio": "[sound:aufstehen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "bilden": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "klopfen": {
+    "audio": "[sound:klopfen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "kreisen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "zeigen": {
+    "audio": "[sound:zeigen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "würfeln": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "finden": {
+    "audio": "[sound:finden.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "stellen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Euro": {
+    "audio": "[sound:Euro.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Gruppe": {
+    "audio": "[sound:Gruppe.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Satz": {
+    "audio": "[sound:Satz.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Arm": {
+    "audio": "[sound:Arm.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Tisch": {
+    "audio": "[sound:Tisch.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Glück": {
+    "audio": "[sound:Glück.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Test": {
+    "audio": "[sound:Test.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Mal": {
+    "audio": "[sound:Mal.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Start": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Ding": {
+    "audio": "[sound:Ding.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Lösung": {
+    "audio": "[sound:Lösung.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "erste": {
+    "audio": "[sound:erste.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "also": {
+    "audio": "[sound:Firetongues-DE-EN-0118.mp3]",
+    "ipa": null,
+    "source": "languages_on_fire"
+  },
+  "heute": {
+    "audio": "[sound:heute.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "jetzt": {
+    "audio": "[sound:jetzt.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "schon": {
+    "audio": "[sound:schon.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "genau": {
+    "audio": "[sound:genau.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "circa": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "da": {
+    "audio": "[sound:da.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "so": {
+    "audio": "[sound:so.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "okay": {
+    "audio": "[sound:okay.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  }
+}

@@ -1,0 +1,57 @@
+{
+  "deck": "Learning German::Kapitel 9 - Grammar",
+  "model": "LG-Grammar",
+  "tags": ["Kapitel_9", "Netzwerk_A1"],
+  "notes": [
+    {
+      "Chapter": "9",
+      "Question": "How do you say where furniture is (behind, next to, over, under, between) — and what changes when you're placing it there?",
+      "Rule": "hinter, neben, über, unter, zwischen take Dativ for location (Wo? — where is it) and Akkusativ for movement (Wohin? — where to). Same pattern as in/auf/an from Kapitel 3.",
+      "Example1_DE": "Die Lampe steht hinter dem Sofa.",
+      "Example1_EN": "The lamp is behind the sofa. (Wo? — Dativ)",
+      "Example2_DE": "Ich stelle die Lampe hinter das Sofa.",
+      "Example2_EN": "I'm putting the lamp behind the sofa. (Wohin? — Akkusativ)",
+      "Notes": "Same rule for neben, über, unter, zwischen. Location verbs (stehen, liegen, hängen) pair with Dativ; placement verbs (stellen, legen, hängen) pair with Akkusativ."
+    },
+    {
+      "Chapter": "9",
+      "Question": "How do you know if a verb's prefix splits off (ich mache zu) or stays attached (ich unterschreibe)?",
+      "Rule": "be-, ver-, unter-, ent-, er- are always inseparable — they never split off and never take ge- in the participle. aus-, um-, zu-, an-, auf- are separable — they jump to the end of the sentence.",
+      "Example1_DE": "Ich mache das Fenster zu. Ich fülle das Formular aus.",
+      "Example1_EN": "I'm closing the window. I'm filling in the form.",
+      "Example2_DE": "Ich unterschreibe den Vertrag. Wir besichtigen die Wohnung.",
+      "Example2_EN": "I'm signing the contract. We're viewing the flat.",
+      "Notes": "Participles show the difference clearly: separable → ge- goes between prefix and stem (ausgefüllt, zugemacht, umgezogen); inseparable → no ge- at all (unterschrieben, besichtigt, vermietet)."
+    },
+    {
+      "Chapter": "9",
+      "Question": "How do you say what something is made of?",
+      "Rule": "aus + Dativ describes the material something is made from.",
+      "Example1_DE": "Die Treppe ist aus Holz.",
+      "Example1_EN": "The stairs are made of wood.",
+      "Example2_DE": "Woraus ist der Tisch? – Er ist aus Metall.",
+      "Example2_EN": "What's the table made of? – It's made of metal.",
+      "Notes": "Same word as aus meaning 'from' a place (Ich komme aus Spanien) — different sense, always + Dativ either way."
+    },
+    {
+      "Chapter": "9",
+      "Question": "How do you say you're looking forward to something, versus being happy about something that already happened?",
+      "Rule": "sich freuen auf + Akkusativ = looking forward to a future event. sich freuen über + Akkusativ = being happy about something that has already happened.",
+      "Example1_DE": "Ich freue mich auf die neue Wohnung.",
+      "Example1_EN": "I'm looking forward to the new flat.",
+      "Example2_DE": "Wir freuen uns über das Geschenk.",
+      "Example2_EN": "We're happy about the gift.",
+      "Notes": "freuen is reflexive — the pronoun (mich, dich, sich, uns, euch, sich) always agrees with the subject: du freust dich, er freut sich, wir freuen uns."
+    },
+    {
+      "Chapter": "9",
+      "Question": "Why does the adjective get an -e in 'die neue Wohnung' but not change in 'die Wohnung ist neu'?",
+      "Rule": "After der/die/das in the nominative singular, an adjective directly before the noun always ends in -e, regardless of gender. A predicate adjective (after sein) never takes an ending.",
+      "Example1_DE": "der große Balkon · die neue Wohnung · das gemütliche Zimmer",
+      "Example1_EN": "the big balcony · the new flat · the cosy room",
+      "Example2_DE": "Der Balkon ist groß. Die Wohnung ist neu.",
+      "Example2_EN": "The balcony is big. The flat is new. (predicate position — no ending)",
+      "Notes": "This -e-only rule is specifically for nominative after der/die/das. Endings after ein/kein/possessives and in accusative/dative differ — a fuller pattern for later chapters."
+    }
+  ]
+}

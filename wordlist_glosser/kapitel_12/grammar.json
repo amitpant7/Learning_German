@@ -1,0 +1,62 @@
+{
+  "deck": "Learning German::Kapitel 12 - Grammar",
+  "model": "LG-Grammar",
+  "tags": ["Kapitel_12", "Netzwerk_A1"],
+  "notes": [
+    {
+      "Chapter": "12",
+      "Question": "How do you talk about boarding, transferring, and getting off a train — and their Perfekt?",
+      "Rule": "einsteigen, umsteigen, aussteigen, abfahren and zurückfahren are all separable verbs: the prefix jumps to the end in present tense. All of them take sein in the Perfekt, because they describe movement or a change of state.",
+      "Example1_DE": "Ich steige in Frankfurt um.",
+      "Example1_EN": "I'm changing trains in Frankfurt.",
+      "Example2_DE": "Ich bin in Frankfurt umgestiegen und dann in den falschen Zug eingestiegen.",
+      "Example2_EN": "I changed trains in Frankfurt and then boarded the wrong train.",
+      "Notes": "Commands split the same way: Steig ein! Steig aus! Fahr ab! Perfekt: ist eingestiegen, ist ausgestiegen, ist abgefahren, ist umgestiegen, ist zurückgefahren.",
+      "Image": ""
+    },
+    {
+      "Chapter": "12",
+      "Question": "What's the difference between 'denn' and 'weil' for saying 'because'?",
+      "Rule": "Both mean \"because\", but denn is a coordinating conjunction — the word order stays normal (verb stays in position 2). weil is subordinating and sends the verb to the very end.",
+      "Example1_DE": "Ich bleibe zu Hause, denn es regnet.",
+      "Example1_EN": "I'm staying home, because it's raining.",
+      "Example2_DE": "Ich bleibe zu Hause, weil es regnet.",
+      "Example2_EN": "I'm staying home because it's raining.",
+      "Notes": "Same meaning, different grammar: after \"denn\" the sentence continues like two independent clauses; after \"weil\" the verb moves to the end (es regnet → weil es regnet).",
+      "Image": ""
+    },
+    {
+      "Chapter": "12",
+      "Question": "How do you say a place is located 'in the North/South/East/West'?",
+      "Rule": "Norden, Süden, Osten and Westen are masculine nouns. To say where something is located, use liegen + im (in dem) + direction.",
+      "Example1_DE": "München liegt im Süden von Deutschland.",
+      "Example1_EN": "Munich is located in the South of Germany.",
+      "Example2_DE": "Hamburg liegt im Norden, Köln liegt im Westen.",
+      "Example2_EN": "Hamburg is in the North, Cologne is in the West.",
+      "Notes": "liegen is the standard verb for describing where a place is (not sein). All four directions take im: im Norden, im Süden, im Osten, im Westen.",
+      "Image": ""
+    },
+    {
+      "Chapter": "12",
+      "Question": "How do you describe the weather in German?",
+      "Rule": "Weather expressions use the impersonal subject es, either with a verb (es schneit, es regnet) or with es ist / es wird + adjective (es ist sonnig, es wird windig).",
+      "Example1_DE": "Es schneit und es ist sehr windig.",
+      "Example1_EN": "It's snowing and it's very windy.",
+      "Example2_DE": "Heute ist es bewölkt, aber morgen wird es sonnig.",
+      "Example2_EN": "Today it's cloudy, but tomorrow it will be sunny.",
+      "Notes": "\"es\" here is a dummy subject with no real meaning, like English weather \"it\". werden (wird) + adjective describes a forecast/change: es wird sonnig = it's going to turn sunny.",
+      "Image": ""
+    },
+    {
+      "Chapter": "12",
+      "Question": "What does 'erst' mean with time expressions, and how is it different from 'schon'?",
+      "Rule": "erst + time = \"not until X\" — the speaker sees the time as late or short. schon (already) is its opposite — it signals early.",
+      "Example1_DE": "Ich komme erst um 8 Uhr.",
+      "Example1_EN": "I'm not coming until 8 o'clock.",
+      "Example2_DE": "Ich bin schon um 6 Uhr fertig, aber er ist erst um 8 Uhr fertig.",
+      "Example2_EN": "I'm already done at 6, but he isn't done until 8.",
+      "Notes": "Also works with durations: \"Er ist erst seit einer Woche hier\" = he's only been here (for) a week — implies that's a short time, not a long one.",
+      "Image": ""
+    }
+  ]
+}

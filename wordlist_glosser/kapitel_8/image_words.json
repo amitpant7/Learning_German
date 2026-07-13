@@ -1,0 +1,67 @@
+{
+  "rauchen": {
+    "search_intent": "person smoking cigarette",
+    "score": 34,
+    "status": "added",
+    "image": "rauchen.jpg",
+    "source_url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NjM3MDU5LWltYWdlLWt3dnY5czRqLmpwZw.jpg",
+    "license": "cc0"
+  },
+  "verletzt": {
+    "search_intent": "injured person bandage",
+    "score": 34,
+    "status": "added",
+    "image": "verletzt.jpg",
+    "source_url": "https://live.staticflickr.com/2055/1988369604_254c74bab2.jpg",
+    "license": "by-nc-nd",
+    "note": "small World Bank attribution watermark, bottom-right, unobtrusive"
+  },
+  "untersuchen": {
+    "search_intent": "doctor examining patient",
+    "score": 24,
+    "status": "added",
+    "image": "untersuchen.jpg",
+    "source_url": "https://live.staticflickr.com/1556/26035101262_2d5c7d7e8e_b.jpg",
+    "license": "by-nc-nd"
+  },
+  "müde": {
+    "search_intent": "tired yawning person",
+    "score": 34,
+    "status": "skipped",
+    "reason": "2 candidates tried (Cuba street scene - cluttered/ambiguous; comedic yawn face with visible photographer watermark) - no clean unambiguous match"
+  },
+  "gefährlich": {
+    "search_intent": "danger warning sign",
+    "score": 24,
+    "status": "skipped",
+    "reason": "2 candidates tried (sign with heavy English text 'DANGER Confined space/No unauthorised access/Keep locked'; generic hazard photo also text-heavy) - rejected for English text leaking/adding noise"
+  },
+  "kontrollieren": {
+    "search_intent": "police officer checking documents",
+    "score": 22,
+    "status": "skipped",
+    "reason": "2 candidates tried (forestry/logging scene; train at station) - both wrong sense entirely"
+  },
+  "der Bauch": {"search_intent": "human stomach belly", "score": 34, "status": "added", "image": "bauch.jpg", "license": "by-nc-sa"},
+  "der Hals": {"search_intent": "human neck", "score": 34, "status": "added", "image": "hals-158dd15d21de62353774f5ee7f212c71da6936bd.jpg", "license": "by-sa"},
+  "der Körper": {"search_intent": "human body silhouette", "score": 34, "status": "added", "image": "koerper.jpg", "license": "cc0"},
+  "das Auge": {"search_intent": "human eye close up", "score": 34, "status": "added", "image": "auge.jpg", "license": "by-sa"},
+  "das Knie": {"search_intent": "human knee close up", "score": 34, "status": "added", "image": "knie-262c018f036865d5130c5d8450e0e843bc501de4.jpg", "license": "by-sa"},
+  "das Gesicht": {"search_intent": "smiling person face portrait", "score": 34, "status": "added", "image": "gesicht.jpg", "license": "by"},
+  "die Chips": {"search_intent": "bowl potato chips crisps", "score": 32, "status": "added", "image": "chips.jpg", "license": "by-nc-sa"},
+  "das Fenster": {"search_intent": "window house photo", "score": 34, "status": "added", "image": "fenster.jpg", "license": "by"},
+  "das Fieber": {"search_intent": "thermometer measuring temperature", "score": 24, "status": "added", "image": "fieber.jpg", "license": "by"},
+  "das Bein": {"search_intent": "human leg", "score": 34, "status": "skipped", "reason": "2 candidates tried (embroidery bone diagram; lightning/industrial crane scene) - both wrong sense"},
+  "der Finger": {"search_intent": "single finger pointing", "score": 34, "status": "skipped", "reason": "candidate showed a full hand silhouette not an isolated finger; retry search returned no new results"},
+  "der Fuß": {"search_intent": "human foot", "score": 34, "status": "skipped", "reason": "candidate was a reflexology chart with eyes drawn on toes; retry search returned no results"},
+  "die Hand": {"search_intent": "human hand palm", "score": 34, "status": "skipped", "reason": "2 candidates tried (watermarked thumbs-up illustration; hand holding a frog - distracting) - no clean match"},
+  "der Mund": {"search_intent": "human mouth open", "score": 34, "status": "skipped", "reason": "candidate was an Ultraman toy figure; retry search returned no results"},
+  "die Nase": {"search_intent": "human nose close up", "score": 34, "status": "skipped", "reason": "2 candidates tried (wasp insect macro; unrelated astronomy image) - both wrong sense"},
+  "der Kopf": {"search_intent": "human head portrait", "score": 34, "status": "skipped", "reason": "2 candidates tried (vintage anatomy engraving with lots of labels; disturbing knife-themed photo) - rejected for clutter/inappropriate content"},
+  "das Ohr": {"search_intent": "human ear close up", "score": 34, "status": "skipped", "reason": "2 candidates tried (deer ears - wrong species; river/rocks scene - wrong sense entirely)"},
+  "das Haar": {"search_intent": "human hair", "score": 34, "status": "skipped", "reason": "2 candidates tried (watermarked salon before/after photo; woman in wide-brim hat obscuring the hair) - no clean match"},
+  "der Zahn": {"search_intent": "tooth/teeth close up", "score": 34, "status": "skipped", "reason": "2 candidates tried (blurry deer photo mismatch; group of 8 people smiling - too cluttered for a single-subject card)"},
+  "der Rücken": {"search_intent": "human back", "score": 34, "status": "skipped", "reason": "2 candidates tried (unrelated back-anatomy embroidery; back photo with large English Bible-verse tattoo - rejected for text in image)"},
+  "der Honig": {"search_intent": "honey jar", "score": 32, "status": "skipped", "reason": "candidate actually showed peanut butter, not honey - wrong sense"},
+  "das Bett": {"search_intent": "bed bedroom", "score": 34, "status": "skipped", "reason": "candidate was a Halloween pumpkin face - query mismatch"}
+}

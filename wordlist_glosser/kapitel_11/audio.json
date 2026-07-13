@@ -1,0 +1,352 @@
+{
+  "gefallen": {
+    "audio": "[sound:gefallen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Jacke": {
+    "audio": "[sound:Jacke.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "eng": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Hemd": {
+    "audio": "[sound:Hemd.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Hose": {
+    "audio": "[sound:Hose.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Rock": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "stehen": {
+    "audio": "[sound:stehen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "T-Shirt": {
+    "audio": "[sound:T-Shirt.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "weit": {
+    "audio": "[sound:weit.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Geschichte": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Anzug": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "ausgehen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kleid": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kleidung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Pullover": {
+    "audio": "[sound:Pullover.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "tragen": {
+    "audio": "[sound:tragen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Bluse": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Jeans": {
+    "audio": "[sound:Jeans.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Mantel": {
+    "audio": "[sound:Mantel.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Mütze": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Schuh": {
+    "audio": "[sound:Schuh.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Stiefel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Tasche": {
+    "audio": "[sound:Tasche.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "gleich": {
+    "audio": "[sound:gleich.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Laden": {
+    "audio": "[sound:laden.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "also": {
+    "audio": "[sound:Firetongues-DE-EN-0118.mp3]",
+    "ipa": null,
+    "source": "languages_on_fire"
+  },
+  "besser": {
+    "audio": "[sound:besser.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "daneben": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "meinen": {
+    "audio": "[sound:meinen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "ankommen": {
+    "audio": "[sound:ankommen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "böse": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "empfehlen": {
+    "audio": "[sound:empfehlen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "ohne": {
+    "audio": "[sound:ohne.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "online": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "passen": {
+    "audio": "[sound:passen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Sache": {
+    "audio": "[sound:Sache.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "vorgestern": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "fernsehen": {
+    "audio": "[sound:Fernsehen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "ausziehen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "CD": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Jugendliche": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kamera": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kasse": {
+    "audio": "[sound:Kasse.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Kosmetik": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kugelschreiber": {
+    "audio": "[sound:Kugelschreiber.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Mode": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Parfüm": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Uhr": {
+    "audio": "[sound:Uhr.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Zeitschrift": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Produkt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Bleistift": {
+    "audio": "[sound:Bleistift.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "kaputt": {
+    "audio": "[sound:kaputt.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Papier": {
+    "audio": "[sound:Papier.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Tafel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "danken": {
+    "audio": "[sound:danken.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "kriegen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "auf sein": {
+    "audio": "[sound:auf sein.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "geschlossen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "öffnen": {
+    "audio": "[sound:öffnen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Schild": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "schließen": {
+    "audio": "[sound:schließen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "zu sein": {
+    "audio": "[sound:zu sein.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "auf jeden Fall": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Hauptstadt": {
+    "audio": "[sound:Hauptstadt.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "rund": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "bequem": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Haushalt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "unterwegs": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "einfach": {
+    "audio": "[sound:einfach.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "praktisch": {
+    "audio": "[sound:praktisch.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  }
+}

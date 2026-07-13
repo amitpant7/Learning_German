@@ -1,0 +1,107 @@
+{
+  "deck": "Learning German::Kapitel 3 - Grammar",
+  "model": "LG-Grammar",
+  "tags": ["Kapitel3"],
+  "notes": [
+    {
+      "Chapter": "3",
+      "Question": "How do you say where something is located (in the river, on the lake, at the church)?",
+      "Rule": "Use <b>in / auf / an + Dativ</b> for location (no movement). The article changes: der/das → <b>dem</b>, die → <b>der</b>, die (Pl.) → <b>den</b> (+n on noun).",
+      "Example1_DE": "Die Schiffe fahren <b>auf dem</b> Fluss.",
+      "Example1_EN": "The ships sail on the river.",
+      "Example2_DE": "Wir wohnen <b>im</b> Hotel.",
+      "Example2_EN": "We're staying in the hotel.",
+      "Notes": "Common contractions: <b>in dem = im</b>, <b>an dem = am</b>. <b>auf dem</b> stays as is. These prepositions take Dativ for location, Akkusativ for direction."
+    },
+    {
+      "Chapter": "3",
+      "Question": "How do you say you're going to a city or country?",
+      "Rule": "Use <b>nach + city/country name</b> (no article for most countries). Pair it with a verb of motion: fahren, gehen, fliegen.",
+      "Example1_DE": "Der Zug fährt <b>nach</b> Berlin.",
+      "Example1_EN": "The train is going to Berlin.",
+      "Example2_DE": "Wir fliegen <b>nach</b> Spanien.",
+      "Example2_EN": "We're flying to Spain.",
+      "Notes": "Exceptions — countries with articles use <b>in die</b>: in die Schweiz, in die Türkei, in die USA. For 'going home' use <b>nach Hause</b>; for 'being at home' use <b>zu Hause</b>."
+    },
+    {
+      "Chapter": "3",
+      "Question": "How do you tell someone to do something (Imperative)?",
+      "Rule": "<b>Sie-form</b> (formal): infinitive + Sie → <i>Gehen Sie!</i> &nbsp;&nbsp; <b>du-form</b>: drop -en/-st → <i>Geh!</i> &nbsp;&nbsp; <b>ihr-form</b>: present-tense ihr form, no pronoun → <i>Geht!</i>",
+      "Example1_DE": "<b>Gehen Sie</b> geradeaus, dann links!",
+      "Example1_EN": "Go straight ahead, then left! (formal)",
+      "Example2_DE": "<b>Geh</b> geradeaus!",
+      "Example2_EN": "Go straight ahead! (du, informal)",
+      "Notes": "Strong verbs keep the e→i/ie vowel change in du-form: lesen → <b>Lies!</b>, sehen → <b>Sieh!</b>, nehmen → <b>Nimm!</b>. The Sie-form keeps the infinitive intact."
+    },
+    {
+      "Chapter": "3",
+      "Question": "How do you say 'this' or 'these' to point things out?",
+      "Rule": "<b>dieser / diese / dieses / diese (Pl.)</b> — endings match der/die/das/die. Used when pointing or distinguishing from another item.",
+      "Example1_DE": "<b>Dieser</b> Film ist sehr gut.",
+      "Example1_EN": "This film is very good.",
+      "Example2_DE": "<b>Diese</b> Stadt ist schön.",
+      "Example2_EN": "This city is beautiful.",
+      "Notes": "Endings change by case: <b>diesen</b> Film (Akk. m), <b>diesem</b> Hotel (Dat. n), <b>dieser</b> Stadt (Dat. f). Always copy the der-word ending."
+    },
+    {
+      "Chapter": "3",
+      "Question": "How do you say 'his', 'her', 'its' in German?",
+      "Rule": "<b>sein/seine</b> = his (or 'its' for a masc./neut. owner). <b>ihr/ihre</b> = her, their (or 'its' for a fem. owner). Endings match 'ein/eine' and agree with the <i>following</i> noun, not the owner.",
+      "Example1_DE": "Der Regisseur präsentiert <b>seinen</b> Film.",
+      "Example1_EN": "The director presents his film.",
+      "Example2_DE": "Die Stadthalle zeigt <b>ihre</b> Produktionen.",
+      "Example2_EN": "The town hall shows its productions.",
+      "Notes": "Owner-based, ending-based: <b>seinen</b> Film (because Film is masc. & Akkusativ), <b>seine</b> Frau (fem. nominative). Like 'ein/eine': no ending in m/n nominative; -e in fem./plural."
+    },
+    {
+      "Chapter": "3",
+      "Question": "How do you say 'until' a year vs. 'up to' a measurement?",
+      "Rule": "Bare <b>bis</b> before a date or time: <i>bis 2016, bis Montag, bis 8 Uhr</i>. Use <b>bis zu + Dativ</b> before a measurement: <i>bis zu 100 Meter</i>.",
+      "Example1_DE": "Bauzeit: <b>bis</b> 2016.",
+      "Example1_EN": "Construction period: until 2016.",
+      "Example2_DE": "Der Turm ist <b>bis zu</b> 120 Meter hoch.",
+      "Example2_EN": "The tower is up to 120 metres high.",
+      "Notes": "bis is also used in farewells: <i>bis morgen</i> (until tomorrow), <i>bis später</i> (until later)."
+    },
+    {
+      "Chapter": "3",
+      "Question": "What does 'über' mean — over, more than, or about?",
+      "Rule": "<b>über + number (Akkusativ)</b> = 'over / more than'. <b>über + noun (Akkusativ)</b> = 'about (a topic)'. <b>über + Dativ</b> = physically above (location).",
+      "Example1_DE": "Der Turm ist <b>über</b> 160 Jahre alt.",
+      "Example1_EN": "The tower is over 160 years old.",
+      "Example2_DE": "Sammeln Sie Informationen <b>über</b> Ihre Stadt.",
+      "Example2_EN": "Collect information about your city.",
+      "Notes": "40.000 Filmfans sehen an 10 Tagen <b>über</b> 100 Filme — '<b>über</b>' = 'more than'. With movement <i>über die Brücke</i> = across the bridge (Akkusativ)."
+    },
+    {
+      "Chapter": "3",
+      "Question": "How do you ask for and give directions?",
+      "Rule": "Ask: <b>Wie komme ich zu...?</b> or <b>Wo ist...?</b>. Answer with imperative + <b>links, rechts, geradeaus</b>. The preposition <b>zu</b> takes Dativ: <i>zum</i> = zu + dem (m/n), <i>zur</i> = zu + der (f).",
+      "Example1_DE": "Wie komme ich <b>zum</b> Bahnhof? — Gehen Sie geradeaus, dann links!",
+      "Example1_EN": "How do I get to the train station? — Go straight ahead, then left!",
+      "Example2_DE": "Wo ist die Kirche? — Die Kirche ist <b>rechts neben</b> dem Park.",
+      "Example2_EN": "Where is the church? — The church is to the right of the park.",
+      "Notes": "Useful position words: <b>neben</b> (next to), <b>vor</b> (in front of), <b>hinter</b> (behind), <b>zwischen</b> (between). All take Dativ for location."
+    },
+    {
+      "Chapter": "3",
+      "Question": "How do you form ordinal numbers (1st, 2nd, 3rd...)?",
+      "Rule": "For 1–19, add <b>-te</b> to the number; for 20+, add <b>-ste</b>. The article and ending match the noun: <i>der erste Tag, das erste Mal, am ersten Mai</i>.",
+      "Example1_DE": "Das <b>erste</b> Mal in Hamburg.",
+      "Example1_EN": "The first time in Hamburg.",
+      "Example2_DE": "Heute ist der <b>dritte</b> Mai.",
+      "Example2_EN": "Today is the third of May.",
+      "Notes": "Irregulars: 1 → <b>erste</b>, 3 → <b>dritte</b>, 7 → <b>siebte</b> (not siebente), 8 → <b>achte</b> (no doubled t). Written: <b>1.</b> = erste, <b>2.</b> = zweite."
+    },
+    {
+      "Chapter": "3",
+      "Question": "How do you say 'in front of' something?",
+      "Rule": "<b>vor + Dativ</b> = 'in front of' (location, no movement). Article changes: der/das → <b>dem</b>, die → <b>der</b>.",
+      "Example1_DE": "<b>Vor dem</b> Nomen steht der Artikel.",
+      "Example1_EN": "Before the noun comes the article.",
+      "Example2_DE": "Wir treffen uns <b>vor dem</b> Rathaus.",
+      "Example2_EN": "We're meeting in front of the town hall.",
+      "Notes": "vor is also a <b>Wechselpräposition</b>: vor + Akkusativ for movement towards. <i>vor</i> also means 'ago': <i>vor zwei Jahren</i> = two years ago."
+    }
+  ]
+}

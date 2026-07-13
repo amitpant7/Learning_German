@@ -1,0 +1,902 @@
+{
+  "Apfelsaft": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Banane": {
+    "audio": "[sound:Banane.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Brötchen": {
+    "audio": "[sound:Brötchen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Butter": {
+    "audio": "[sound:Butter.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Cola": {
+    "audio": "[sound:Cola.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Ei": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Essig": {
+    "audio": "[sound:Essig.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Fleisch": {
+    "audio": "[sound:Fleisch.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Frühstück": {
+    "audio": "[sound:Frühstück.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Gemüse": {
+    "audio": "[sound:Gemüse.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "guten Appetit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Joghurt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kartoffel": {
+    "audio": "[sound:Kartoffel.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Käse": {
+    "audio": "[sound:Käse.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Lebensmittel": {
+    "audio": "[sound:Lebensmittel.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Marmelade": {
+    "audio": "[sound:Marmelade.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Milch": {
+    "audio": "[sound:Milch.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Mittagessen": {
+    "audio": "[sound:Mittagessen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Müsli": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Öl": {
+    "audio": "[sound:Öl.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Orangensaft": {
+    "audio": "[sound:Orangensaft.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Pfeffer": {
+    "audio": "[sound:Pfeffer.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Salz": {
+    "audio": "[sound:Salz.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Tee": {
+    "audio": "[sound:Tee.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "verbinden": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Wasser": {
+    "audio": "[sound:Wasser.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Muttersprache": {
+    "audio": "[sound:Muttersprache.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Bäckerei": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "einkaufen": {
+    "audio": "[sound:einkaufen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Metzgerei": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Supermarkt": {
+    "audio": "[sound:Supermarkt.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Abendessen": {
+    "audio": "[sound:Abendessen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Brot": {
+    "audio": "[sound:Brot.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Gurke": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kaffee": {
+    "audio": "[sound:Kaffee.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Keks": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kuchen": {
+    "audio": "[sound:Kuchen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Sahne": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Salat": {
+    "audio": "[sound:Salat.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Schinken": {
+    "audio": "[sound:Schinken.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Schokolade": {
+    "audio": "[sound:Schokolade.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Suppe": {
+    "audio": "[sound:Suppe.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Tomate": {
+    "audio": "[sound:Tomate.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Wurst": {
+    "audio": "[sound:Wurst.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Zucker": {
+    "audio": "[sound:Zucker.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Apfel": {
+    "audio": "[sound:Apfel.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Geschäft": {
+    "audio": "[sound:Geschäft.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "kaufen": {
+    "audio": "[sound:kaufen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "bis später": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Einladung": {
+    "audio": "[sound:Einladung.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Essen": {
+    "audio": "[sound:essen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "fertig": {
+    "audio": "[sound:fertig.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "gleich": {
+    "audio": "[sound:gleich.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "grillen": {
+    "audio": "[sound:grillen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Nachricht": {
+    "audio": "[sound:Nachricht.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "uns": {
+    "audio": "[sound:uns.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "vielleicht": {
+    "audio": "[sound:vielleicht.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Zeit": {
+    "audio": "[sound:Zeit.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "alles": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "brauchen": {
+    "audio": "[sound:brauchen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Einkaufszettel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Getränk": {
+    "audio": "[sound:Getränk.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Grillparty": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "mehr": {
+    "audio": "[sound:mehr.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "planen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "stimmen": {
+    "audio": "[sound:stimmen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "teuer": {
+    "audio": "[sound:teuer.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Einkauf": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Birne": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Fisch": {
+    "audio": "[sound:Fisch.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Hähnchen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Olive": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Pommes frites": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Reis": {
+    "audio": "[sound:Reis.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "schmecken": {
+    "audio": "[sound:schmecken.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "süß": {
+    "audio": "[sound:süß.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "essen": {
+    "audio": "[sound:essen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "zusammen": {
+    "audio": "[sound:zusammen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Saft": {
+    "audio": "[sound:Saft.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Cent": {
+    "audio": "[sound:Cent.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "dort": {
+    "audio": "[sound:dort.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "drankommen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Einkaufswagen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Emmentaler": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "etwas": {
+    "audio": "[sound:etwas.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Gramm": {
+    "audio": "[sound:Gramm.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Kassenzettel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "kosten": {
+    "audio": "[sound:kosten.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "möchten": {
+    "audio": "[sound:Firetongues-DE-EN-0070c.mp3]",
+    "ipa": null,
+    "source": "languages_on_fire"
+  },
+  "nehmen": {
+    "audio": "[sound:nehmen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Preis": {
+    "audio": "[sound:Preis.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "sonst": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Stück": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Tüte": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "wechseln": {
+    "audio": "[sound:wechseln.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "wie viel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Limonade": {
+    "audio": "[sound:Limonade.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "recherchieren": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Becher": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Dose": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Fett": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kilo": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kilogramm": {
+    "audio": "[sound:Kilogramm.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Liter": {
+    "audio": "[sound:Liter.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Maß": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Packung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Verpackung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "gleichfalls": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "lecker": {
+    "audio": "[sound:lecker.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "satt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Mahlzeit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "prost": {
+    "audio": "[sound:prost.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "zum Wohl": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Frau": {
+    "audio": "[sound:Frau.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Mann": {
+    "audio": "[sound:Mann.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "trinken": {
+    "audio": "[sound:trinken.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "abends": {
+    "audio": "[sound:abends.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "allein": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Arbeit": {
+    "audio": "[sound:Arbeit.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "asiatisch": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Döner": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "frühstücken": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "gesund": {
+    "audio": "[sound:gesund.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "halb": {
+    "audio": "[sound:halb.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Kantine": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "manchmal": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Mittag": {
+    "audio": "[sound:Mittag.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "mittags": {
+    "audio": "[sound:mittags.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "mögen": {
+    "audio": "[sound:mögen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "morgens": {
+    "audio": "[sound:morgens.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "nachmittags": {
+    "audio": "[sound:nachmittags.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "nichts": {
+    "audio": "[sound:nichts.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "nur": {
+    "audio": "[sound:nur.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Obst": {
+    "audio": "[sound:Obst.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Pizza": {
+    "audio": "[sound:Pizza.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "schlafen": {
+    "audio": "[sound:schlafen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Sushi": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "vormittags": {
+    "audio": "[sound:vormittags.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "wach": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "wenig": {
+    "audio": "[sound:wenig.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "erzählen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Vormittag": {
+    "audio": "[sound:Vormittag.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Paar": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Thema": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "einfallen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "frei": {
+    "audio": "[sound:frei.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "rund um": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "als": {
+    "audio": "[sound:als.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Altstadt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Arbeitszeit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "beantworten": {
+    "audio": "[sound:beantworten.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Champignon": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Chef": {
+    "audio": "[sound:Chef.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Chefin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Dessert": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "echt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Fischgericht": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "frisch": {
+    "audio": "[sound:frisch.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Gericht": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "helfen": {
+    "audio": "[sound:helfen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "klein": {
+    "audio": "[sound:klein.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "kreativ": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "länger": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "natürlich": {
+    "audio": "[sound:natürlich.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "nett": {
+    "audio": "[sound:nett.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "normalerweise": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "probieren": {
+    "audio": "[sound:probieren.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "schälen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "schneiden": {
+    "audio": "[sound:schneiden.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Spaß": {
+    "audio": "[sound:Spaß.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "stressig": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Team": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Uhr": {
+    "audio": "[sound:Uhr.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "waschen": {
+    "audio": "[sound:waschen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "wichtig": {
+    "audio": "[sound:wichtig.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "zubereiten": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "zurück": {
+    "audio": "[sound:zurück.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Zwiebel": {
+    "audio": "[sound:Zwiebel.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "führen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Vorliebe": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  }
+}

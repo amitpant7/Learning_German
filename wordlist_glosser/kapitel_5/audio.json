@@ -1,0 +1,747 @@
+{
+  "Alltag": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "besuchen": {
+    "audio": "[sound:besuchen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Bibliothek": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "duschen": {
+    "audio": "[sound:duschen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Familie": {
+    "audio": "[sound:Familie.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Mensa": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Oma": {
+    "audio": "[sound:Oma.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "treffen": {
+    "audio": "[sound:treffen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Uni": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "nummerieren": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "lange": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Zeitung": {
+    "audio": "[sound:Zeitung.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "zu Mittag essen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "abwechselnd": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Büro": {
+    "audio": "[sound:Büro.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Uhrzeit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "vor": {
+    "audio": "[sound:vor.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "inoffiziell": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "kurz": {
+    "audio": "[sound:kurz.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "nach": {
+    "audio": "[sound:nach.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "offiziell": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "spät": {
+    "audio": "[sound:spät.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Uhr": {
+    "audio": "[sound:Uhr.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Viertel": {
+    "audio": "[sound:Viertel.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Englisch-Test": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Geburtstag": {
+    "audio": "[sound:Geburtstag.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Geige": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Geigenunterricht": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kalender": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Mathe-Test": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Mutter": {
+    "audio": "[sound:Mutter.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Onkel": {
+    "audio": "[sound:Onkel.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Spiel": {
+    "audio": "[sound:Spiel.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Training": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Trompete": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "wie lange": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "bleiben": {
+    "audio": "[sound:bleiben.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Eltern": {
+    "audio": "[sound:Eltern.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "falsch": {
+    "audio": "[sound:falsch.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Kind": {
+    "audio": "[sound:Kind.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "krank": {
+    "audio": "[sound:krank.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Musikschule": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Sohn": {
+    "audio": "[sound:Sohn.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "telefonieren": {
+    "audio": "[sound:telefonieren.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Tochter": {
+    "audio": "[sound:Tochter.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Trompetenunterricht": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Vater": {
+    "audio": "[sound:Vater.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "zu Hause": {
+    "audio": "[sound:zu Hause.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "beschreiben": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Bruder": {
+    "audio": "[sound:Bruder.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "gehen": {
+    "audio": "[sound:gehen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "ledig": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Possessivartikel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Schwester": {
+    "audio": "[sound:Schwester.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Techniker": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Technikerin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "verheiratet": {
+    "audio": "[sound:verheiratet.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Geschwister": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Großeltern": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Großmutter": {
+    "audio": "[sound:Großmutter.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Großvater": {
+    "audio": "[sound:Großvater.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Opa": {
+    "audio": "[sound:Opa.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Verwandte": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Fantasie": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Baby": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Junge": {
+    "audio": "[sound:Junge.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Mädchen": {
+    "audio": "[sound:Mädchen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Regel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Wortende": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Ball": {
+    "audio": "[sound:Ball.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Gästebuch": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Homepage": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Hund": {
+    "audio": "[sound:Hund.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Motorrad": {
+    "audio": "[sound:Motorrad.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Sport": {
+    "audio": "[sound:Sport.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "unser": {
+    "audio": "[sound:unser.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "willkommen": {
+    "audio": "[sound:willkommen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "cool": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Eintrag": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "euer": {
+    "audio": "[sound:euer.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Familienfoto": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Hamster": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Maus": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Saxofon": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "süß": {
+    "audio": "[sound:süß.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Tour": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Karte": {
+    "audio": "[sound:Karte.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "plus": {
+    "audio": "[sound:Plus.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Pronomen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Stapel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "ziehen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Gruß": {
+    "audio": "[sound:Gruß.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Hausaufgabe": {
+    "audio": "[sound:Hausaufgabe.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "können": {
+    "audio": "[sound:können.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "lieb": {
+    "audio": "[sound:lieb.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Modalverb": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "müssen": {
+    "audio": "[sound:müssen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "nächste": {
+    "audio": "[sound:nächste.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Problem": {
+    "audio": "[sound:Problem.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Stress": {
+    "audio": "[sound:Stress.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "wollen": {
+    "audio": "[sound:wollen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "ja": {
+    "audio": "[sound:ja.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Party": {
+    "audio": "[sound:Party.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "dreimal": {
+    "audio": "[sound:dreimal.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Idee": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "leidtun": {
+    "audio": "[sound:leidtun.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "schade": {
+    "audio": "[sound:schade.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Sprachkurs": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "verschieden": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Aussage": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "frei": {
+    "audio": "[sound:frei.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "haben": {
+    "audio": "[sound:haben.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "noch mal": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Praxis": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "tun": {
+    "audio": "[sound:tun.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "ab": {
+    "audio": "[sound:ab.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "höflich": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Höflichkeit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kunde": {
+    "audio": "[sound:Kunde.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Kundin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "offen": {
+    "audio": "[sound:offen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Rollenkarte": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Sprachschule": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Telefongespräch": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "überlegen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "unhöflich": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "vereinbaren": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "vorbereiten": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "vorher": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Bar": {
+    "audio": "[sound:Bar.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Besprechung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "da sein": {
+    "audio": "[sound:da sein.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Minute": {
+    "audio": "[sound:Minute.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Pünktlichkeit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "sitzen": {
+    "audio": "[sound:sitzen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "zu": {
+    "audio": "[sound:zu.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "halbe Stunde": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Sekunde": {
+    "audio": "[sound:Sekunde.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Verspätung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Zeitangabe": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "entschuldigen": {
+    "audio": "[sound:entschuldigen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "gut": {
+    "audio": "[sound:gut.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "machen": {
+    "audio": "[sound:machen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "pünktlich": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "um": {
+    "audio": "[sound:um.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "auf Wiederhören": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Satzende": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Satzklammer": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Tageszeit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  }
+}

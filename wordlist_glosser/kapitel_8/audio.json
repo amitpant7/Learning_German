@@ -1,0 +1,92 @@
+{
+  "versuchen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "untersuchen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Deutsche": {
+    "audio": "[sound:Deutsche.mp3]",
+    "ipa": "die Deutsche<",
+    "source": "german360"
+  },
+  "Erlaubnis": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "sofort": {
+    "audio": "[sound:sofort.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "total": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "erlaubt sein": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "gegen": {
+    "audio": "[sound:gegen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "rauchen": {
+    "audio": "[sound:rauchen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "zweimal": {
+    "audio": "[sound:zweimal.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "wiederholen": {
+    "audio": "[sound:wiederholen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "bekommen": {
+    "audio": "[sound:bekommen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "verletzt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "kontrollieren": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "müde": {
+    "audio": "[sound:müde.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "gefährlich": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "vergessen": {
+    "audio": "[sound:vergessen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "mindestens": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  }
+}

@@ -1,0 +1,107 @@
+{
+  "deck": "Learning German::Kapitel 5 - Grammar",
+  "model": "LG-Grammar",
+  "tags": ["Kapitel5"],
+  "notes": [
+    {
+      "Chapter": "5",
+      "Question": "How do you tell the time informally? (vor, nach, Viertel, halb)",
+      "Rule": "Use <b>nach</b> (past) and <b>vor</b> (to) with the minutes. <b>Viertel</b> = quarter, <b>halb</b> = half. Watch out: <b>halb</b> counts towards the NEXT hour, so <b>halb drei</b> = 2:30 (halfway to three).",
+      "Example1_DE": "Es ist <b>Viertel nach</b> sechs.",
+      "Example1_EN": "It's a quarter past six. (6:15)",
+      "Example2_DE": "Es ist <b>halb drei</b>.",
+      "Example2_EN": "It's half past two. (2:30 — not 3:30!)",
+      "Notes": "fünf <b>vor</b> zwei = 1:55 · zwanzig <b>nach</b> sieben = 7:20 · <b>Viertel vor</b> neun = 8:45. Ask the time: <b>Wie spät ist es?</b> or <b>Wie viel Uhr ist es?</b>"
+    },
+    {
+      "Chapter": "5",
+      "Question": "What's the difference between official and informal time?",
+      "Rule": "<b>Official</b> (timetables, 24-hour clock): hour + <b>Uhr</b> + minutes → <b>14 Uhr 30</b>. <b>Informal</b> (everyday, 12-hour): uses vor / nach / Viertel / halb → <b>halb drei</b>.",
+      "Example1_DE": "Der Zug fährt um <b>14 Uhr 30</b>.",
+      "Example1_EN": "The train leaves at 14:30. (official)",
+      "Example2_DE": "Wir treffen uns um <b>halb drei</b>.",
+      "Example2_EN": "We're meeting at half past two. (informal)",
+      "Notes": "Official always puts <b>Uhr</b> between the hour and the minutes. German has no am/pm — context or the 24-hour form makes it clear."
+    },
+    {
+      "Chapter": "5",
+      "Question": "What do können, müssen and wollen mean, and how do they conjugate?",
+      "Rule": "<b>können</b> = can / be able to · <b>müssen</b> = must / have to · <b>wollen</b> = want to. Modal verbs change their vowel in the singular, and the <b>ich</b> and <b>er/sie/es</b> forms are <b>identical</b> (no ending).",
+      "Example1_DE": "Ich <b>kann</b> gut schwimmen. Er <b>kann</b> gut schwimmen.",
+      "Example1_EN": "I can / he can swim well. (ich form = er form)",
+      "Example2_DE": "Ich <b>muss</b> heute arbeiten.",
+      "Example2_EN": "I have to work today.",
+      "Notes": "können: kann, kannst, kann, können, könnt, können · müssen: muss, musst, muss, müssen, müsst, müssen · wollen: will, willst, will, wollen, wollt, wollen."
+    },
+    {
+      "Chapter": "5",
+      "Question": "Where do the verbs go in a sentence with a modal verb?",
+      "Rule": "The <b>modal verb</b> is conjugated in <b>position 2</b>; the <b>main verb</b> goes to the <b>end</b> as an <b>infinitive</b>. This frame is called the <b>Satzklammer</b> (sentence bracket).",
+      "Example1_DE": "Ich <b>kann</b> morgen <b>telefonieren</b>.",
+      "Example1_EN": "I can call tomorrow.",
+      "Example2_DE": "Wir <b>wollen</b> ins Kino <b>gehen</b>.",
+      "Example2_EN": "We want to go to the cinema.",
+      "Notes": "Everything else sits between the two verbs. In questions the bracket stays: <b>Kannst</b> du morgen <b>kommen</b>?"
+    },
+    {
+      "Chapter": "5",
+      "Question": "How do the possessive articles work? (mein, dein, sein, ihr, unser, euer)",
+      "Rule": "<b>mein</b> (my), <b>dein</b> (your sg.), <b>sein</b> (his/its), <b>ihr</b> (her/their), <b>unser</b> (our), <b>euer</b> (your pl.), <b>Ihr</b> (your formal). They take <b>ein-word endings</b>: no ending for masculine/neuter, <b>-e</b> for feminine and plural.",
+      "Example1_DE": "<b>mein</b> Vater · <b>meine</b> Mutter · <b>mein</b> Kind · <b>meine</b> Eltern",
+      "Example1_EN": "my father (m) / mother (f) / child (n) / parents (pl)",
+      "Example2_DE": "Ist das <b>dein</b> Hund? — <b>Sein</b> Hund ist süß.",
+      "Example2_EN": "Is that your dog? — His dog is cute.",
+      "Notes": "<b>sein</b> = his, <b>ihr</b> = her — don't mix them up! Accusative masculine adds <b>-en</b>: Ich besuche <b>meinen</b> Bruder. <b>euer</b> drops the second e before an ending → <b>eure</b> Tour."
+    },
+    {
+      "Chapter": "5",
+      "Question": "What's the difference between 'wollen' and 'möchten'?",
+      "Rule": "Both mean 'want', but <b>möchten</b> (would like) is <b>polite and softer</b>, while <b>wollen</b> (want) is <b>direct and stronger</b>. Use <b>möchten</b> in shops, restaurants and requests.",
+      "Example1_DE": "Ich <b>möchte</b> einen Kaffee, bitte.",
+      "Example1_EN": "I'd like a coffee, please. (polite)",
+      "Example2_DE": "Ich <b>will</b> jetzt nach Hause.",
+      "Example2_EN": "I want to go home now. (direct)",
+      "Notes": "<b>möchten</b> is the polite form of <b>mögen</b>. Both are modal verbs and send the main verb to the end: Ich <b>möchte</b> einen Termin <b>vereinbaren</b>."
+    },
+    {
+      "Chapter": "5",
+      "Question": "How do you say something starts 'from' a certain time onward?",
+      "Rule": "Use <b>ab</b> (+ Dativ) for an open-ended starting point in time — 'from … on'.",
+      "Example1_DE": "Heute <b>ab</b> 16 Uhr bin ich beim Friseur.",
+      "Example1_EN": "Today I'm at the hairdresser's from 4 p.m. on.",
+      "Example2_DE": "<b>Ab</b> Montag habe ich Urlaub.",
+      "Example2_EN": "From Monday on I'm on holiday.",
+      "Notes": "Contrast: <b>um</b> = a point in time (um 16 Uhr) · <b>von … bis</b> = a span (von 9 bis 17 Uhr) · <b>ab</b> = a start with no end stated."
+    },
+    {
+      "Chapter": "5",
+      "Question": "How do you say something is 'too' much (too late, too expensive)?",
+      "Rule": "Put <b>zu</b> directly before an adjective to mean <b>'too'</b> (an excessive amount).",
+      "Example1_DE": "Er kommt <b>zu</b> spät.",
+      "Example1_EN": "He's coming too late.",
+      "Example2_DE": "Der Kaffee ist <b>zu</b> heiß.",
+      "Example2_EN": "The coffee is too hot.",
+      "Notes": "Don't confuse with <b>zu</b> = 'to' (zu Hause, zur Uni). Here <b>zu</b> + adjective always means 'too / excessively'."
+    },
+    {
+      "Chapter": "5",
+      "Question": "How do you apologize and respond to an apology?",
+      "Rule": "Say <b>Entschuldigung</b> (sorry) or <b>Es tut mir leid</b> (I'm sorry). To wave it off: <b>Macht nichts</b> / <b>Schon gut</b> / <b>Kein Problem</b> (it doesn't matter).",
+      "Example1_DE": "<b>Entschuldigung</b>, ich habe Verspätung! — <b>Macht nichts.</b>",
+      "Example1_EN": "Sorry, I'm late! — It doesn't matter.",
+      "Example2_DE": "Das <b>tut mir leid</b>.",
+      "Example2_EN": "I'm sorry about that.",
+      "Notes": "Formal/polite form: <b>Entschuldigen Sie</b> (bitte). <b>leidtun</b> is separable: Es <b>tut</b> mir <b>leid</b>."
+    },
+    {
+      "Chapter": "5",
+      "Question": "How do you make an appointment (Termin) on the phone?",
+      "Rule": "Ask: <b>Kann ich einen Termin haben?</b> Check a time: <b>Haben Sie am … Zeit?</b> or <b>Passt Ihnen … Uhr?</b> End the call: <b>Auf Wiederhören.</b>",
+      "Example1_DE": "Guten Tag, <b>kann ich einen Termin haben</b>?",
+      "Example1_EN": "Hello, can I make an appointment?",
+      "Example2_DE": "<b>Passt Ihnen</b> Montag um 10 Uhr?",
+      "Example2_EN": "Does Monday at 10 o'clock work for you?",
+      "Notes": "Use <b>Sie</b> with doctors and offices. If nothing is free: <b>Leider ist … kein Termin frei</b> (unfortunately no appointment is available)."
+    }
+  ]
+}

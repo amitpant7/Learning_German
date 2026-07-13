@@ -1,0 +1,106 @@
+{
+  "_comment": "K10 image shortlist. Abstract chapter (jobs/study) — 17 of 91 words made the C>=2 cut, quality over quota like K7. Status filled in after QA.",
+  "fliegen": {
+    "query": "airplane flying sky",
+    "status": "accepted:k10_fliegen.jpg",
+    "url": "https://live.staticflickr.com/8750/16936117760_c8f974a7e4.jpg",
+    "license": "by-sa"
+  },
+  "die Baustelle, -n": {
+    "query": "building construction site scaffolding crane",
+    "status": "accepted:k10_baustelle.jpg (cand 2)",
+    "url": "https://live.staticflickr.com/52/132069821_8f1ddfe6d5_b.jpg",
+    "license": "by"
+  },
+  "das Kaufhaus, \"-er": {
+    "query": "department store interior escalator",
+    "status": "skipped: cand1 cluttered street HDR, cand2 wrong sense (staircase)",
+    "url": "",
+    "license": ""
+  },
+  "die Werkstatt, \"-en": {
+    "query": "mechanic repairing car workshop",
+    "status": "skipped: cand1 too dark b/w, cand2 person-portrait not workshop",
+    "url": "",
+    "license": ""
+  },
+  "das Karussell, -s": {
+    "query": "carousel merry-go-round fairground",
+    "status": "accepted:k10_karussell.jpg",
+    "url": "https://live.staticflickr.com/4047/4689193322_53f1a7b280_b.jpg",
+    "license": "by"
+  },
+  "die Bühne, -n": {
+    "query": "concert stage lights performance",
+    "status": "accepted:k10_buehne.jpg (cand 1 red curtain)",
+    "url": "https://live.staticflickr.com/3248/3074887475_ce7ed8e608_b.jpg",
+    "license": "by"
+  },
+  "die Oper, -n": {
+    "query": "opera house interior",
+    "status": "accepted:k10_oper.jpg",
+    "url": "https://live.staticflickr.com/7020/6609322923_9fb9869d6a_b.jpg",
+    "license": "by-sa"
+  },
+  "der Weihnachtsmarkt, \"-e": {
+    "query": "german christmas market stalls night",
+    "status": "skipped: cand1 wrong (coffee cup), cand2 English signage dominates",
+    "url": "",
+    "license": ""
+  },
+  "der Stollen, -": {
+    "query": "stollen christmas fruit cake powdered sugar",
+    "status": "accepted:k10_stollen.jpg",
+    "url": "https://live.staticflickr.com/2863/11634018244_5b78951c57_b.jpg",
+    "license": "by-sa"
+  },
+  "der Künstler, - / die Künstlerin, -nen": {
+    "query": "artist painting canvas studio",
+    "status": "accepted:k10_kuenstler.jpg (cand 1, posterized but unmistakable)",
+    "url": "https://live.staticflickr.com/2104/2344608864_5eb94fc2b9_b.jpg",
+    "license": "by-sa"
+  },
+  "segeln": {
+    "query": "sailboat sailing sea",
+    "status": "accepted:k10_segeln.jpg",
+    "url": "https://live.staticflickr.com/2711/4175418057_1ea18aef58_b.jpg",
+    "license": "by"
+  },
+  "der Tennisplatz, \"-e": {
+    "query": "tennis court net clay",
+    "status": "accepted:k10_tennisplatz.jpg (cand 2)",
+    "url": "https://live.staticflickr.com/1847/43859281035_45822c5225_b.jpg",
+    "license": "by"
+  },
+  "der Händler, - / die Händlerin, -nen": {
+    "query": "fruit vegetable market stall vendor",
+    "status": "skipped: cand1 cluttered bazaar w/ brand text, cand2 watermark",
+    "url": "",
+    "license": ""
+  },
+  "die Prüfung, -en": {
+    "query": "students writing exam classroom test",
+    "status": "accepted:k10_pruefung.jpg",
+    "url": "https://live.staticflickr.com/123/359572656_51a00dc2a6_b.jpg",
+    "license": "by"
+  },
+  "der Professor, Professoren / die Professorin, -nen": {
+    "query": "university lecture hall professor",
+    "status": "skipped: cand1 wrong (blackboard w/ Japanese), cand2 wrong (boutique)",
+    "url": "",
+    "license": ""
+  },
+  "der Spaziergang, \"-e": {
+    "query": "family walking park path",
+    "status": "accepted:k10_spaziergang.jpg (cand 2)",
+    "url": "https://live.staticflickr.com/5611/15131779154_803a4dcc45_b.jpg",
+    "license": "by-nc-sa"
+  },
+  "das Heft, -e": {
+    "query": "notebook pen",
+    "status": "skipped: 2 queries returned nothing, 3rd was a moleskine journal (wrong sense for school exercise book)",
+    "url": "",
+    "license": "",
+    "_note": "K9 spillover word, lives in Kapitel 9 deck"
+  }
+}

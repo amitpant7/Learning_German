@@ -1,0 +1,192 @@
+{
+  "Gepäck": {
+    "search_intent": "suitcase / luggage for travel",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/gepack_1.jpg"
+  },
+  "Geschirr": {
+    "search_intent": "camping cookware / dishes set",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/geschirr_1.jpg"
+  },
+  "Seife": {
+    "search_intent": "bar of soap",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/seife_1.jpg"
+  },
+  "Zelt": {
+    "search_intent": "camping tent outdoors",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/zelt_final.jpg"
+  },
+  "Ausweis": {
+    "search_intent": "ID card / identity card (not passport)",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Pass": {
+    "search_intent": "passport document booklet (not mountain pass)",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Doppelzimmer": {
+    "search_intent": "hotel room with two beds (pair w/ Einzelzimmer)",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/doppelzimmer_final.jpg"
+  },
+  "Einzelzimmer": {
+    "search_intent": "hotel room with one single bed (pair w/ Doppelzimmer)",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/einzelzimmer_final.jpg"
+  },
+  "einsteigen": {
+    "search_intent": "person boarding a train (pair w/ aussteigen)",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "aussteigen": {
+    "search_intent": "person getting off a train (pair w/ einsteigen)",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Bahnsteig": {
+    "search_intent": "train platform at station",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/bahnsteig_final.jpg"
+  },
+  "Gleis": {
+    "search_intent": "railway track / rails",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/gleis_final.jpg"
+  },
+  "Flughafen": {
+    "search_intent": "airport terminal building",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/flughafen_final.jpg"
+  },
+  "Flug": {
+    "search_intent": "airplane flying in sky",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/flug_final.jpg"
+  },
+  "Abfahrt": {
+    "search_intent": "departure board at train station (pair w/ Ankunft)",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/abfahrt_final.jpg"
+  },
+  "Ankunft": {
+    "search_intent": "arrival board at train station (pair w/ Abfahrt)",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/ankunft_final.jpg"
+  },
+  "Haltestelle": {
+    "search_intent": "bus or tram stop sign",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/haltestelle_final.jpg"
+  },
+  "Platz": {
+    "search_intent": "town square / plaza (not 'seat')",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/platz_final.jpg"
+  },
+  "Postkarte": {
+    "search_intent": "postcard",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/postkarte_2.jpg"
+  },
+  "Zoo": {
+    "search_intent": "zoo animal enclosure",
+    "status": "accepted",
+    "file": "kapitel_12/img_candidates/zoo_final.jpg"
+  },
+  "Sehenswürdigkeit": {
+    "search_intent": "famous landmark / tourist attraction",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Berg": {
+    "search_intent": "mountain peak",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Dorf": {
+    "search_intent": "small village houses",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Insel": {
+    "search_intent": "tropical island aerial view",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Landschaft": {
+    "search_intent": "scenic countryside landscape",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Strand": {
+    "search_intent": "sandy beach ocean",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Karte": {
+    "search_intent": "world map / atlas (geography sense, not payment card)",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "sonnig": {
+    "search_intent": "sunny blue sky (weather set w/ bewölkt/windig/schneien)",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "bewölkt": {
+    "search_intent": "cloudy overcast sky (weather set)",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "windig": {
+    "search_intent": "windy weather, flag or tree blowing (weather set)",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "schneien": {
+    "search_intent": "snow falling (weather set)",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Wolke": {
+    "search_intent": "single cloud in sky",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Schnee": {
+    "search_intent": "snow covered ground/landscape",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Himmelsrichtung": {
+    "search_intent": "compass rose showing cardinal directions (shared image w/ Norden/Osten/Süden/Westen)",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Norden": {
+    "search_intent": "compass rose (shared image, North)",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Osten": {
+    "search_intent": "compass rose (shared image, East)",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Süden": {
+    "search_intent": "compass rose (shared image, South)",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  },
+  "Westen": {
+    "search_intent": "compass rose (shared image, West)",
+    "status": "skipped",
+    "reason": "no new downloads — image sourcing scope was cut mid-chapter (2026-07-13) to stop the token/time cost of per-candidate vision QA; only words already downloaded before the cutoff were used"
+  }
+}

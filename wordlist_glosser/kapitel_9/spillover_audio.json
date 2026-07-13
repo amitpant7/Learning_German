@@ -1,0 +1,27 @@
+{
+  "WG": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Wohn-Situation": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "zufrieden": {
+    "audio": "[sound:zufrieden.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "zurzeit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Heft": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  }
+}

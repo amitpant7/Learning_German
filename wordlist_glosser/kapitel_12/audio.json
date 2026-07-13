@@ -1,0 +1,412 @@
+{
+  "ab": {
+    "audio": "[sound:ab.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Gepäck": {
+    "audio": "[sound:Gepäck.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Geschirr": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Seife": {
+    "audio": "[sound:Seife.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Zelt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "einpacken": {
+    "audio": "[sound:einpacken.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Stadtführung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Ausweis": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Doppelzimmer": {
+    "audio": "[sound:Doppelzimmer.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Einzelzimmer": {
+    "audio": "[sound:Einzelzimmer.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Papiere": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Pass": {
+    "audio": "[sound:Pass.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "reservieren": {
+    "audio": "[sound:reservieren.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Rezeption": {
+    "audio": "[sound:Rezeption.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "unten": {
+    "audio": "[sound:unten.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "wünschen": {
+    "audio": "[sound:wünschen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "spazieren gehen": {
+    "audio": "[sound:spazieren gehen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Vorschlag": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Schluss": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "einsteigen": {
+    "audio": "[sound:einsteigen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Haltestelle": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "umsteigen": {
+    "audio": "[sound:umsteigen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "benutzen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Nummer": {
+    "audio": "[sound:Nummer.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Platz": {
+    "audio": "[sound:Platz.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "abfahren": {
+    "audio": "[sound:abfahren.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Abfahrt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "alle": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Ankunft": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Ausgang": {
+    "audio": "[sound:Ausgang.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "aussteigen": {
+    "audio": "[sound:aussteigen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Bahnsteig": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Ecke": {
+    "audio": "[sound:Ecke.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Flughafen": {
+    "audio": "[sound:Flughafen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "gegenüber": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Gleis": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "denn": {
+    "audio": "[sound:denn.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Postkarte": {
+    "audio": "[sound:Postkarte.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Tante": {
+    "audio": "[sound:Tante.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Zoo": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kunst": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Sehenswürdigkeit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Auskunft": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "außerhalb": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Bekannte": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "erst": {
+    "audio": "[sound:erst.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "froh": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Jugendherberge": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "sauber": {
+    "audio": "[sound:sauber.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "übernachten": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "verpassen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "wecken": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "zurückfahren": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "gehören": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Reise": {
+    "audio": "[sound:Reise.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "wunderbar": {
+    "audio": "[sound:wunderbar.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Flug": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Himmelsrichtung": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "liegen": {
+    "audio": "[sound:liegen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Norden": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Osten": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Süden": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "vorne": {
+    "audio": "[sound:vorne.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Westen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Berg": {
+    "audio": "[sound:Berg.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "bewölkt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Grad": {
+    "audio": "[sound:Grad.mp3]",
+    "ipa": "das Grad<",
+    "source": "german360"
+  },
+  "schneien": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "sonnig": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Traum": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Wind": {
+    "audio": "[sound:Wind.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Wolke": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Schnee": {
+    "audio": "[sound:Schnee.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "windig": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "einmal": {
+    "audio": "[sound:einmal.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Deutsche": {
+    "audio": "[sound:Deutsche.mp3]",
+    "ipa": "die Deutsche<",
+    "source": "german360"
+  },
+  "Dorf": {
+    "audio": "[sound:Dorf.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Insel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kultur": {
+    "audio": "[sound:Kultur.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Landschaft": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Strand": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Karte": {
+    "audio": "[sound:Karte.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  }
+}

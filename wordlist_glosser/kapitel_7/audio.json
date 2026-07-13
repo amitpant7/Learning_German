@@ -1,0 +1,687 @@
+{
+  "Arbeitsalltag": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "annehmen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "mitnehmen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Paket": {
+    "audio": "[sound:Paket.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Ticketkauf": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "bis dann": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "doch": {
+    "audio": "[sound:doch.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "klar": {
+    "audio": "[sound:Firetongues-DE-EN-0164b.mp3]",
+    "ipa": null,
+    "source": "languages_on_fire"
+  },
+  "Reihenfolge": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "später": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "einkaufen gehen": {
+    "audio": "[sound:einkaufen gehen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Nachbar": {
+    "audio": "[sound:Nachbar.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Nachbarin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "als": {
+    "audio": "[sound:als.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "anders": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "bedeuten": {
+    "audio": "[sound:bedeuten.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Blog": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Computerarbeit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "endlich": {
+    "audio": "[sound:endlich.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "erklären": {
+    "audio": "[sound:erklären.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Fehler": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Leben": {
+    "audio": "[sound:leben.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "leicht": {
+    "audio": "[sound:leicht.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Lied": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Pause": {
+    "audio": "[sound:Pause.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Praktikum": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "supernett": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "zu": {
+    "audio": "[sound:zu.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Apfelschorle": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "verwenden": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kundenbesuch": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Mitarbeiter": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Mitarbeiterin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Sommerfest": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Urlaub": {
+    "audio": "[sound:Urlaub.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "wem": {
+    "audio": "[sound:wem.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Aussprache": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Silbenanfang": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Wortanfang": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Wortinnere": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "nach Hause": {
+    "audio": "[sound:nach Hause.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "wohin": {
+    "audio": "[sound:wohin.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Automat": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "bar": {
+    "audio": "[sound:Bar.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "genug": {
+    "audio": "[sound:genug.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "holen": {
+    "audio": "[sound:holen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Konto": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kontonummer": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kreditkarte": {
+    "audio": "[sound:Kreditkarte.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "überweisen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Bank": {
+    "audio": "[sound:Bank.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Bericht": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "dauern": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "korrigieren": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Post": {
+    "audio": "[sound:Post.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "so": {
+    "audio": "[sound:so.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Zufall": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Kurzform": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Ortsangabe": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Zahnarzt": {
+    "audio": "[sound:Zahnarzt.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Zahnärztin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Bäcker": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Hausmeister": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Hausmeisterin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Akku": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "anmachen": {
+    "audio": "[sound:anmachen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "ausmachen": {
+    "audio": "[sound:ausmachen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Datei": {
+    "audio": "[sound:Datei.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "drucken": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Drucker": {
+    "audio": "[sound:Drucker.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "eingeben": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "hochfahren": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "leer": {
+    "audio": "[sound:leer.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Medien": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Mist": {
+    "audio": "[sound:Mist.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Netz": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "offline": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "öffnen": {
+    "audio": "[sound:öffnen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Passwort": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "speichern": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "WLAN": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "aktuell": {
+    "audio": "[sound:aktuell.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "argentinisch": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Brief": {
+    "audio": "[sound:Brief.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "diskutieren": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Erwachsene": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "ganz": {
+    "audio": "[sound:ganz.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Jahrestreffen": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "kennenlernen": {
+    "audio": "[sound:kennenlernen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Mitglied": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Musikgruppe": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Präsentation": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "samstags": {
+    "audio": "[sound:samstags.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Spezialität": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Stadtpark": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "zeigen": {
+    "audio": "[sound:zeigen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Kontakt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Sprachinstitut": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Absender": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Briefstandard": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Empfänger": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Empfängerin": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Unterschrift": {
+    "audio": "[sound:Unterschrift.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Anredeformel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "auswendig": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Dame": {
+    "audio": "[sound:Dame.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "freundlich": {
+    "audio": "[sound:freundlich.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "geehrt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Grußformel": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "an": {
+    "audio": "[sound:an.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "denken": {
+    "audio": "[sound:denken.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Krankheit": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Mittagspause": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Politik": {
+    "audio": "[sound:Politik.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Religion": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Serie": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Aufzug": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "beliebt": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "dazu": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "meisten": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Fernsehen": {
+    "audio": "[sound:Fernsehen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "formulieren": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "gar": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "Gesprächsthema": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "gestern": {
+    "audio": "[sound:gestern.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "interessieren": {
+    "audio": "[sound:interessieren.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "langweilig": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "neutral": {
+    "audio": "[sound:neutral.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "reden": {
+    "audio": "[sound:reden.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "schwer": {
+    "audio": "[sound:schwer.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "Small Talk": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "eigentlich": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "heiß": {
+    "audio": "[sound:heiß.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "oder": {
+    "audio": "[sound:oder.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "regnen": {
+    "audio": "[sound:regnen.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  },
+  "schon wieder": {
+    "audio": null,
+    "ipa": null,
+    "source": null
+  },
+  "schrecklich": {
+    "audio": "[sound:schrecklich.mp3]",
+    "ipa": "i><",
+    "source": "german360"
+  }
+}
