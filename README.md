@@ -171,4 +171,4 @@ Built from **Netzwerk neu A1** (Klett Verlag, 2020) — the textbook and its glo
 
 Found a mistake or have a suggestion? Open an issue or a pull request — I review and merge fixes myself, and the updated deck (and its AnkiWeb listing) get republished from there.
 
-If this deck saved you time: [Buy Me a Coffee](PLACEHOLDER_BUYMEACOFFEE_URL) <!-- TODO(user): replace with your real buymeacoffee.com link once created -->
+If this deck saved you time: [Support me on Ko-fi](https://ko-fi.com/amitpant)
