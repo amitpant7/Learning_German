@@ -2,7 +2,9 @@
 
 `German_A1_Vocab.apkg` is a full export of the personal **Learning German A1** Anki deck (all `Kapitel 1–12` subdecks, `Phrases`, and `Verbformen`), including all media (audio + images), with `includeSched: false` — recipients get a clean deck with no review history baked in. Inside the package the deck is titled **German A1 Vocab** (renamed at export time only — the personal deck stays `Learning German A1`; this is purely a friendlier public-facing name).
 
-It does **not** include the sibling `Suspended - German` deck (reserve vocabulary from chapters using a bold-only/bold-split scope — see the root README's "At a glance" note).
+It does **not** include:
+- the sibling `Suspended - German` deck (reserve vocabulary from chapters using a bold-only/bold-split scope — see the root README's "At a glance" note)
+- any card currently suspended in the personal collection for being a review leech (as of 2026-07-13: 25 cards / 9 words, all in Kapitel 1–2 — not a scope decision, just cards the author is personally still stuck on)
 
 ## Regenerating this file
 
@@ -20,22 +22,47 @@ It does **not** include the sibling `Suspended - German` deck (reserve vocabular
    }'
    ```
 
-2. This produces a package internally named `Learning German A1`. To relabel it as `German A1 Vocab` for the public release *without* touching the live collection, rename the deck inside the exported file directly (safe — it's a standalone copy at this point):
+2. This produces a package internally named `Learning German A1`, including any currently-suspended (leech) cards. Both need fixing on the *exported file only* — never the live collection:
 
    ```python
-   import zipfile, sqlite3, json, shutil, os
+   import zipfile, sqlite3, json, shutil, os, urllib.request
 
    src = "/absolute/path/to/Anki_Decks/German_A1_Vocab.apkg"
-   work = "/tmp/apkg_rename"
+   work = "/tmp/apkg_edit"
    shutil.rmtree(work, ignore_errors=True)
    os.makedirs(work)
    with zipfile.ZipFile(src) as z:
        z.extractall(work)
 
+   def anki(action, **params):
+       payload = json.dumps({"action": action, "version": 6, "params": params}).encode()
+       with urllib.request.urlopen(urllib.request.Request("http://localhost:8765", payload)) as r:
+           return json.loads(r.read())["result"]
+
+   # fetch current suspended card ids from LIVE Anki (read-only query)
+   suspended_ids = anki("findCards", query='deck:"Learning German A1" is:suspended')
+
    OLD, NEW = "Learning German A1", "German A1 Vocab"
    for fname in ["collection.anki2", "collection.anki21"]:
        con = sqlite3.connect(os.path.join(work, fname))
        cur = con.cursor()
+
+       cur.execute("select count(*) from cards")
+       if cur.fetchone()[0] <= 2:
+           con.close()
+           continue  # legacy stub anki2 file, nothing to do
+
+       # remove suspended (leech) cards, then any note left with zero cards
+       q = ",".join("?" * len(suspended_ids))
+       cur.execute(f"select nid from cards where id in ({q})", suspended_ids)
+       touched_notes = sorted(set(r[0] for r in cur.fetchall()))
+       cur.execute(f"delete from cards where id in ({q})", suspended_ids)
+       for nid in touched_notes:
+           cur.execute("select count(*) from cards where nid=?", (nid,))
+           if cur.fetchone()[0] == 0:
+               cur.execute("delete from notes where id=?", (nid,))
+
+       # rename deck for the public release
        cur.execute("select decks from col")
        decks = json.loads(cur.fetchone()[0])
        for v in decks.values():
@@ -53,4 +80,6 @@ It does **not** include the sibling `Suspended - German` deck (reserve vocabular
            z.write(os.path.join(work, f), f)
    ```
 
-Why the two-step dance: AnkiConnect's `exportPackage` always uses the deck's *current* name, and there's no API to export under a different name. Renaming the live deck just for export (then renaming back) was considered and rejected — it requires deleting the live deck as an intermediate step, which is too risky to the personal collection. Editing the already-exported, standalone `.apkg` file is equivalent and touches nothing live.
+3. Recompute the README's word/card counts (§2 "At a glance" and the kapitel-by-kapitel table) and regenerate `assets/kapitel_word_counts.png` if the active-word counts per chapter changed.
+
+Why the two-step (rename + prune) dance on the exported file rather than the live collection: AnkiConnect's `exportPackage` always uses the deck's *current* name and contents, and there's no API to export under a different name or with a filter. Renaming the live deck just for export, or deleting cards live, was considered and rejected — both require destructive intermediate steps that risk the personal collection if anything goes wrong mid-way. Editing the already-exported, standalone `.apkg` file achieves the same result and touches nothing live.
