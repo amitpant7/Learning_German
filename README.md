@@ -4,6 +4,8 @@ A from-scratch Anki deck for **Netzwerk neu A1** (Klett Verlag), built chapter b
 
 This repo contains the exported deck (`Anki_Decks/`) and, since I wanted this to be genuinely reusable rather than just a data dump, the entire pipeline that built it (`A1/scripts/` + `A1/wordlist_glosser/`) — the scripts, per-chapter data, and decisions behind every card.
 
+> **Why chapter-by-chapter?** Most German Anki decks out there are just a flat 500–1,000 word A1 list, disconnected from any textbook. I built this one because I wanted to review vocabulary *alongside* my actual lessons — finish Kapitel 5 in class, study the Kapitel 5 deck that same week, not some unrelated frequency list. Each Kapitel here is its own subdeck, matching the textbook's own progression, so you always know exactly which cards correspond to what you just learned.
+
 ---
 
 ## 1. Get the deck
@@ -37,6 +39,8 @@ See [`Anki_Decks/NOTES.md`](Anki_Decks/NOTES.md) if you want to regenerate the e
 Counting both active and reserve vocabulary, **1,325 unique German vocabulary entries** were authored in total across the whole project (a handful are intentional homograph re-teaches for a genuinely different sense — e.g. *die Bank* "bench" vs. "bank", *die Karte* "card" vs. "map" — each cross-checked against the existing deck before being added, never an accident).
 
 ### Kapitel-by-kapitel word count
+
+![Bar chart of vocabulary words per Kapitel, split into active-in-this-release and reserve](assets/kapitel_word_counts.png)
 
 Counts below are **words (vocabulary notes)**, not cards — every word generates 2 cards (German→English and the reverse, English→German), so double a "words" figure to get its card count.
 
