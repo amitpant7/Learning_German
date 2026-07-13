@@ -157,3 +157,11 @@ Built from **Netzwerk neu A1** (Klett Verlag, 2020) — the textbook and its glo
 | [Claude Code](https://claude.com/claude-code) (Anthropic) | AI-assisted content drafting and pipeline tooling, human-reviewed each chapter |
 
 **License: [Personal use only](LICENSE)** — free to download and study from, not for redistribution, resale, or commercial use. See [`LICENSE`](LICENSE) for the full terms.
+
+---
+
+## 7. Contributing & support
+
+Found a mistake or have a suggestion? Open an issue or a pull request — I review and merge fixes myself, and the updated deck (and its AnkiWeb listing) get republished from there.
+
+If this deck saved you time: [Buy Me a Coffee](PLACEHOLDER_BUYMEACOFFEE_URL) <!-- TODO(user): replace with your real buymeacoffee.com link once created -->
