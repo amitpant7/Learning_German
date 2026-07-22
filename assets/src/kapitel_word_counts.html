@@ -1,0 +1,126 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<style>
+  html,body { margin:0; padding:0; background:#fcfcfb; }
+  .viz-root {
+    --surface-1:      #fcfcfb;
+    --text-primary:   #0b0b0b;
+    --text-secondary: #52514e;
+    --text-muted:     #898781;
+    --gridline:       #e1e0d9;
+    --baseline:       #c3c2b7;
+    --series-1:       #2a78d6;
+    --series-2:       #eb6834;
+    font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+    background: var(--surface-1);
+    width: 980px;
+    padding: 28px 32px 20px;
+    box-sizing: border-box;
+  }
+  .title { font-size: 18px; font-weight: 600; color: var(--text-primary); margin: 0 0 2px; }
+  .subtitle { font-size: 13px; color: var(--text-secondary); margin: 0 0 18px; }
+  .legend { display:flex; gap:20px; margin-bottom: 30px; font-size: 13px; color: var(--text-secondary); }
+  .legend-item { display:flex; align-items:center; gap:7px; }
+  .swatch { width:11px; height:11px; border-radius:3px; }
+  .chart { display:flex; align-items:flex-end; gap:14px; height: 300px; border-bottom: 1px solid var(--baseline); position: relative; }
+  .gridline { position:absolute; left:0; right:0; height:1px; background: var(--gridline); }
+  .gridlabel { position:absolute; left:-30px; font-size:11px; color: var(--text-muted); transform: translateY(-50%); width:26px; text-align:right; }
+  .col { display:flex; flex-direction:column; align-items:center; justify-content:flex-end; height:100%; width: 62px; position:relative; }
+  .stack { display:flex; flex-direction:column-reverse; align-items:center; width: 40px; }
+  .seg { width: 100%; }
+  .seg-active { background: var(--series-1); border-radius: 4px 4px 0 0; }
+  .seg-reserve { background: var(--series-2); border-radius: 4px 4px 0 0; }
+  .total-label { font-size: 11px; color: var(--text-secondary); margin-bottom: 3px; font-variant-numeric: tabular-nums; }
+  .xlabel { margin-top: 8px; font-size: 12px; color: var(--text-secondary); text-align:center; line-height:1.3; }
+  .xlabel .k { font-weight:600; color: var(--text-primary); }
+</style>
+</head>
+<body>
+<div class="viz-root" id="root">
+  <p class="title">Vocabulary words per Kapitel</p>
+  <p class="subtitle">Words authored per chapter — active in this release vs. reserve (non-bold, authored but not switched on)</p>
+  <div class="legend">
+    <div class="legend-item"><span class="swatch" style="background:var(--series-1)"></span>Active in this release</div>
+    <div class="legend-item"><span class="swatch" style="background:var(--series-2)"></span>Reserve (not in this release)</div>
+  </div>
+  <div class="chart" id="chart"></div>
+</div>
+<script>
+const data = [
+  {k:1,  active:78,  reserve:0},
+  {k:2,  active:97,  reserve:0},
+  {k:3,  active:74,  reserve:41},
+  {k:4,  active:126, reserve:53},
+  {k:5,  active:87,  reserve:52},
+  {k:6,  active:61,  reserve:0},
+  {k:7,  active:71,  reserve:56},
+  {k:8,  active:63,  reserve:80},
+  {k:9,  active:61,  reserve:65},
+  {k:10, active:43,  reserve:43},
+  {k:11, active:62,  reserve:0},
+  {k:12, active:82,  reserve:0},
+];
+const maxTotal = Math.max(...data.map(d => d.active + d.reserve));
+const yMax = Math.ceil((maxTotal * 1.12) / 20) * 20; // headroom for the total-value label above the tallest bar
+const chartH = 300; // px, matches .chart height
+const chart = document.getElementById('chart');
+
+// gridlines at clean steps
+const step = yMax / 4;
+for (let i = 0; i <= 4; i++) {
+  const val = step * i;
+  const y = chartH - (val / yMax) * chartH;
+  const gl = document.createElement('div');
+  gl.className = 'gridline';
+  gl.style.bottom = (val / yMax) * chartH + 'px';
+  chart.appendChild(gl);
+  const lab = document.createElement('div');
+  lab.className = 'gridlabel';
+  lab.style.bottom = ((val / yMax) * chartH - 6) + 'px';
+  lab.textContent = val;
+  chart.appendChild(lab);
+}
+
+data.forEach(d => {
+  const col = document.createElement('div');
+  col.className = 'col';
+  const total = d.active + d.reserve;
+  const totalLabel = document.createElement('div');
+  totalLabel.className = 'total-label';
+  totalLabel.textContent = total;
+  col.appendChild(totalLabel);
+
+  const stack = document.createElement('div');
+  stack.className = 'stack';
+  stack.style.height = (total / yMax * chartH) + 'px';
+
+  const activeH = (d.active / yMax) * chartH;
+  const reserveH = (d.reserve / yMax) * chartH;
+
+  const segActive = document.createElement('div');
+  segActive.className = 'seg seg-active';
+  segActive.style.height = activeH + 'px';
+  if (d.reserve > 0) segActive.style.borderRadius = '0';
+
+  if (d.reserve > 0) {
+    const segReserve = document.createElement('div');
+    segReserve.className = 'seg seg-reserve';
+    segReserve.style.height = (reserveH - 2) + 'px'; // 2px surface gap
+    segReserve.style.marginBottom = '2px';
+    stack.appendChild(segReserve);
+  }
+  stack.appendChild(segActive);
+  col.appendChild(stack);
+
+  const xlabel = document.createElement('div');
+  xlabel.className = 'xlabel';
+  xlabel.innerHTML = '<span class="k">K' + d.k + '</span>';
+  col.appendChild(xlabel);
+
+  chart.appendChild(col);
+});
+</script>
+</body>
+</html>

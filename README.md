@@ -26,19 +26,19 @@ See [`Anki_Decks/NOTES.md`](Anki_Decks/NOTES.md) if you want to regenerate the e
 | | |
 |---|---|
 | Chapters covered | **12 of 12** — full *Netzwerk neu A1* (Kapitel 1–12) |
-| Vocabulary notes (active in this release) | **975** (1,933 cards, German→English + English→German) |
-| Grammar notes (active) | **86** |
+| Vocabulary notes (active in this release) | **905** (1,801 cards, German→English + English→German) |
+| Grammar notes (active) | **90** |
 | Conversational phrases | **76** (152 cards: production + listening) |
 | Verb-conjugation drills | **25** |
-| **Total in this release** | **1,162 notes / 2,196 cards** |
-| Vocabulary cards with an image | **~111** |
-| Additional reserve vocabulary authored, not in this release* | **341 words + 8 grammar cards** |
+| **Total in this release** | **1,096 notes / 2,068 cards** |
+| Vocabulary cards with an image | **110** |
+| Additional reserve vocabulary authored, not in this release* | **390 words + 8 grammar cards** |
 
 \* Every chapter's *complete* glossary was extracted and authored, not just the words the textbook itself bolds as "must-know." For chapters using a bold-only/bold-split scope, the non-emphasized words were still fully carded (translations, examples, IPA, audio) but kept suspended in a separate personal holding deck rather than skipped outright — so the coverage exists and can be activated later, it's just not switched on by default. That reserve deck isn't part of this export; only the actively-studied deck is.
 
-Counting active, reserve, and a handful of personal leech-suspended cards (9 words in Kapitel 1–2, kept in my own collection to work through but deliberately left out of this public release — see below), **1,325 unique German vocabulary entries** were authored in total across the whole project (a handful are intentional homograph re-teaches for a genuinely different sense — e.g. *die Bank* "bench" vs. "bank", *die Karte* "card" vs. "map" — each cross-checked against the existing deck before being added, never an accident).
+Counting active, reserve, and a handful of personal leech-suspended cards (20 words across Kapitel 1, 2, and 6, kept in my own collection to work through but deliberately left out of this public release — see below), **1,307 unique German vocabulary entries** were authored in total across the whole project (a handful are intentional homograph re-teaches for a genuinely different sense — e.g. *die Bank* "bench" vs. "bank", *die Karte* "card" vs. "map" — each cross-checked against the existing deck before being added, never an accident).
 
-This release also leaves out any card that's currently suspended in my personal collection for being a review leech (not a scope decision, just a hard card I'm still working through) — 9 words across Kapitel 1–2, 25 cards total.
+This release also leaves out any card that's currently suspended in my personal collection for being a review leech (not a scope decision, just a hard card I'm still working through) — 12 words with both review directions suspended (entirely excluded from this release) plus 8 more with only one direction suspended (kept as a single-direction entry), 32 leech-suspended cards total, across Kapitel 1, 2, and 6.
 
 ### Kapitel-by-kapitel word count
 
@@ -48,21 +48,21 @@ Counts below are **words (vocabulary notes)**, not cards — every word generate
 
 | Kapitel | Theme | Words in this release | Reserve words (authored, not in this release) | Grammar cards |
 |---|---|---|---|---|
-| 1 | Guten Tag! | 80 | 0 | 9 |
+| 1 | Guten Tag! | 78 | 0 | 9 |
 | 2 | Freunde, Kollegen und ich | 97 | 0 | 10 |
 | 3 | In Hamburg | 74 | 41 | 6 |
 | 4 | Guten Appetit! | 126 | 53 | 8 |
-| 5 | Alltag und Familie | 88 | 52 | 10 |
-| 6 | Zeit mit Freunden | 66 | 0 | 8 |
-| 7 | Arbeitsalltag | 132 | 0 | 10 |
-| 8 | Fit und gesund | 63 | 86 | 8 |
-| 9 | Meine Wohnung | 62 | 66 | 5 |
+| 5 | Alltag und Familie | 87 | 52 | 10 |
+| 6 | Zeit mit Freunden | 61 | 0 | 8 |
+| 7 | Arbeitsalltag | 71 | 56 | 10 |
+| 8 | Fit und gesund | 63 | 80 | 8 |
+| 9 | Meine Wohnung | 61 | 65 | 5 |
 | 10 | Studium und Beruf | 43 | 43 | 9 |
 | 11 | Die Jacke gefällt mir! | 62 | 0 | 2 |
-| 12 | Ab in den Urlaub! | 82 | 0 | 1 |
-| **Total** | | **975** | **341** | **86** |
+| 12 | Ab in den Urlaub! | 82 | 0 | 5 |
+| **Total** | | **905** | **390** | **90** |
 
-"Reserve" words are chapters' non-emphasized (non-bold) vocabulary — fully authored (translations, examples, IPA, audio) but not switched on in this release; see the note under §2 above. Kapitel 1 and 2 are a few words short of their originally-authored counts (3 and 6 respectively) — personal leech-suspended cards, excluded from this release, not a scope change.
+"Reserve" words are chapters' non-emphasized (non-bold) vocabulary — fully authored (translations, examples, IPA, audio) but not switched on in this release; see the note under §2 above. Kapitel 1, 2, and 6 are a few words short of their originally-authored counts (3, 6, and 3 respectively) — personal leech-suspended cards, excluded from this release, not a scope change.
 
 ---
 
@@ -83,7 +83,7 @@ Counts below are **words (vocabulary notes)**, not cards — every word generate
 - Grammar topics that are naturally taught piecemeal across chapters (personal pronouns across three cases, possessive articles) were consolidated into single full-table overview cards once the last piece was introduced, instead of leaving review scattered across chapters
 
 **Visual memory**
-- ~111 vocabulary cards carry an image, chosen through a deliberate concreteness/frequency scoring pass per chapter rather than illustrating everything — leans on the picture-superiority effect without turning every card into a picture book
+- 110 vocabulary cards carry an image, chosen through a deliberate concreteness/frequency scoring pass per chapter rather than illustrating everything — leans on the picture-superiority effect without turning every card into a picture book
 - Contrast pairs (*kalt/warm*, *früh/spät*) are imaged together or not at all, so the visual contrast stays meaningful
 
 **Audio** — real human speech prioritized over synthetic, through a four-source waterfall:
