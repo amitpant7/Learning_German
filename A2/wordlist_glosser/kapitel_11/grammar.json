@@ -1,0 +1,66 @@
+{
+  "deck": "Learning German A2::Kapitel_11 - Grammar",
+  "model": "LG-Grammar",
+  "tags": [
+    "A2_Kapitel_11",
+    "Netzwerk_A2",
+    "grammar"
+  ],
+  "notes": [
+    {
+      "Chapter": "A2-11",
+      "Question": "How do you say what you WISH were different — \"I'd like to have more time\"?",
+      "Rule": "Konjunktiv II + <b>gern</b>:<br>haben → <b>hätte</b> · sein → <b>wäre</b> · every other verb → <b>würde</b> + Infinitiv<br>ich/er <b>hätte</b> · du <b>hättest</b> · wir/Sie <b>hätten</b><br><b>Ich hätte gern mehr Zeit.</b> · <b>Ich würde gern öfter verreisen.</b><br>The Infinitiv goes right to the end of the sentence.",
+      "Example1_DE": "Ich hätte gern mehr Zeit für meine Familie.",
+      "Example1_EN": "I'd like to have more time for my family.",
+      "Example2_DE": "Ich würde gern einen Monat lang gar nichts tun.",
+      "Example2_EN": "I'd love to do absolutely nothing for a whole month.",
+      "Notes": "Same forms as the A2-K5 politeness card (könnte/würde/hätte/wäre) — different job: there you ask someone for something, here you say what you wish were true. It is the little word <b>gern</b> that turns it into a wish. With sein: Ich wäre gern öfter zu Hause. Watch the umlaut — <b>hatte</b> = had (A1-K6), <b>hätte</b> = would have.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-11",
+      "Question": "A friend is stressed out. How do you say \"If I were you, I'd switch your phone off\"?",
+      "Rule": "<b>An deiner/Ihrer Stelle würde ich</b> … + Infinitiv at the end.<br>An deiner Stelle <b>würde</b> ich das Handy <b>ausschalten</b>.<br>Softer variants: <b>Du solltest</b> … / <b>Du könntest</b> … / just <b>Ich würde</b> …<br>Also correct, a bit more dramatic: <b>Wenn ich du wäre, …</b>",
+      "Example1_DE": "An deiner Stelle würde ich mit dem Chef sprechen.",
+      "Example1_EN": "If I were you, I'd talk to the boss.",
+      "Example2_DE": "An Ihrer Stelle würde ich auf das Auto verzichten.",
+      "Example2_EN": "In your position I'd do without the car.",
+      "Notes": "Word order: An deiner Stelle (position 1) → <b>würde</b> (verb, position 2) → ich → the rest → Infinitiv last. <b>die Stelle</b> here is the spot someone is standing in, not the job you know from A1-K10. Formal: An <b>Ihrer</b> Stelle. This is the polite way to give advice — a bare imperative (\"Schalt das Handy aus!\") sounds like an order.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-11",
+      "Question": "Is it \"ich werde\" or \"ich würde\" — how do you tell \"will\" from \"would\"?",
+      "Rule": "Both are forms of <b>werden</b>:<br><b>wird + Infinitiv</b> = will (a real future event)<br><b>würde + Infinitiv</b> = would (not real: a wish, a piece of advice)<br>ich werde · du wirst · er wird<br>ich würde · du würdest · er würde<br>The umlaut is the whole difference — say it clearly.",
+      "Example1_DE": "Nächstes Jahr werde ich weniger arbeiten.",
+      "Example1_EN": "Next year I will work less.",
+      "Example2_DE": "Ich würde gern weniger arbeiten, aber das geht leider nicht.",
+      "Example2_EN": "I would like to work less, but unfortunately that's not possible.",
+      "Notes": "A2-K6 already told you that everyday plans use the Präsens plus a time word (Nächstes Jahr arbeite ich weniger) — <b>werden + Infinitiv</b> is kept for predictions and promises, so you will use it far less than English \"will\". And werden has a third job you met in A1-K6: to become — Er wird Arzt, Es wird kalt (Perfekt: ist geworden).",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-11",
+      "Question": "How do you ask \"What are you interested in?\" or \"What would you give up?\" — where does the preposition go?",
+      "Rule": "The preposition belongs to the verb and climbs into the question word:<br>sich interessieren <b>für</b> → <b>Wofür</b> interessierst du dich?<br>verzichten <b>auf</b> → <b>Worauf</b> würdest du verzichten?<br>träumen <b>von</b> → <b>Wovon</b> träumst du?<br>Answer with <b>da(r)-</b>: <b>Dafür</b> interessiere ich mich sehr.<br>Insert an <b>r</b> before a vowel: wo<b>r</b>auf, da<b>r</b>auf.",
+      "Example1_DE": "Wofür interessierst du dich in deiner Freizeit?",
+      "Example1_EN": "What are you interested in in your free time?",
+      "Example2_DE": "Worauf würdest du nie verzichten? – Auf meinen Kaffee!",
+      "Example2_EN": "What would you never give up? – My coffee!",
+      "Notes": "This chapter's verb + preposition pairs, learn them as one unit: sich interessieren <b>für</b> + A., verzichten <b>auf</b> + A., träumen <b>von</b> + D., verbringen <b>mit</b> + D., Acht geben <b>auf</b> + A. The wo(r)-/da(r)- mechanics are the ones from A2-K2 (worüber?) and A2-K7 (dafür/dagegen); the \"you just have to learn the preposition\" point is A2-K4's card. For <b>people</b> you never use wo-/da-: Für wen interessierst du dich? – Für ihn.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-11",
+      "Question": "What do Germans say about time — the proverbs in this chapter?",
+      "Rule": "<b>Morgenstund hat Gold im Mund.</b> – the early bird catches the worm<br><b>Zeit ist Geld.</b> – time is money<br><b>Eile mit Weile.</b> – more haste, less speed<br><b>Die Zeit heilt alle Wunden.</b> – time heals all wounds<br><b>Gut Ding will Weile haben.</b> – good things take time",
+      "Example1_DE": "Morgenstund hat Gold im Mund – deshalb stehe ich um fünf Uhr auf.",
+      "Example1_EN": "The early bird catches the worm – that's why I get up at five.",
+      "Example2_DE": "Mach langsam, gut Ding will Weile haben.",
+      "Example2_EN": "Take your time, good things take time.",
+      "Notes": "Sprichwörter freeze old grammar, so don't copy their forms into your own sentences: <b>Morgenstund</b> and <b>Gut Ding</b> have lost their endings (modern German: die Morgenstunde, ein gutes Ding), and <b>will</b> here means \"needs\", not \"wants\". <b>die Weile</b> = a while: Das Kochen dauert eine Weile. Say them whole, as fixed sayings — that is how they are used.",
+      "Image": ""
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "deck": "Learning German A2::Kapitel_10 - Grammar",
+  "model": "LG-Grammar",
+  "tags": [
+    "A2_Kapitel_10",
+    "Netzwerk_A2",
+    "grammar"
+  ],
+  "notes": [
+    {
+      "Chapter": "A2-10",
+      "Question": "German has two verbs for almost every 'put' — liegen/legen, stehen/stellen, hängen/hängen, sitzen/setzen. Which one do you use?",
+      "Rule": "Ask <b>Wo?</b> or <b>Wohin?</b><br><b>Wo?</b> = nothing moves → position verb + <b>Dativ</b>: liegen, stehen, hängen, sitzen.<br><b>Wohin?</b> = someone moves it there → direction verb + <b>Akkusativ</b>: legen, stellen, hängen, setzen.<br>The direction verbs are the ones with an object: <i>ich lege etwas irgendwohin</i>.",
+      "Example1_DE": "Das Poster hängt an der Wand. – Ich hänge das Poster an die Wand.",
+      "Example1_EN": "The poster is hanging on the wall. – I'm hanging the poster on the wall.",
+      "Example2_DE": "Das Spielzeug liegt auf dem Boden. – Das Kind legt das Spielzeug auf den Boden.",
+      "Example2_EN": "The toy is lying on the floor. – The child puts the toy on the floor.",
+      "Notes": "Full set: liegen/legen, stehen/stellen, hängen/hängen, sitzen/setzen (sich).<br>The case comes from the two-way preposition, not from the verb — this is the A1-K9 card (\"How do you say where furniture is … and what changes when you're placing it there?\") applied to verb pairs.<br>Note the book glosses <i>legen</i> as \"to lie\" — that is an error: legen = to LAY something down; liegen (A1-K12) = to lie.<br>sitzen/setzen usually with sich: <i>Setz dich auf das Sofa!</i> → <i>Ich sitze auf dem Sofa.</i>",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-10",
+      "Question": "Why does hängen have two different past forms — hing / gehangen but also hängte / gehängt?",
+      "Rule": "Because they are two different verbs.<br>Position verbs are <b>irregular</b>: lag, stand, <b>hing</b>, saß → hat gelegen / gestanden / <b>gehangen</b> / gesessen.<br>Direction verbs are <b>regular</b>: legte, stellte, <b>hängte</b>, setzte → hat gelegt / gestellt / <b>gehängt</b> / gesetzt.<br>Both take <b>haben</b> in the Perfekt.",
+      "Example1_DE": "Die Lampions haben den ganzen Sommer im Baum gehangen.",
+      "Example1_EN": "The paper lanterns hung in the tree all summer.",
+      "Example2_DE": "Wir haben die Lampions in den Baum gehängt.",
+      "Example2_EN": "We hung the paper lanterns (up) in the tree.",
+      "Notes": "Quick test: if you can add an object (\"hang WHAT?\"), it is the regular one — hängte, gehängt, + Akkusativ.<br>Same split for the others: <i>Das Glas hat auf dem Tisch gestanden.</i> vs. <i>Ich habe das Glas auf den Tisch gestellt.</i><br>Builds on the Perfekt cards in A1-K10.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-10",
+      "Question": "'When I was 14…' — do you say als or wenn?",
+      "Rule": "<b>als</b> = ONE finished event or period in the past (einmalig).<br><b>wenn</b> = something repeated (\"immer wenn\" = whenever) or present/future.<br>Both are subordinating: the verb goes to the <b>end</b> of the clause.<br>If the als/wenn clause comes first, the main clause starts with its verb.",
+      "Example1_DE": "Als ich 14 Jahre alt war, sind wir aufs Land gezogen.",
+      "Example1_EN": "When I was 14, we moved to the countryside.",
+      "Example2_DE": "Immer wenn die Nachbarn feiern, kann ich nicht schlafen.",
+      "Example2_EN": "Whenever the neighbours have a party, I can't sleep.",
+      "Notes": "The chapter's own hint words: einmalig (one-off) → als; mehrmalig (repeated) → wenn.<br>Don't confuse it with the other two 'als' you know: comparison \"größer als\" (A1-K7) and profession \"als Lehrer arbeiten\" (A1-K4).<br>Word order is the same as weil (A2-K1 / A1-K12 denn-vs-weil card).",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-10",
+      "Question": "How do you give a reason with nämlich — and where in the sentence does it go?",
+      "Rule": "<b>nämlich</b> explains the sentence before it — like \"you see\" / \"because\".<br>It is <b>not</b> a conjunction: it never starts the sentence and never sends the verb to the end.<br>It stands <b>after the conjugated verb</b>, usually right before the new information.",
+      "Example1_DE": "Ich kann heute nicht kommen. Ich habe nämlich Besuch.",
+      "Example1_EN": "I can't come today. I have visitors, you see.",
+      "Example2_DE": "Wir sind ausgezogen. Die Wohnung war nämlich zu klein.",
+      "Example2_EN": "We moved out. The flat was simply too small.",
+      "Notes": "Wrong: <i>Nämlich ich habe Besuch.</i> — never in first position.<br>Three ways to give a reason: <i>…, weil ich Besuch habe</i> (verb last), <i>…, denn ich habe Besuch</i> (normal order, A1-K12), <i>Ich habe nämlich Besuch</i> (separate sentence).<br>Same slot as 'doch' and 'ja' — these little words live in the middle of the sentence, never in front of it.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-10",
+      "Question": "How do you complain to your neighbour about noise or mess — politely?",
+      "Rule": "Open softly, name the problem, ask with <b>könnten/würden</b>, don't accuse.<br><b>Verzeihung / Entschuldigung, …</b> → <b>Es geht um …</b> / <b>Ich habe ein Problem mit …</b> → <b>Könnten Sie bitte …?</b><br>The standard apology back is: <b>Das kommt nicht mehr vor.</b>",
+      "Example1_DE": "Verzeihung, könnten Sie nach 22 Uhr bitte etwas leiser sein?",
+      "Example1_EN": "Excuse me, could you please be a bit quieter after 10 p.m.?",
+      "Example2_DE": "Es geht um den Müll im Treppenhaus – der stinkt leider sehr.",
+      "Example2_EN": "It's about the rubbish in the stairwell – unfortunately it smells really bad.",
+      "Notes": "German house rules (die Hausordnung) really do set quiet hours: 22–6 Uhr and often Sunday all day.<br>Softeners that make it friendly: bitte, vielleicht, ein bisschen, leider, kurz.<br>Answering a complaint: <i>Oh, das tut mir leid. Das kommt nicht mehr vor.</i> — builds on the A1-K5 apology card.",
+      "Image": ""
+    }
+  ]
+}

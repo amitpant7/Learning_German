@@ -1,0 +1,62 @@
+{
+  "deck": "Learning German A2::Kapitel 8 - Grammar",
+  "model": "LG-Grammar",
+  "tags": ["A2_Kapitel_8", "Netzwerk_A2", "grammar"],
+  "notes": [
+    {
+      "Chapter": "A2-8",
+      "Question": "How do you give someone a tip — \"Take a break!\", \"You should sleep more\"?",
+      "Rule": "Three ways, from direct to careful:<br>1. Imperativ: <b>Mach</b> eine Pause! / <b>Machen Sie</b> eine Pause!<br>2. sollte + Infinitiv: Du <b>solltest</b> mehr <b>schlafen</b>.<br>3. An deiner Stelle + würde: <b>An deiner Stelle würde ich</b> früher anfangen.<br>The noun for it: einen <b>Ratschlag geben</b>.",
+      "Example1_DE": "Lass freie Zeiten in deinem Lernplan!",
+      "Example1_EN": "Leave some free time in your study plan!",
+      "Example2_DE": "Du solltest vor der Prüfung nichts Fettes essen.",
+      "Example2_EN": "You shouldn't eat anything greasy before the exam.",
+      "Notes": "The whole chapter is written in imperatives (Atme tief durch, Beachten Sie die Zeit, Nehmen Sie sich auf) — recognising them is half the work. Forms build on the A1-K3 imperative card: du drops the -st ending (du machst → Mach!), ihr keeps its form (Macht!), Sie keeps the pronoun (Machen Sie!). Vowel-change verbs keep the change in the du-form (du liest → Lies!) but a→ä verbs lose it (du fährst → Fahr!). 'sollte' is the Konjunktiv II you met on the A2-K5 politeness card.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-8",
+      "Question": "How do you ask \"What kind of a …?\" — and how is that different from \"Which …?\"",
+      "Rule": "<b>Was für ein</b> + noun = what kind of / what sort of (open question).<br><b>Welcher</b> + noun = which one (choosing from a known set).<br>The <b>ein</b> takes its ending from the noun's role in the sentence — <b>für does NOT make it accusative</b>:<br>Mit <b>was für einem</b> Programm lernst du? (Dativ)<br>Plural or no article: <b>Was für</b> Bücher liest du?",
+      "Example1_DE": "Was für ein Instrument möchtest du lernen?",
+      "Example1_EN": "What kind of instrument would you like to learn?",
+      "Example2_DE": "Welches Instrument spielst du — Gitarre oder Klavier?",
+      "Example2_EN": "Which instrument do you play — guitar or piano?",
+      "Notes": "welcher/dieser as der-words were the A1-K11 card; this is its partner question. The glossary prints only 'was für ein' in bold, but the feminine 'was für eine' works the same way (Was für eine Prüfung?). Careful: 'für' here is not the preposition governing the case — it is frozen into the question phrase.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-8",
+      "Question": "How do you say how long something lasted — \"I studied for two hours\"?",
+      "Rule": "Time span + <b>lang</b>, and the time phrase is <b>Akkusativ</b>:<br>Ich habe <b>zwei Stunden lang</b> gelernt.<br><b>Eine Zeit lang</b> habe ich jeden Tag geübt.<br>Compare:<br><b>seit</b> + Dativ = started in the past, still going: seit zwei Jahren.<br><b>für</b> + Akkusativ = a planned span, usually future: für zwei Wochen.",
+      "Example1_DE": "Ich habe drei Wochen lang für die Prüfung geübt.",
+      "Example1_EN": "I practised for the exam for three weeks.",
+      "Example2_DE": "Ich lerne seit drei Wochen für die Prüfung.",
+      "Example2_EN": "I have been studying for the exam for three weeks.",
+      "Notes": "Builds on the A1-K4 card (seit vs. für). New here: 'lang' AFTER the time phrase — never 'lang zwei Stunden'. You can leave it out (Ich habe zwei Stunden gelernt), but adding it stresses the whole span. The bare accusative time phrase is also how you say 'jeden Tag', 'letzte Woche'.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-8",
+      "Question": "Why is it \"eine gebrauchte Gitarre\" — where does that verb form come from?",
+      "Rule": "The <b>Partizip II</b> can be used as an <b>adjective</b>, and then it takes normal adjective endings:<br>gebrauch<b>t</b> → eine gebrauch<b>te</b> Gitarre<br>pensionier<b>t</b> → mein pensionier<b>ter</b> Nachbar<br>angestell<b>t</b> → die angestell<b>ten</b> Lehrkräfte<br>Meaning: the action has already happened to the noun.",
+      "Example1_DE": "Ich habe eine gebrauchte Gitarre für 80 Euro gekauft.",
+      "Example1_EN": "I bought a second-hand guitar for 80 euros.",
+      "Example2_DE": "Der Workshop wird von erfahrenen Kursleitern geleitet.",
+      "Example2_EN": "The workshop is run by experienced course instructors.",
+      "Notes": "Three of this chapter's bold adjectives are really participles: gebraucht (brauchen), pensioniert (pensionieren), erfahren (erfahren). A1-K1 already taught 'geboren' this way. Endings follow the A1-K9 adjective-ending card — nothing new there, you just have to recognise the participle underneath.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-8",
+      "Question": "You have to give a short presentation in German — how do you structure it and what do you actually say?",
+      "Rule": "Three parts: <b>Einleitung – Hauptteil – Schluss</b>.<br>Start: „Ich möchte euch heute etwas über … erzählen.“<br>Order the points: „Zuerst …, dann …, zum Schluss …“<br>End: „Vielen Dank für Ihre Aufmerksamkeit. Habt ihr noch Fragen?“<br>Speak to people: die <b>Zuhörer ansprechen</b>, nicht nur <b>ablesen</b>.",
+      "Example1_DE": "Morgen muss ich eine Präsentation über das Sprachenlernen halten.",
+      "Example1_EN": "Tomorrow I have to give a presentation about language learning.",
+      "Example2_DE": "In der Einleitung sage ich kurz, worum es geht, und nenne die wichtigsten Punkte.",
+      "Example2_EN": "In the introduction I briefly say what it is about and name the main points.",
+      "Notes": "Note the verb: einen Vortrag / eine Präsentation <b>halten</b>, not 'geben' or 'machen'. The chapter's tips (sections 10b–11a): nicht ablesen, sich mit dem Handy aufnehmen und anhören, die Zeit beachten, den Inhalt in Punkte gliedern. Same practical-phrase pattern as the A2-K6 telephone card.",
+      "Image": ""
+    }
+  ]
+}

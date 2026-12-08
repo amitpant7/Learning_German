@@ -1,8 +1,8 @@
-# German A1 Vocab — A *Netzwerk neu* Anki Deck
+# German A1 & A2 Vocab — *Netzwerk neu* Anki Decks
 
-A from-scratch Anki deck for **Netzwerk neu A1** (Klett Verlag), built chapter by chapter with vocabulary, grammar, real conversational phrases, and verb drills — enriched with audio, IPA, and images. Built with the help of [Claude](https://claude.com/claude-code) — checked and manually verified as I learned along.
+From-scratch Anki decks for **Netzwerk neu A1** and **Netzwerk neu A2** (Klett Verlag), built chapter by chapter with vocabulary, grammar, real conversational phrases, and verb drills — enriched with audio, IPA, and images. Built with the help of [Claude](https://claude.com/claude-code) — checked and manually verified as I learned along.
 
-This repo contains the exported deck (`Anki_Decks/`) and, since I wanted this to be genuinely reusable rather than just a data dump, the entire pipeline that built it (`A1/scripts/` + `A1/wordlist_glosser/`) — the scripts, per-chapter data, and decisions behind every card.
+This repo contains the exported deck (`Anki_Decks/`) and, since I wanted this to be genuinely reusable rather than just a data dump, the entire pipeline that built them (`A1/` and `A2/`, each with `scripts/` + `wordlist_glosser/`) — the scripts, per-chapter data, and decisions behind every card.
 
 > **Why chapter-by-chapter?** Most German Anki decks out there are just a flat 500–1,000 word A1 list, disconnected from any textbook. I built this one because I wanted to review vocabulary *alongside* my actual lessons — finish Kapitel 5 in class, study the Kapitel 5 deck that same week, not some unrelated frequency list. Each Kapitel here is its own subdeck, matching the textbook's own progression, so you always know exactly which cards correspond to what you just learned.
 
@@ -10,11 +10,16 @@ This repo contains the exported deck (`Anki_Decks/`) and, since I wanted this to
 
 ## 1. Get the deck
 
-Download **[`Anki_Decks/German_A1_Vocab.apkg`](Anki_Decks/German_A1_Vocab.apkg)** — that's the only file you need.
+Download the level you're studying — each file is self-contained:
 
-1. Open Anki → **File → Import…** → select `German_A1_Vocab.apkg`.
+| Level | File | Imports as |
+|---|---|---|
+| A1 | **[`Anki_Decks/German_A1_Vocab.apkg`](Anki_Decks/German_A1_Vocab.apkg)** | **German A1 Vocab** — `Kapitel N - Vocabulary` / `- Grammar` subdecks, plus `Phrases` and `Verbformen` |
+| A2 | **[`Anki_Decks/German_A2_Vocab.apkg`](Anki_Decks/German_A2_Vocab.apkg)** | **German A2 Vocab** — `Kapitel N - Vocabulary` / `- Grammar` subdecks |
+
+1. Open Anki → **File → Import…** → select the `.apkg`.
 2. Audio and images are bundled inside the package — nothing else to download or configure.
-3. It imports as a deck called **German A1 Vocab**, with subdecks per chapter (`Kapitel 1 - Vocabulary`, `Kapitel 1 - Grammar`, …), plus `Phrases` and `Verbformen`.
+3. Kapitel 10–12 subdecks are written `Kapitel_10` etc. on purpose, so Anki lists them after Kapitel 9 instead of between 1 and 2.
 4. It ships with no review history (a clean slate). [FSRS v6](https://github.com/open-spaced-repetition/fsrs4anki) is recommended for scheduling — Anki ≥ 23.10, enable it per-deck in Deck Options → Advanced.
 
 See [`Anki_Decks/NOTES.md`](Anki_Decks/NOTES.md) if you want to regenerate the export yourself from the pipeline.
@@ -23,24 +28,27 @@ See [`Anki_Decks/NOTES.md`](Anki_Decks/NOTES.md) if you want to regenerate the e
 
 ## 2. At a glance
 
+### A1
+
 | | |
 |---|---|
 | Chapters covered | **12 of 12** — full *Netzwerk neu A1* (Kapitel 1–12) |
-| Vocabulary notes (active in this release) | **905** (1,801 cards, German→English + English→German) |
+| Vocabulary notes (active in this release) | **907** (1,806 cards, German→English + English→German) |
 | Grammar notes (active) | **90** |
 | Conversational phrases | **76** (152 cards: production + listening) |
 | Verb-conjugation drills | **25** |
-| **Total in this release** | **1,096 notes / 2,068 cards** |
-| Vocabulary cards with an image | **110** |
-| Additional reserve vocabulary authored, not in this release* | **390 words + 8 grammar cards** |
+| **Total in this release** | **1,098 notes / 2,073 cards** |
+| Vocabulary cards with an image | **85** |
+| Vocabulary with real human audio | **898 of 907** (TTS only for the last 9) |
+| Additional reserve vocabulary authored, not in this release* | **387 words + 8 grammar cards** |
 
 \* Every chapter's *complete* glossary was extracted and authored, not just the words the textbook itself bolds as "must-know." For chapters using a bold-only/bold-split scope, the non-emphasized words were still fully carded (translations, examples, IPA, audio) but kept suspended in a separate personal holding deck rather than skipped outright — so the coverage exists and can be activated later, it's just not switched on by default. That reserve deck isn't part of this export; only the actively-studied deck is.
 
-Counting active, reserve, and a handful of personal leech-suspended cards (20 words across Kapitel 1, 2, and 6, kept in my own collection to work through but deliberately left out of this public release — see below), **1,307 unique German vocabulary entries** were authored in total across the whole project (a handful are intentional homograph re-teaches for a genuinely different sense — e.g. *die Bank* "bench" vs. "bank", *die Karte* "card" vs. "map" — each cross-checked against the existing deck before being added, never an accident).
+Counting active, reserve, and a handful of personal leech-suspended cards (19 words across Kapitel 1, 2, and 6, kept in my own collection to work through but deliberately left out of this public release — see below), **1,306 unique German vocabulary entries** were authored in total across the whole project (a handful are intentional homograph re-teaches for a genuinely different sense — e.g. *die Bank* "bench" vs. "bank", *die Karte* "card" vs. "map" — each cross-checked against the existing deck before being added, never an accident).
 
-This release also leaves out any card that's currently suspended in my personal collection for being a review leech (not a scope decision, just a hard card I'm still working through) — 12 words with both review directions suspended (entirely excluded from this release) plus 8 more with only one direction suspended (kept as a single-direction entry), 32 leech-suspended cards total, across Kapitel 1, 2, and 6.
+This release also leaves out any card that's currently suspended in my personal collection for being a review leech (not a scope decision, just a hard card I'm still working through) — 12 words with both review directions suspended (entirely excluded from this release) plus 7 more with only one direction suspended (kept as a single-direction entry), 31 leech-suspended cards total, across Kapitel 1, 2, and 6.
 
-### Kapitel-by-kapitel word count
+#### A1 Kapitel-by-Kapitel word count
 
 ![Bar chart of vocabulary words per Kapitel, split into active-in-this-release and reserve](assets/kapitel_word_counts.png)
 
@@ -53,23 +61,54 @@ Counts below are **words (vocabulary notes)**, not cards — every word generate
 | 3 | In Hamburg | 74 | 41 | 6 |
 | 4 | Guten Appetit! | 126 | 53 | 8 |
 | 5 | Alltag und Familie | 87 | 52 | 10 |
-| 6 | Zeit mit Freunden | 61 | 0 | 8 |
+| 6 | Zeit mit Freunden | 60 | 0 | 8 |
 | 7 | Arbeitsalltag | 71 | 56 | 10 |
 | 8 | Fit und gesund | 63 | 80 | 8 |
-| 9 | Meine Wohnung | 61 | 65 | 5 |
-| 10 | Studium und Beruf | 43 | 43 | 9 |
+| 9 | Meine Wohnung | 63 | 63 | 5 |
+| 10 | Studium und Beruf | 44 | 42 | 9 |
 | 11 | Die Jacke gefällt mir! | 62 | 0 | 2 |
 | 12 | Ab in den Urlaub! | 82 | 0 | 5 |
-| **Total** | | **905** | **390** | **90** |
+| **Total** | | **907** | **387** | **90** |
 
 "Reserve" words are chapters' non-emphasized (non-bold) vocabulary — fully authored (translations, examples, IPA, audio) but not switched on in this release; see the note under §2 above. Kapitel 1, 2, and 6 are a few words short of their originally-authored counts (3, 6, and 3 respectively) — personal leech-suspended cards, excluded from this release, not a scope change.
+
+### A2
+
+| | |
+|---|---|
+| Chapters covered | **12 of 12** — full *Netzwerk neu A2* (Kapitel 1–12) |
+| Vocabulary notes | **827** (1,654 cards, German→English + English→German) |
+| Grammar notes | **55** |
+| **Total in this release** | **882 notes / 1,709 cards** |
+| Vocabulary cards with an image | **256** (31%) |
+| Vocabulary with real human audio | **811 of 827** (98.1%, Wikimedia Commons native-speaker recordings) |
+
+A2 uses a **bold-only** scope throughout: only the words the glossary marks as must-know (bold) were carded, so there's no reserve deck. Every A2 word was checked against the whole A1 deck first — a word already taught in A1 with the same meaning is skipped; a genuinely new sense of a known word gets its own card with a qualifier in the German field (e.g. `der Platz (Sitzplatz)` "seat" vs. A1's "square"), so no two cards ever share a front with different answers. A handful of errors in the printed glossary (swapped genders, wrong glosses) are corrected on the cards.
+
+![Bar chart of vocabulary words per Kapitel, A1 vs A2](assets/a2_kapitel_word_counts.png)
+
+| Kapitel | Theme | Words | Grammar cards |
+|---|---|---|---|
+| 1 | Und was machst du? | 63 | 2 |
+| 2 | Nach der Schulzeit | 74 | 4 |
+| 3 | Immer online? | 72 | 5 |
+| 4 | Große und kleine Gefühle | 63 | 4 |
+| 5 | Leben in der Stadt | 76 | 6 |
+| 6 | Arbeitswelten | 73 | 5 |
+| 7 | Ganz schön mobil | 80 | 5 |
+| 8 | Gelernt ist gelernt! | 107 | 5 |
+| 9 | Sportlich, sportlich | 56 | 5 |
+| 10 | Zusammen leben | 63 | 5 |
+| 11 | Wie die Zeit vergeht! | 53 | 5 |
+| 12 | Gute Unterhaltung! | 47 | 4 |
+| **Total** | | **827** | **55** |
 
 ---
 
 ## 3. Features
 
 **Content**
-- Full coverage of all 12 chapters of *Netzwerk neu A1* — vocabulary, grammar, a cross-chapter Phrases deck, and a verb-conjugation drill deck
+- Full coverage of all 12 chapters of *Netzwerk neu A1* — vocabulary, grammar, a cross-chapter Phrases deck, and a verb-conjugation drill deck — and all 12 chapters of *Netzwerk neu A2* (vocabulary + grammar)
 - Nouns are always learned with their article and plural (`die Flasche, -n`), never a bare noun
 - 2–3 original example sentences per vocabulary word — the first is always visible, extras sit behind a collapsible tap so the card back doesn't get cluttered
 - IPA transcription on essentially every vocabulary card
@@ -83,7 +122,7 @@ Counts below are **words (vocabulary notes)**, not cards — every word generate
 - Grammar topics that are naturally taught piecemeal across chapters (personal pronouns across three cases, possessive articles) were consolidated into single full-table overview cards once the last piece was introduced, instead of leaving review scattered across chapters
 
 **Visual memory**
-- 110 vocabulary cards carry an image, chosen through a deliberate concreteness/frequency scoring pass per chapter rather than illustrating everything — leans on the picture-superiority effect without turning every card into a picture book
+- 341 vocabulary cards carry an image (85 in A1, 256 in A2), chosen through a deliberate concreteness/frequency scoring pass per chapter rather than illustrating everything — leans on the picture-superiority effect without turning every card into a picture book
 - Contrast pairs (*kalt/warm*, *früh/spät*) are imaged together or not at all, so the visual contrast stays meaningful
 
 **Audio** — real human speech prioritized over synthetic, through a four-source waterfall:
@@ -91,6 +130,8 @@ Counts below are **words (vocabulary notes)**, not cards — every word generate
 2. Languages on Fire – German
 3. Wiktionary / Wikimedia Commons recordings
 4. `edge-tts` neural voice (`de-DE-KatjaNeural`) — only as a last resort
+
+From A2 onward (and backfilled into A1), Wikimedia Commons is queried in batches for native-speaker `De-<Wort>.ogg` recordings, which lifted real-human coverage to 898/907 words in A1 and 811/827 in A2.
 
 (The Goethe-Institut A1 wordlist was deliberately skipped as a source — it's Google TTS, not real speech.)
 
@@ -120,8 +161,7 @@ Counts below are **words (vocabulary notes)**, not cards — every word generate
 
 ```
 German/
-├── Anki_Decks/                # The release: German_A1_Vocab.apkg, NOTES.md, AnkiWeb listing text
-│                               # (top-level, sibling of A1/ — a future A2/ deck's export lands here too)
+├── Anki_Decks/                # The release: German_A1_Vocab.apkg, German_A2_Vocab.apkg, NOTES.md, AnkiWeb listing text
 ├── A1/
 │   ├── scripts/                # ALL shared/reusable pipeline scripts: check_duplicates, lookup_audio,
 │   │                            # create_notes, generate_audio, extract_bold, create_verb_notes, ...
@@ -132,6 +172,12 @@ German/
 │   │   └── verb_drills/         # verbs.json
 │   └── (the Klett Verlag glossary PDF and photographed textbook reference pages also live here,
 │        but are gitignored — not published, see §6 Credits & license)
+├── A2/
+│   ├── scripts/                # A2 pipeline: stroke-width bold detection for the copy-protected PDF,
+│   │                            # batched Commons audio, image fetch, offline + cross-level dedup, verify
+│   └── wordlist_glosser/
+│       └── kapitel_1/ … kapitel_12/   # vocab.json / grammar.json / image_words.json / audio_words.txt
+├── assets/                    # README charts (+ their HTML sources)
 ├── CLAUDE.md                  # full build log / conventions (chapter-by-chapter dev notes)
 └── README.md                  # this file
 ```
@@ -145,13 +191,13 @@ You only need this section if you want to regenerate the deck or add a new chapt
 1. `cd A1` — every relative path in `CLAUDE.md`'s workflow and the pipeline scripts (`scripts/...`, `wordlist_glosser/kapitel_N/...`) is relative to this folder.
 2. Requires [Anki](https://apps.ankiweb.net/) + the [AnkiConnect](https://ankiweb.net/shared/info/2055492159) add-on running locally (`localhost:8765`).
 3. Requires the source glossary PDF at `A1/A1_Glossar_Englisch.pdf` (not included — see §6); everything else needed is already in this repo.
-4. Follow the phase-by-phase workflow in `CLAUDE.md` ("Workflow for Each New Chapter") or invoke the `process-new-kapitel` Claude Code skill.
+4. Follow the phase-by-phase workflow in `CLAUDE.md` ("Workflow for Each New Chapter") or invoke the `process-new-kapitel` Claude Code skill. For a whole course level (how A2 was built), use the `process-new-level` skill.
 
 ---
 
 ## 6. Credits & license
 
-Built from **Netzwerk neu A1** (Klett Verlag, 2020) — the textbook and its glossary PDF are **not** included or redistributed in this repository; only the resulting flashcards (original example sentences, translations, IPA, and audio/image sourcing) are shared.
+Built from **Netzwerk neu A1** (Klett Verlag, 2020) and **Netzwerk neu A2** (Klett Verlag) — the textbooks and their glossary PDFs are **not** included or redistributed in this repository; only the resulting flashcards (original example sentences, translations, IPA, and audio/image sourcing) are shared.
 
 | Source | Used for |
 |---|---|

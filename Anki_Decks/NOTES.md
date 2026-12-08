@@ -83,3 +83,13 @@ It does **not** include:
 3. Recompute the README's word/card counts (§2 "At a glance" and the kapitel-by-kapitel table) and regenerate `assets/kapitel_word_counts.png` if the active-word counts per chapter changed.
 
 Why the two-step (rename + prune) dance on the exported file rather than the live collection: AnkiConnect's `exportPackage` always uses the deck's *current* name and contents, and there's no API to export under a different name or with a filter. Renaming the live deck just for export, or deleting cards live, was considered and rejected — both require destructive intermediate steps that risk the personal collection if anything goes wrong mid-way. Editing the already-exported, standalone `.apkg` file achieves the same result and touches nothing live.
+
+---
+
+# German_A2_Vocab.apkg
+
+Full export of the personal **Learning German A2** deck (all `Kapitel 1–12` Vocabulary + Grammar subdecks, 882 notes / 1,709 cards, all media), `includeSched: false`. Internally renamed to **German A2 Vocab** with the same exported-file-only rename step as above (`OLD = "Learning German A2"`, `NEW = "German A2 Vocab"`). A2 has no leech-suspended cards as of 2026-12-08, so no pruning was needed; if that changes, prune exactly as for A1.
+
+Both files were last regenerated 2026-12-08 from the 2026-08-13 exports in `Anki_Decks/share/` (gitignored — raw, un-renamed, A1 still containing leeches). Leech card IDs were read from a read-only copy of the local `collection.anki2`, not via AnkiConnect.
+
+Kapitel 10–12 subdecks are named `Kapitel_10` etc. (A2) / `Kapitel_ 10`, `Kapitel_11`, `Kapitel_12` (A1) in the live collection and therefore in the exports — deliberate, so Anki sorts them after Kapitel 9.

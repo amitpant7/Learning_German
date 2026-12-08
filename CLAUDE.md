@@ -274,11 +274,72 @@ Accept the consequence: some images will be wrong-sense, cluttered, or otherwise
 | `wordlist_glosser/kapitel_10/fetch_candidates.py` | Fetch Openverse image candidates for a shortlist (one-off per-chapter script, copied into new chapter folders as needed — used again for K11) |
 | `wordlist_glosser/kapitel_5/build_vocab.py` | Authored content + audio.json + ipa.json → vocab.json; also emits `suspend_list.txt`. Re-run to regenerate |
 | `slow_down_katja_audio.py` | Regenerates existing `de_katja_*.mp3` files at 0.9x speed (`rate="-10%"`) for clarity — same filenames, so no Anki note update needed, just overwrites media. Run 2026-07-20 over all 381 active edge-tts words (see Next Steps) |
+| `A2/scripts/fetch_commons_audio.py` | Batch Commons `De-<Wort>.ogg` lookup + download. Writes `attribution.json` **before** downloading and retries 429s with exponential backoff (5s→600s), so a rate-limited run resumes instead of losing the API index. Replaces all Wiktionary scraping |
+| `A2/scripts/fetch_images.py` | Openverse top-result image fetch (Wikimedia fallback). Sniffs magic bytes: re-encodes WebP/GIF to JPEG and refuses SVGs — a `.jpg` URL often serves neither, and Anki won't render it |
+| `A2/scripts/extract_rows.py` | `render` / `lines` for the rasterized A2 PDF; stroke-width bold detection (see A2 section) |
+| `A2/scripts/dupe_audit.py` + `dupe_triage.py` | Cross-level duplicate audit. Inverted-index blocking on 4 signals (identical headword / morphological stem / shared audio file / English-gloss overlap), then triage into COLLISION (identical card front — must fix), REDUNDANT, SYNONYM, and SPLIT (deliberate sense-splits, suppressed). Run before any bulk write |
+| `A2/scripts/verify_chapter.py` | Schema + media check for an authored chapter: all 15/9 fields present, required ones non-empty, every `[sound:]`/`<img>` resolves to a real file, verbs carry Conjugation_Forms, no images >1MB |
 | `generate_audio_elevenlabs.py` | **Not currently used** — built 2026-07-20 while evaluating ElevenLabs as a Katja replacement, then shelved (see Next Steps: research concluded Katja is already the better choice). Kept in case a paid ElevenLabs tier with real German-native voices becomes worth revisiting; only 4 premade voices (Adam, Antoni, Arnold, Bella — all English, not German-native) work on the free API tier |
 
 Suspension of a subset is done post-creation via AnkiConnect `suspend` on cards matched by German field against a `suspend_list.txt`.
 
 ---
+
+## A2 – Netzwerk neu A2 (started 2026-08-09, in progress)
+
+Source: `A2/NWn_A2_Glossar_Englisch.pdf` — 12 chapters, 37 pages (K1 pp.1–2, K2 3–5, K3 6–8, K4 9–11, K5 12–14, K6 15–17, K7 18–21, K8 22–25, K9 26–28, K10 29–31, K11 32–33, K12 34–37). Target deck: `Learning German A2::Kapitel N - Vocabulary` / `- Grammar`. **K10–12 are live as `Kapitel_10`/`Kapitel_11`/`Kapitel_12`** (renamed after creation so Anki sorts them after K9 — same reason as A1's underscores); the K10–12 `vocab.json`/`grammar.json` `deck` fields were brought in line on 2026-12-08 and `verify_chapter.py` now expects the underscore form for K≥10. Tags `A2_Kapitel_N` + `Netzwerk_A2`; Chapter field `A2-N`.
+
+**The A2 PDF is copy-protected — it has NO text layer for glossary content.** Every text run is a 2×2 color tile painted through a ~600dpi SMask alpha image shaped like the glyphs; only chapter headers, margin markers (1b/3a), and footers are real text. `extract_bold.py`, `pdftotext`, everything text-based fails. A2 Phase 1 instead:
+- **Vision transcription** from 150dpi renders (`A2/scripts/extract_rows.py render`) → `kapitel_N/transcription.json` (rows with German/forms/example/English/bold).
+- **Bold detection stays programmatic** (K11 guardrail): `A2/scripts/extract_rows.py lines` measures stroke width on each placed run's SMask — regular/italic ≈1.08pt vs bold ≈1.9–2.4pt, threshold 1.30pt. Validated on K1: 100% agreement with the rendered page across all 78 entries (and it caught `Stadtzentrum` as non-bold where a quick visual read said bold).
+- Cross-check: vision bold judgment vs script flags must agree; investigate any mismatch with a 300dpi row crop.
+
+**Audio (new approach, replaces Wiktionary scraping):** `A2/scripts/fetch_commons_audio.py` batch-queries Wikimedia Commons for `File:De-<Wort>.ogg` (50 titles/request incl. license/creator metadata, then paced direct downloads from upload.wikimedia.org; writes `attribution.json`). The old 429 rate-limiting was caused by per-word page scraping — Commons batching is effectively unlimited at our scale. K1 coverage: **58/58 real native audio**. edge-tts Katja (rate `-10%` from the start — no separate slow-down pass) only for phrase headwords / misses. `[sound:...]` tags go into vocab.json up front, so no post-creation generate_audio pass is needed; files are staged in `kapitel_N/audio/` and stored via `storeMediaFile` in the Anki write session. **Approved 2026-08-09: the same script will also backfill A1's ~296 edge-tts words (K5/K6/K8/K9/K12) with real Commons audio.**
+
+**Offline-first pipeline:** everything through authoring runs with Anki closed. Dedup uses `A2/scripts/check_duplicates_offline.py` against `A2/wordlist_glosser/a1_snapshot.json` (all 1,305 LG-Vocab + 98 LG-Grammar notes, extracted read-only from collection.anki2) plus any finished A2 chapters' vocab.json. Only the final write session (createDeck → create_notes.py → storeMediaFile → verify → sync) needs Anki open.
+
+**Scope (user-confirmed 2026-08-09): bold-only for ALL 12 A2 chapters** (K6/K11/K12 model — non-bold never created). Plan: K1 pilot first (done, see below), then parallel agents for K2–K12 — transcription and authoring parallelize per chapter; dedup (ordered, cross-chapter) and all Anki writes stay central and serial.
+
+### A2 STATUS: COMPLETE — all 12 chapters live in Anki (2026-08-12)
+
+**882 notes / 1,709 cards** in `Learning German A2::Kapitel N - Vocabulary` / `- Grammar`, all active (bold-only scope = nothing suspended), 0 orphaned cards. Media: 1,095 files (839 audio + 256 images).
+
+| K | Theme | Vocab | Grammar | Images | Commons audio |
+|---|---|---|---|---|---|
+| 1 | Und was machst du? | 63 | 2 | 17 | 61/63 |
+| 2 | Nach der Schulzeit | 74 | 4 | 26 | 73/74 |
+| 3 | Immer online? | 72 | 5 | 22 | 69/72 |
+| 4 | Große und kleine Gefühle | 63 | 4 | 17 | 63/63 |
+| 5 | Leben in der Stadt | 76 | 6 | 26 | 75/76 |
+| 6 | Arbeitswelten | 73 | 5 | 19 | 72/73 |
+| 7 | Ganz schön mobil | 80 | 5 | 24 | 79/80 |
+| 8 | Gelernt ist gelernt! | 107 | 5 | 33 | 103/107 |
+| 9 | Sportlich, sportlich | 56 | 5 | 16 | 54/56 |
+| 10 | Zusammen leben | 63 | 5 | 25 | 63/63 |
+| 11 | Wie die Zeit vergeht! | 53 | 5 | 17 | 52/53 |
+| 12 | Gute Unterhaltung! | 47 | 4 | 14 | 47/47 |
+
+**Audio: 811/827 (98.1%) real human Wikimedia Commons recordings.** Only 16 words fell back to edge-tts Katja — all multi-word expressions or abbreviations Commons has no file for (aus sein, weg sein, dabei haben, hin und zurück, so … wie, was für ein, usw., Pkw, Kunsterziehung, Band, super, Schrift, schriftlich, quer, schimpfen, einverstanden sein). Images 256 (31%).
+
+**Pipeline that produced it** (reusable for B1): 11 parallel transcription agents → central ordered dedup → per-chapter `worklist.json` → 12 parallel authoring agents → central verify → single Anki write session. Chapter dirs hold `transcription.json`, `worklist.json`, `vocab.json`, `grammar.json`, `image_words.json`, `audio_words.txt`, `audio/`, `img_candidates/`.
+
+**Dedup design (important):** string normalization alone is NOT sufficient — it cannot see `die Krankenschwester` vs A1's `der Krankenpfleger`, or `einverstanden` vs `einverstanden sein`. Agents were therefore told to grep `a1_snapshot.json` themselves rather than trust the worklist verdict, and caught 5 duplicates the central pass missed (`wie`, `unter`, `einfach`, `als`, `vorn`). Final gate is `A2/scripts/dupe_audit.py` + `dupe_triage.py` (see Scripts). It found exactly 1 real defect: K11's `werden` shipped with a German front string byte-identical to A1-K6's `werden`, i.e. two cards with the same question and different answers — fixed to `werden (+ Infinitiv)`. **Rule: every new-sense note MUST carry a disambiguating qualifier in the German field** (`sauer (auf + A.)`, `gehen (von … bis …)`, `halten (eine Präsentation halten)`).
+
+**Gaps in A1 this surfaced:** `immer` ("always") and `sollen` were absent from all 1,305 A1 vocab notes (A2 now teaches both); `die Stelle` in the "passage in a text" sense is still uncaptured anywhere.
+
+**K1 – Und was machst du? (pilot, authored 2026-08-09):** 69 bold + 13 non-bold extracted (incl. **p3-top spillover found after the initial pass** — in this glossary headers sit mid-page and spillover is the NORM: 10 of 11 chapter boundaries have the previous chapter running past the header; each transcription agent gets exact y-coordinate boundaries). 7 dupe-matches vs A1: skipped 5 same-sense (also, liegen, sehen, Arbeit, ganz — the p3 "ganz = all the way" nuance too thin for its own note), kept 2 new-sense notes per the Karte precedent — `was (= etwas)` "something" vs A1's question word, and `der Platz, "-e (Sitzplatz)` "seat" vs A1-K12's "square". Rentner/Rentnerin merged m/f. **63 vocab + 2 grammar** (Genitiv bei Namen; weil with verb chains — builds on A1-K12's denn-vs-weil card).
+
+**Book errors corrected on cards** (transcriptions keep them verbatim; cards do not): K11 prints Hausfrau/Hausmann with the gender labels swapped; K12 glosses `netto` as "nett" and `die Kulisse` as "crime"; K10 glosses `legen` as "to lie"; K3 prints "cabel"; K8's `lang` and K9's `auf` have German text or "ASO" in the English column; K9 glosses `neulich` as an adjective; K5's `drücken` glossed "hier: to cross".
+
+---
+
+## Published 2026-12-08
+
+A1 + A2 pushed to GitHub: `Anki_Decks/German_A1_Vocab.apkg` regenerated from the 2026-08-13 export (now 1,098 notes / 2,073 cards, 898/907 vocab with real human audio after the Commons backfill, 31 leech cards pruned) and new `Anki_Decks/German_A2_Vocab.apkg` (882 / 1,709). README covers both levels; A1 counts corrected (907 active, 387 reserve, 85 images — the old "110 images" figure was wrong). Intermediate pipeline outputs (renders, transcriptions, worklists, snapshots, staged media, backups) are gitignored — only finished per-chapter data is published. Wikimedia contact info now comes from the `WIKIMEDIA_CONTACT` env var, not hard-coded in the A2 fetch scripts.
+
+## B1 – Netzwerk neu B1 (started 2026-12-08)
+
+Source: `B1/NWn_B1_Glossar_Englisch.pdf` (45 pp., copy-protected exactly like A2 — ~340 text chars + ~220 SMask image tiles per page). `A2/scripts/extract_rows.py --pdf` works unchanged (p1: 45 lines, 31 bold, same 1.08 / 1.9–2.4pt stroke widths). Chapter headers on pp. 1, 4, 7, 11, 16, 20, 23, 27, 32, 35, 39, 42 (y-positions still to be measured). Workflow: the `process-new-level` skill. A2 image round 2 (vetted, up to 3 candidates/word, target +5–10%) running separately → `A2/wordlist_glosser/image_round2.json`, to be merged into vocab.json + Anki in the next Anki session.
 
 ## Next Steps
 - [x] Kapitel 11–12 Wortnetz word map — done 2026-07-14 (`word_maps/wortnetz_k11_12.html` → `Wortnetz_Kapitel11-12.pdf`), closes the ziehen-family and oben/unten threads the K8–10 map left open

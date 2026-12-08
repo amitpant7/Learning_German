@@ -1,0 +1,62 @@
+{
+  "deck": "Learning German A2::Kapitel 9 - Grammar",
+  "model": "LG-Grammar",
+  "tags": ["A2_Kapitel_9", "Netzwerk_A2", "grammar"],
+  "notes": [
+    {
+      "Chapter": "A2-9",
+      "Question": "How do you say \"It rained hard — that's why the game was cancelled\"?",
+      "Rule": "<b>deshalb</b> introduces the consequence (die Folge).<br>It joins two MAIN clauses, so the verb still comes second:<br><b>deshalb + VERB + subject</b>.<br>Es hat stark geregnet, <b>deshalb ist</b> das Spiel ausgefallen.",
+      "Example1_DE": "Ich habe keine Zeit, deshalb komme ich nicht mit.",
+      "Example1_EN": "I have no time, that's why I'm not coming along.",
+      "Example2_DE": "Er trainiert jeden Tag, deshalb ist er so stark.",
+      "Example2_EN": "He trains every day, that's why he is so strong.",
+      "Notes": "darum and deswegen work exactly the same way.<br>Careful with the mirror image: <b>weil</b> (A1-K12, A2-K1) gives the REASON and sends the verb to the END — \"Das Spiel ist ausgefallen, weil es stark geregnet <b>hat</b>.\" Same two facts, opposite direction: weil = Grund, deshalb = Folge.<br>Never both at once: not \"weil …, deshalb …\".",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-9",
+      "Question": "How do you say \"The team played badly — I'm still a fan anyway\"?",
+      "Rule": "<b>trotzdem</b> introduces a contradiction (der Widerspruch).<br>Word order is identical to deshalb:<br><b>trotzdem + VERB + subject</b>.<br>Die Mannschaft war schlecht, <b>trotzdem bleibe</b> ich Fan.",
+      "Example1_DE": "Es hat stark geregnet. Wir sind trotzdem gelaufen.",
+      "Example1_EN": "It rained hard. We went running anyway.",
+      "Example2_DE": "Er hat wenig Zeit, trotzdem macht er die ganze Wanderung.",
+      "Example2_EN": "He has little time, but he does the whole hike anyway.",
+      "Notes": "The book pairs these two in section 5b: deshalb = Folge, trotzdem = Kontrast / Widerspruch.<br><b>aber</b> also contrasts but sits outside the sentence and changes nothing: \"Die Mannschaft war schlecht, aber <b>ich bleibe</b> Fan.\"<br>The subordinating version (obwohl, verb at the end) is not in this chapter's vocabulary yet.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-9",
+      "Question": "How do you say \"everyone except me\" or \"everything apart from fish\"?",
+      "Rule": "<b>außer + Dativ</b> = except (for), apart from.<br><b>Außer mir</b> waren alle beim Training.<br>Pronouns take the Dativ: mir, dir, ihm, ihr, uns, euch, ihnen.<br>Starting the sentence with it changes nothing else — the verb still comes second.",
+      "Example1_DE": "Außer meinem Bruder spielt niemand in der Mannschaft.",
+      "Example1_EN": "Apart from my brother, nobody plays in the team.",
+      "Example2_DE": "Ich mache alle Sportarten außer Boxen.",
+      "Example2_EN": "I do every sport except boxing.",
+      "Notes": "Add it to the always-Dativ list from the A1-K7 card: aus, bei, mit, nach, seit, von, zu, gegenüber — and now <b>außer</b>.<br>Don't mix it up with <i>außerdem</i> (= besides, in addition) or with the fixed phrase <i>außer Betrieb</i> (out of order).",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-9",
+      "Question": "Is it \"Ich bin gesurft\" or \"Ich habe gesurft\" — which sport verbs take sein?",
+      "Rule": "Movement from A to B or a change of state → <b>sein</b>:<br>ich <b>bin</b> gesurft / getaucht / gelaufen / gegangen.<br>An activity done to something → <b>haben</b>:<br>ich <b>habe</b> ein Tor geschossen, den Ball geworfen, Volleyball gespielt.<br>Something that doesn't happen also takes sein: das Training <b>ist</b> ausgefallen.",
+      "Example1_DE": "Er ist zehn Meter tief getaucht.",
+      "Example1_EN": "He dived ten metres deep.",
+      "Example2_DE": "Sie hat in der letzten Minute ein Tor geschossen.",
+      "Example2_EN": "She scored a goal in the last minute.",
+      "Notes": "Builds on the A1-K10 card (haben or sein in the Perfekt).<br>surfen and tauchen switch to <i>haben</i> when there is no A-to-B movement: \"Ich habe zwei Stunden im Internet gesurft.\"<br>schießen, werfen, spielen, basteln, verlieren and zurückgeben always take haben.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-9",
+      "Question": "How do you react to a match — enthusiastic, or disappointed?",
+      "Rule": "Enthusiastic: <b>Unglaublich!</b> · <b>Wahnsinn!</b> · Großartig! · Das war mega/genial!<br>Disappointed: Das war eine <b>Katastrophe</b>! · So eine <b>Enttäuschung</b>!<br>In front of an adjective, <b>wahnsinnig</b> just means \"incredibly\": wahnsinnig spannend.",
+      "Example1_DE": "Das Tor in der letzten Sekunde war unglaublich!",
+      "Example1_EN": "The goal in the last second was unbelievable!",
+      "Example2_DE": "Wir haben 0:3 verloren – so eine Enttäuschung!",
+      "Example2_EN": "We lost 0-3 — what a disappointment!",
+      "Notes": "mega, genial and Wahnsinn are casual spoken German — great with friends, out of place at work.<br>Keep some hope in reserve: \"Ich habe noch Hoffnung.\" / \"Das nächste Mal klappt es bestimmt.\"<br>These are the Fan-Kommentare from sections 3c/3d.",
+      "Image": ""
+    }
+  ]
+}

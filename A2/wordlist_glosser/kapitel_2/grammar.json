@@ -1,0 +1,51 @@
+{
+  "deck": "Learning German A2::Kapitel 2 - Grammar",
+  "model": "LG-Grammar",
+  "tags": ["A2_Kapitel_2", "Netzwerk_A2", "grammar"],
+  "notes": [
+    {
+      "Chapter": "A2-2",
+      "Question": "How do you say \"I had to\", \"I could\", \"I was allowed to\" about the past?",
+      "Rule": "Modal verbs use the simple past (Präteritum), not the Perfekt:<br>müssen → <b>musste</b>, können → <b>konnte</b>, dürfen → <b>durfte</b>, wollen → <b>wollte</b>, sollen → <b>sollte</b>.<br>The umlaut disappears; endings: ich/er <b>-te</b>, du -test, wir/sie -ten.<br>The second verb still sits at the end as an infinitive.",
+      "Example1_DE": "Ich musste nie Hausaufgaben machen.",
+      "Example1_EN": "I never had to do homework.",
+      "Example2_DE": "In der Grundschule durften wir nicht allein nach Hause gehen.",
+      "Example2_EN": "In primary school we weren't allowed to walk home alone.",
+      "Notes": "This is the normal way to talk about the past with modals — \"Ich habe gemusst\" exists but nobody says it. Builds on A1-K5/K8 (modals in the present) and A1-K6/K10 (war/hatte, the other verbs that prefer the Präteritum). Watch the spelling: mussten/konnten lose the umlaut, and könnte with an umlaut is something else ('would be able to'), which comes later.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-2",
+      "Question": "How do you ask \"What are you talking about?\" — worüber, or über was?",
+      "Rule": "For a THING, glue <b>wo(r)-</b> onto the preposition:<br>worüber, wofür, worauf, womit.<br>Answer with <b>da(r)-</b> + preposition: darüber, dafür, darauf, damit.<br>The extra <b>r</b> only appears before a vowel: wo<b>r</b>über, but womit.<br>For a PERSON keep preposition + wen/wem: Über wen sprecht ihr?",
+      "Example1_DE": "Worüber habt ihr im Unterricht gesprochen? – Über die Schulzeit.",
+      "Example1_EN": "What did you talk about in class? – About our school days.",
+      "Example2_DE": "Wofür interessierst du dich? – Für Sprachen.",
+      "Example2_EN": "What are you interested in? – In languages.",
+      "Notes": "A2-K1 already gave you dafür as a ready-made word — this is the pattern behind it. Which preposition you need comes from the verb, so learn them together: sprechen über + A., sich interessieren für + A., warten auf + A. In spoken German you will also hear 'Über was habt ihr gesprochen?', but wo(r)- is the correct written form.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-2",
+      "Question": "How do you give your opinion, and say you agree or disagree?",
+      "Rule": "Say it: <b>Meiner Meinung nach</b> ist das falsch. / <b>Ich finde</b> das gut.<br>Agree: Da <b>stimme ich dir zu</b>. / Das sehe ich auch so. / Ganz deiner Meinung.<br>Disagree: Das <b>sehe ich anders</b>. / Ich <b>lehne</b> das <b>ab</b>.<br>After \"Meiner Meinung nach\" the verb still comes second.",
+      "Example1_DE": "Meiner Meinung nach beginnt die Schule zu früh.",
+      "Example1_EN": "In my opinion school starts too early.",
+      "Example2_DE": "Schuluniformen finde ich gut. – Das sehe ich anders.",
+      "Example2_EN": "I think school uniforms are a good thing. – I see it differently.",
+      "Notes": "\"Meiner Meinung nach\" fills position 1, so the verb follows immediately (beginnt die Schule …), not the subject. Case traps: zu|stimmen takes the Dative (Ich stimme dir zu), ab|lehnen the Accusative (Ich lehne den Vorschlag ab). \"Das sehe ich anders\" is the polite way to contradict — much softer than a flat Nein.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-2",
+      "Question": "How does the German school system fit together — Grundschule, Hauptschule, Realschule, Gymnasium?",
+      "Rule": "Everyone starts at the <b>Grundschule</b> (4 years, age 6–10).<br>Then one of: <b>Hauptschule</b> (to year 9), <b>Realschule</b> (to year 10), <b>Gymnasium</b> (to year 12/13 → <b>Abitur</b>), or a <b>Gesamtschule</b> = all three under one roof.<br>After Haupt-/Realschule most start a <b>Lehre/Ausbildung</b> as an <b>Azubi</b>: working plus <b>Berufsschule</b>.<br>Only the Abitur opens the university door.",
+      "Example1_DE": "Nach der Grundschule ist sie aufs Gymnasium gegangen.",
+      "Example1_EN": "After primary school she went to grammar school.",
+      "Example2_DE": "Er macht eine Lehre und geht zwei Tage pro Woche in die Berufsschule.",
+      "Example2_EN": "He is doing an apprenticeship and goes to vocational school two days a week.",
+      "Notes": "Schools are run by each Bundesland, not by the federal government, so the names and years differ from state to state — that is exactly what the chapter's Grafik compares. Word map for the cards in this chapter: das Fach = subject, das Zeugnis = report card, der Abschluss = the qualification you leave with, der/die Auszubildende = Azubi = trainee. Prepositions: in die Grundschule gehen, aufs Gymnasium gehen, an der Uni studieren.",
+      "Image": ""
+    }
+  ]
+}

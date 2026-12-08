@@ -1,0 +1,158 @@
+{
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band. Abstract emotions chapter — most headwords are feelings/function words that a photo cannot show unambiguously, so the shortlist is deliberately small (17 of 63 = 27%).",
+ "words": {
+  "der Führerschein, -e": {
+   "query": "Führerschein",
+   "score": 34,
+   "retry_note": "first query returned zero Openverse hits (too many AND-ed terms); shortened",
+   "file": "A2K4_Führerschein.jpg",
+   "url": "https://live.staticflickr.com/3024/3260509972_c508ff97cc_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "Europa": {
+   "query": "map of Europe political",
+   "score": 34,
+   "file": "A2K4_Europa.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fc/Map_of_Europe_%28political%29.png",
+   "license": "by-sa",
+   "source": "wikimedia"
+  },
+  "der Verkehr (Sg.)": {
+   "query": "city street traffic jam cars",
+   "score": 34,
+   "file": "A2K4_Verkehr.jpg",
+   "url": "https://live.staticflickr.com/171/380379732_8d3a32beab_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "das Gebäck (Sg.)": {
+   "query": "assorted pastries baked goods bakery",
+   "score": 32,
+   "file": "A2K4_Gebäck.jpg",
+   "url": "https://live.staticflickr.com/65535/54553812698_ce9de88226_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "der Ring, -e": {
+   "query": "pair of wedding rings",
+   "score": 32,
+   "file": "A2K4_Ring.jpg",
+   "url": "https://live.staticflickr.com/2455/3592222785_45766391fd.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "die Währung, -en": {
+   "query": "euro banknotes and coins money",
+   "score": 32,
+   "file": "A2K4_Währung.jpg",
+   "url": "https://live.staticflickr.com/5528/11817486586_3dba3820cd_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Frühjahr, -e": {
+   "query": "spring blossom trees meadow",
+   "score": 32,
+   "file": "A2K4_Frühjahr.jpg",
+   "url": "https://live.staticflickr.com/2940/32996217673_b0edaae400_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "traurig": {
+   "query": "sad face portrait sadness person",
+   "score": 27,
+   "note": "emotion contrast pair with sauer (angry face) — image both or neither",
+   "file": "A2K4_traurig.jpg",
+   "url": "https://live.staticflickr.com/7252/6997068625_406a53e153_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "sauer": {
+   "query": "angry face",
+   "score": 27,
+   "note": "emotion contrast pair with traurig; also visually separates this note from the A2-K1 'sauer = sour' note, which carries a lemon image",
+   "retry_note": "first query returned zero Openverse hits (too many AND-ed terms); shortened",
+   "file": "A2K4_sauer.jpg",
+   "url": "https://live.staticflickr.com/4068/4704953402_631194c066_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "streiten (sich) (mit + D.)": {
+   "query": "argument couple",
+   "score": 24,
+   "retry_note": "first query returned zero Openverse hits (too many AND-ed terms); shortened",
+   "file": "A2K4_streiten.jpg",
+   "url": "https://live.staticflickr.com/4079/5413249150_5d05133d11_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "unterrichten": {
+   "query": "teacher teaching class blackboard",
+   "score": 24,
+   "file": "A2K4_unterrichten.jpg",
+   "url": "https://live.staticflickr.com/5250/5320644247_5ab118d4c1_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "der Sieg, -e": {
+   "query": "victory celebration",
+   "score": 22,
+   "retry_note": "first query returned zero Openverse hits (too many AND-ed terms); shortened",
+   "file": "A2K4_Sieg.jpg",
+   "url": "https://live.staticflickr.com/2530/5757654300_464179e796_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "der Club, -s": {
+   "query": "nightclub dance floor crowd",
+   "score": 22,
+   "file": "A2K4_Club.jpg",
+   "url": "https://live.staticflickr.com/2097/2355584734_6986578466.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "aus|ruhen (sich)": {
+   "query": "man relaxing in hammock resting",
+   "score": 22,
+   "file": "A2K4_aus_ruhen.jpg",
+   "url": "https://live.staticflickr.com/3660/3664608929_e78cd0695b_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "langweilen (sich)": {
+   "query": "bored person",
+   "score": 22,
+   "retry_note": "first query returned zero Openverse hits (too many AND-ed terms); shortened",
+   "file": "A2K4_langweilen.jpg",
+   "url": "https://live.staticflickr.com/1122/1074890979_6eece37216_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "ordentlich": {
+   "query": "tidy room",
+   "score": 22,
+   "retry_note": "first query returned zero Openverse hits (too many AND-ed terms); shortened",
+   "file": "A2K4_ordentlich.jpg",
+   "url": "https://live.staticflickr.com/1271/575631038_2eabf19900_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "die Geburt, -en": {
+   "query": "mother holding newborn baby hospital",
+   "score": 22,
+   "note": "A2-K1 'geboren' already uses a newborn photo — different query chosen so the two cards do not land on the same picture",
+   "file": "A2K4_Geburt.jpg",
+   "url": "https://live.staticflickr.com/3069/3095396223_fd7c80c5dd_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  }
+ },
+ "skipped_c1_band": [
+  "das Gefühl, die Freude, die Liebe, die Zukunft, die Laune, die Ahnung, das Gegenteil — abstract nouns, no unambiguous photo",
+  "nervös, stolz, unglücklich, ärgerlich, aufregend, riesig, wahr, schlimm, unangenehm, fremd — feelings/judgements a photo cannot pin down (only traurig/sauer kept, as a face-expression pair)",
+  "gratulieren, an|bieten, aus|tauschen, aus|sprechen, bedanken, beruhigen, erkennen, erinnern, entscheiden, hoffen, unterhalten, bestehen, weg|fahren, fallen, stehen — action/mental verbs whose photo would need a caption to read correctly",
+  "die Zeile — line of text, would just be a screenshot",
+  "kostenlos, weltweit, Nord- — attribute/prefix, C1",
+  "wenn, zu, außerdem, inzwischen, jeweils, niemand, nirgends, dabei sein — function words, C0"
+ ]
+}

@@ -1,0 +1,73 @@
+{
+  "deck": "Learning German A2::Kapitel 5 - Grammar",
+  "model": "LG-Grammar",
+  "tags": ["A2_Kapitel_5", "Netzwerk_A2", "grammar"],
+  "notes": [
+    {
+      "Chapter": "A2-5",
+      "Question": "How do you ask for something politely — \"Could you lend me 20 euros?\"",
+      "Rule": "Swap the normal verb for its polite Konjunktiv II form:<br>können → <b>könnte</b> · werden → <b>würde</b> · haben → <b>hätte</b> · sein → <b>wäre</b><br>ich/er <b>könnte</b> · du <b>könntest</b> · Sie/wir <b>könnten</b><br>The other verb stays as an infinitive at the very end: <b>Könnten</b> Sie mir bitte <b>helfen</b>?",
+      "Example1_DE": "Könntest du mir bitte 20 Euro leihen?",
+      "Example1_EN": "Could you lend me 20 euros, please?",
+      "Example2_DE": "Ich hätte gern einen Termin am Montag.",
+      "Example2_EN": "I'd like an appointment on Monday.",
+      "Notes": "\"Kannst du …?\" is fine with friends, but on the phone, at the Amt or in a shop the Konjunktiv II is what makes you sound polite rather than demanding. The chapter's own phrase: Könnte ich dich um einen Gefallen bitten? — bitten always takes um + Akkusativ. You already met one of these forms in A1-K4: möchte is the Konjunktiv II of mögen. A1-K6 gave you the war/hatte past forms — don't confuse hatte (had) with hätte (would have).",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-5",
+      "Question": "Why is it \"der Angestellte\" but \"ein Angestellter\" — and why \"der Beamte\" but \"die Beamtin\"?",
+      "Rule": "Some job words are really <b>adjectives used as nouns</b>, so they take adjective endings:<br>der Angestellt<b>e</b> · ein Angestellt<b>er</b> · die Angestellt<b>e</b> · die Angestellt<b>en</b> (Pl.)<br>After a dative: mit dem Angestellt<b>en</b>, mit der Angestellt<b>en</b>.<br>Same pattern: der Beamte, der/die Nächste, das Beste, der/die Deutsche.",
+      "Example1_DE": "Der Beamte am Schalter hat meinen Antrag geprüft.",
+      "Example1_EN": "The official at the counter checked my application.",
+      "Example2_DE": "Ein Angestellter der Stadt hat mir alles erklärt.",
+      "Example2_EN": "A city employee explained everything to me.",
+      "Notes": "The feminine of der Beamte is irregular — die Beamtin, a normal -in noun with no adjective endings. Don't mix this up with the n-nouns from the A1-K7 card (der Nachbar → den Nachbarn): there only an -n is added and the article never changes; here the whole ending moves with der/ein/dem. This chapter has both types — der Angestellte (adjective noun) and der Tourist, -en / der Gedanke, -n (n-nouns).",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-5",
+      "Question": "Which preposition do you use for going to the Amt, the bank or the police — zu, auf or in?",
+      "Rule": "<b>zu + Dativ</b> always works: zum Amt, zur Bank, zur Polizei.<br>With offices Germans also say <b>auf</b>: Ich gehe <b>aufs</b> Amt. → Ich war <b>auf dem</b> Amt.<br>Where something is done: <b>bei + Dativ</b> — einen Diebstahl <b>bei der</b> Polizei melden.<br>Going inside a building: <b>in + Akkusativ</b> — Ich gehe <b>in die</b> Bank.<br>Across a border or street: <b>über + Akkusativ</b> — über die Grenze.",
+      "Example1_DE": "Heute muss ich zum Amt und dann noch zur Bank.",
+      "Example1_EN": "Today I have to go to the office and then to the bank as well.",
+      "Example2_DE": "Er hat die Geldbörse bei der Polizei abgegeben.",
+      "Example2_EN": "He handed the wallet in at the police station.",
+      "Notes": "Builds on the A1-K7 card (zu / nach / in — Wohin gehst du?) and the A1-K9 Wechselpräposition card: Wohin? → Akkusativ (in die Bank, über die Grenze), Wo? → Dativ (in der Bank, auf dem Amt). bei + Dativ is always static — never use it for movement. Note that A1-K9 taught über + Dativ = above (das Bild hängt über dem Sofa); movement across takes the accusative.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-5",
+      "Question": "When is it \"ich stelle mich vor\" and when \"ich stelle mir vor\"?",
+      "Rule": "If the reflexive pronoun is the <b>only object</b>, it is accusative:<br>Ich stelle <b>mich</b> vor. = I introduce myself.<br>If there is <b>another accusative object</b>, the reflexive switches to the dative:<br>Ich stelle <b>mir</b> die Wohnung vor. = I imagine the flat.<br>Only two forms change: mich → <b>mir</b>, dich → <b>dir</b>. sich, uns and euch stay the same.",
+      "Example1_DE": "Darf ich mich vorstellen? Ich bin Amit.",
+      "Example1_EN": "May I introduce myself? I'm Amit.",
+      "Example2_DE": "Ich kann mir gut vorstellen, in Wien zu leben.",
+      "Example2_EN": "I can easily imagine living in Vienna.",
+      "Notes": "The same rule runs through everyday German: Ich wasche mich (I have a wash) vs. Ich wasche mir die Hände (I wash my hands). Also in this chapter: sich etwas leihen — Ich leihe mir das Auto. Builds on the A2-K4 reflexive-verb card, which only used the accusative pronouns, and on the pronoun table in A1-K7.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-5",
+      "Question": "What gender are nouns like die Ordnung, die Verwaltung and die Sicherheit — and where do they come from?",
+      "Rule": "Verb + <b>-ung</b> makes a feminine noun:<br>verwalten → die Verwalt<b>ung</b>, fortsetzen → die Fortsetz<b>ung</b>, einbürgern → die Einbürger<b>ung</b>, bezahlen → die Bezahl<b>ung</b>.<br>Adjective + <b>-heit</b> / <b>-keit</b> is feminine too: sicher → die Sicher<b>heit</b>, möglich → die Möglich<b>keit</b>.<br>All of them take <b>die</b>, plural <b>-en</b>. No exceptions.",
+      "Example1_DE": "Die Anmeldung beim Amt dauert nur zehn Minuten.",
+      "Example1_EN": "Registering at the office only takes ten minutes.",
+      "Example2_DE": "Die Sicherheit der Kinder ist am wichtigsten.",
+      "Example2_EN": "The children's safety is the most important thing.",
+      "Notes": "This is the cheapest vocabulary you will ever get: know the verb and you know the noun and its gender. Ones you already have from A1: die Wohnung, die Rechnung, die Bewerbung, die Anmeldung, die Übung, die Wegbeschreibung. If a word ends in -ung, -heit or -keit, it is never der or das.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-5",
+      "Question": "How do you say \"to tidy up\", \"to let someone know\" or \"to take money out\" — the fixed noun + verb pairs for errands?",
+      "Rule": "German pairs certain nouns with a fixed verb — learn the pair as one chunk:<br><b>Ordnung machen</b> (tidy up) · <b>Bescheid geben</b> (let someone know)<br><b>einen Antrag stellen / ausfüllen / abgeben</b> · <b>Geld abheben</b><br><b>ein Konto eröffnen</b> · <b>die Daumen drücken</b> (keep fingers crossed)<br>In these fixed pairs the noun usually drops its article: Ich gebe dir <b>Bescheid</b>.",
+      "Example1_DE": "Ich gebe dir Bescheid, sobald das Amt den Antrag genehmigt hat.",
+      "Example1_EN": "I'll let you know as soon as the office has approved the application.",
+      "Example2_DE": "Drück mir die Daumen — heute gebe ich die Unterlagen ab!",
+      "Example2_EN": "Keep your fingers crossed for me — I'm handing in the documents today!",
+      "Notes": "The verb is never predictable from English: you 'make' order (Ordnung machen), 'give' notice (Bescheid geben) and 'lift off' money (Geld abheben). A1 already had the same trick with Sport machen, eine Frage stellen and eine Pause machen — so treat the noun and verb as a single vocabulary item, not two words.",
+      "Image": ""
+    }
+  ]
+}

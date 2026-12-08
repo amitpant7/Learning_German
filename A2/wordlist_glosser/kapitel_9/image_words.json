@@ -1,0 +1,182 @@
+{
+ "policy": "Top Openverse result taken directly, no vision QA (2026-07-13 policy). Queries built from the German sense in English, 2-3 strong nouns so Openverse's AND-ing still returns hits. Shortlist = 16 of 56 authored notes (~29%): scored C*10 + F*2 + pair - homonym_penalty, cut where concreteness drops from 2 to 1.",
+ "words": {
+  "das Mountainbike, -s": {
+   "query": "mountain bike",
+   "score": 34,
+   "file": "A2K9_Mountainbike.jpg",
+   "url": "https://live.staticflickr.com/7008/6635496905_391c182669_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "Volleyball (Sg. ohne Artikel)": {
+   "query": "beach volleyball",
+   "score": 34,
+   "file": "A2K9_Volleyball.jpg",
+   "url": "https://live.staticflickr.com/6017/5897103139_2ed026bb32.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Wanderung, -en": {
+   "query": "hiking mountain trail",
+   "score": 34,
+   "file": "A2K9_Wanderung.jpg",
+   "url": "https://live.staticflickr.com/2475/3721529218_bcbe81c6ab_b.jpg",
+   "license": "pdm",
+   "source": "flickr"
+  },
+  "surfen": {
+   "query": "surfer wave",
+   "score": 32,
+   "file": "A2K9_surfen.jpg",
+   "url": "https://live.staticflickr.com/8017/7707220636_40010261cb_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "tauchen": {
+   "query": "scuba diver underwater",
+   "score": 32,
+   "file": "A2K9_tauchen.jpg",
+   "url": "https://live.staticflickr.com/7564/15894430555_727bb072f3.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "die Mannschaft, -en": {
+   "query": "football team",
+   "score": 32,
+   "file": "A2K9_Mannschaft.jpg",
+   "url": "https://live.staticflickr.com/7576/16070723276_d97da59095_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "werfen": {
+   "query": "throwing ball",
+   "score": 32,
+   "file": "A2K9_werfen.jpg",
+   "url": "https://live.staticflickr.com/1428/4609793276_c760f473b8_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "der Nebel, -": {
+   "query": "fog landscape",
+   "score": 32,
+   "file": "A2K9_Nebel.jpg",
+   "url": "https://live.staticflickr.com/804/27181133638_cbb88884ae_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "das Tal, \"-er": {
+   "query": "mountain valley",
+   "score": 32,
+   "file": "A2K9_Tal.jpg",
+   "url": "https://live.staticflickr.com/2749/4259933101_c9b1e794ee_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Gasthaus, \"-er": {
+   "query": "country inn",
+   "score": 32,
+   "query_repair": "shortened from 'bavarian inn guesthouse' (no-result, Openverse ANDs every term)",
+   "file": "A2K9_Gasthaus.jpg",
+   "url": "https://live.staticflickr.com/5133/5448136040_51bb56612a_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Rad, \"-er": {
+   "query": "bicycle",
+   "score": 32,
+   "file": "A2K9_Rad.jpg",
+   "url": "https://live.staticflickr.com/7704/17272337541_bc681787f9_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Kette, -n": {
+   "query": "beaded necklace",
+   "score": 30,
+   "file": "A2K9_Kette.jpg",
+   "url": "https://live.staticflickr.com/3217/2961651163_94d03da45b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "das Tor, -e": {
+   "query": "soccer goal net",
+   "score": 30,
+   "file": "A2K9_Tor.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Goalkeeper_through_the_soccer_goal_net_%28Unsplash%29.jpg",
+   "license": "cc0",
+   "source": "wikimedia"
+  },
+  "schießen": {
+   "query": "soccer player shooting ball",
+   "score": 24,
+   "file": "A2K9_schießen.jpg",
+   "url": "https://live.staticflickr.com/2741/4112275750_dd28d9c089_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "basteln": {
+   "query": "handicraft craft supplies",
+   "score": 24,
+   "file": "A2K9_basteln.jpg",
+   "url": "https://live.staticflickr.com/3215/2898329275_2dbc90b4a7.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Temperatur, -en": {
+   "query": "thermometer",
+   "score": 24,
+   "query_repair": "shortened from 'thermometer temperature' (no-result, Openverse ANDs every term)",
+   "file": "A2K9_Temperatur.jpg",
+   "url": "https://live.staticflickr.com/5082/5354041739_36d1cb0cb9_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  }
+ },
+ "skipped_c1_band": [
+  "die Sportart, -en",
+  "der Wettbewerb, -e",
+  "der Erfolg, -e",
+  "die Gesundheit (Sg.)",
+  "die Sendung, -en",
+  "das Material, -ien",
+  "wahnsinnig",
+  "die Enttäuschung, -en",
+  "die Hoffnung, -en",
+  "die Katastrophe, -n",
+  "unglaublich",
+  "aus|fallen",
+  "mit|spielen",
+  "außer (+ D.)",
+  "deshalb",
+  "treu",
+  "trotzdem",
+  "die Folge, -n",
+  "sympathisch",
+  "stark",
+  "auf",
+  "der Cousin, -s / die Cousine, -n",
+  "neulich",
+  "übermorgen",
+  "zurück|geben",
+  "usw. (und so weiter)",
+  "entfernt",
+  "das Gebiet, -e",
+  "gehen (von … bis …)",
+  "hinunter",
+  "der Hinweis, -e",
+  "der Kanton, -e",
+  "kulturell",
+  "quer",
+  "der Staat, -en",
+  "die Strecke, -n",
+  "trocken",
+  "die Umgebung, -en",
+  "der Einwohner, - / die Einwohnerin, -nen",
+  "über (nachgestellt)"
+ ],
+ "notes": [
+  "das Rad and das Tor carry a -2 homonym penalty (wheel/bike, gate/goal) — queries pin the chapter sense.",
+  "der Cousin / die Cousine skipped: a photo of two people cannot show 'cousin' unambiguously.",
+  "trocken and die Strecke sit in the C1 band with no contrast partner in this chapter."
+ ]
+}

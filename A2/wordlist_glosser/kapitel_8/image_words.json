@@ -1,0 +1,285 @@
+{
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; 33 of 107 notes (~31%)",
+ "words": {
+  "die Gitarre, -n": {
+   "query": "acoustic guitar",
+   "score": 34,
+   "file": "A2K8_Gitarre.jpg",
+   "url": "https://live.staticflickr.com/2003/2089325069_a4847e3d5a_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "das Klavier, -e": {
+   "query": "piano keys",
+   "score": 34,
+   "file": "A2K8_Klavier.jpg",
+   "url": "https://live.staticflickr.com/5246/5200112333_502355c045_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Instrument, -e": {
+   "query": "musical instruments",
+   "score": 24,
+   "file": "A2K8_Instrument.jpg",
+   "url": "https://live.staticflickr.com/3884/14398806779_6c78ef2984_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Zitrone, -n": {
+   "query": "lemon fruit",
+   "score": 32,
+   "file": "A2K8_Zitrone.jpg",
+   "url": "https://live.staticflickr.com/3272/3041562221_564723c0e5.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "das Mineralwasser, -": {
+   "query": "mineral water bottle",
+   "score": 32,
+   "file": "A2K8_Mineralwasser.jpg",
+   "url": "https://live.staticflickr.com/2430/3855927509_ba4917d249_b.jpg",
+   "license": "by-nd",
+   "source": "flickr"
+  },
+  "der Wald, \"-er": {
+   "query": "forest path trees",
+   "score": 34,
+   "file": "A2K8_Wald.jpg",
+   "url": "https://live.staticflickr.com/6212/7012732257_287659f0b3.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Werkzeug, -e": {
+   "query": "hand tools workbench",
+   "score": 34,
+   "file": "A2K8_Werkzeug.jpg",
+   "url": "https://live.staticflickr.com/65535/47936119893_58681b3611_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "der PC, -s": {
+   "query": "desktop computer",
+   "score": 34,
+   "file": "A2K8_PC.jpg",
+   "url": "https://live.staticflickr.com/2049/2264127312_d2e8fc3d1c.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Herz, -en": {
+   "query": "heart anatomy model",
+   "score": 32,
+   "file": "A2K8_Herz.jpg",
+   "url": "https://live.staticflickr.com/3552/3381351420_33e9168602.jpg",
+   "license": "pdm",
+   "source": "flickr"
+  },
+  "die Bücherei, -en": {
+   "query": "public library bookshelves",
+   "score": 34,
+   "file": "A2K8_Bücherei.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/cc/Shinshiro_City_Public_Library_bookshelves_ac_%281%29.jpg",
+   "license": "by-sa",
+   "source": "wikimedia"
+  },
+  "die Portion, -en": {
+   "query": "plate food portion",
+   "score": 22,
+   "file": "A2K8_Portion.jpg",
+   "url": "https://live.staticflickr.com/1688/25151897454_be3a1ec18f_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "der Katalog, -e": {
+   "query": "printed catalogue",
+   "score": 22,
+   "file": "A2K8_Katalog.jpg",
+   "url": "https://live.staticflickr.com/65535/51489261397_7c44b557a9_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "der Prospekt, -e": {
+   "query": "brochures leaflets",
+   "score": 22,
+   "file": "A2K8_Prospekt.jpg",
+   "url": "https://live.staticflickr.com/75/209879747_6f2f0deab6_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "das Standesamt, \"-er": {
+   "query": "Standesamt",
+   "score": 22,
+   "note": "German query — the English 'registry office' returns UK archives",
+   "file": "A2K8_Standesamt.jpg",
+   "url": "https://live.staticflickr.com/3844/15105488596_e5cc80f30a_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "reparieren": {
+   "query": "repairing electronics",
+   "score": 34,
+   "file": "A2K8_reparieren.jpg",
+   "url": "https://live.staticflickr.com/4009/4283747806_2e34b3e4c6_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "putzen": {
+   "query": "cleaning window",
+   "score": 34,
+   "file": "A2K8_putzen.jpg",
+   "url": "https://live.staticflickr.com/3144/2999704211_ef8daac82f_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "spülen": {
+   "query": "washing dishes",
+   "score": 32,
+   "file": "A2K8_spülen.jpg",
+   "url": "https://live.staticflickr.com/8540/8623895600_b563ddf0e3_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "weg|werfen": {
+   "query": "throwing away rubbish",
+   "score": 34,
+   "file": "A2K8_weg_werfen.jpg",
+   "url": "https://live.staticflickr.com/7129/7027059003_da77bcea4d_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "der Babysitter, - / die Babysitterin, -nen": {
+   "query": "babysitter child",
+   "score": 34,
+   "file": "A2K8_Babysitter.jpg",
+   "url": "https://live.staticflickr.com/3244/3064324678_cd13cf88a6_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Senior, -en / die Seniorin, -nen": {
+   "query": "elderly people group",
+   "score": 34,
+   "file": "A2K8_Senior.jpg",
+   "url": "https://live.staticflickr.com/70/207335658_e92d379c2c_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "der Prüfer, - / die Prüferin, -nen": {
+   "query": "oral exam examiner",
+   "score": 24,
+   "file": "A2K8_Prüfer.jpg",
+   "url": "https://live.staticflickr.com/8214/8434736921_39502bdb2b_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "der Kursleiter, - / die Kursleiterin, -nen": {
+   "query": "teacher adult class",
+   "score": 24,
+   "file": "A2K8_Kursleiter.jpg",
+   "url": "https://live.staticflickr.com/8185/8081861810_d1587e2169_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Zuhörer, - / die Zuhörerin, -nen": {
+   "query": "audience listening",
+   "score": 24,
+   "file": "A2K8_Zuhörer.jpg",
+   "url": "https://live.staticflickr.com/6109/6293322182_7dab9dfa1e_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Konferenz, -en": {
+   "query": "conference hall",
+   "score": 32,
+   "file": "A2K8_Konferenz.jpg",
+   "url": "https://live.staticflickr.com/2263/2105504862_a8e7abf3f2_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Workshop, -s": {
+   "query": "workshop participants",
+   "score": 24,
+   "file": "A2K8_Workshop.jpg",
+   "url": "https://live.staticflickr.com/2454/3836903441_0672b18825.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "die Schrift, -en": {
+   "query": "chinese calligraphy",
+   "score": 32,
+   "file": "A2K8_Schrift.jpg",
+   "url": "https://live.staticflickr.com/1396/1425623779_dc684dc536_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "die Magenschmerzen (Pl.)": {
+   "query": "stomach ache",
+   "score": 24,
+   "file": "A2K8_Magenschmerzen.jpg",
+   "url": "https://live.staticflickr.com/3183/2990601183_c3b979c8d2.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "fett": {
+   "query": "french fries",
+   "score": 22,
+   "note": "images the 'greasy food' sense, not the 'bold type' sense",
+   "file": "A2K8_fett.jpg",
+   "url": "https://live.staticflickr.com/3559/3376336822_efc303daa9_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "die Mitternacht (Sg.)": {
+   "query": "alarm clock",
+   "score": 22,
+   "note": "first query 'clock midnight' returned an SVG (Doomsday clock) that Anki cannot render — re-queried",
+   "file": "A2K8_Mitternacht.jpg",
+   "url": "https://live.staticflickr.com/4030/4469802598_b822eb553f_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "der Autor, -en / die Autorin, -nen": {
+   "query": "writer typing",
+   "score": 22,
+   "file": "A2K8_Autor.jpg",
+   "url": "https://live.staticflickr.com/3814/12460871495_1cf43a8a1a.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "die Hälfte, -n": {
+   "query": "apple cut half",
+   "score": 22,
+   "file": "A2K8_Hälfte.jpg",
+   "url": "https://live.staticflickr.com/4096/4791921361_9f28aefe6b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "auf|nehmen": {
+   "query": "recording smartphone",
+   "score": 24,
+   "file": "A2K8_auf_nehmen.jpg",
+   "url": "https://live.staticflickr.com/5679/21773064491_df3c0044f0_b.jpg",
+   "license": "cc0",
+   "source": "flickr"
+  },
+  "halten (eine Präsentation halten)": {
+   "query": "presentation speaker",
+   "score": 24,
+   "file": "A2K8_halten.jpg",
+   "url": "https://live.staticflickr.com/3253/3020277904_f84596f96c_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  }
+ },
+ "skipped_c1_band": [
+  "der Kanal (homonym penalty: canal vs. YouTube channel)",
+  "der Stoff (homonym penalty: fabric would teach the wrong sense — here it means course material)",
+  "die Reparatur (would duplicate the reparieren image)",
+  "die Rente / pensioniert (already covered visually by A2-K1 Rentner)",
+  "gebraucht (would duplicate A2-K1 Flohmarkt)",
+  "das Forum, das Sekretariat, zusammen|arbeiten, die Beratung (dropped to avoid five near-identical 'people in a room' photos)",
+  "die Mailbox (screenshots carry English text)",
+  "tief, hart, klug, intelligent, realistisch, kompliziert, notwendig, erforderlich, neugierig, erfahren, einzeln, prima",
+  "die Energie, die Qualität, die Menge, das Interesse, die Förderung, die Kommunikation, die Aktion, der Auftrag, der Service, die Figur, das Stipendium, der Ratschlag, die Einführung, die Einleitung, der Inhalt, die Mitteilung, die Sprechstunde, die Vollzeit",
+  "all verbs of thinking/organising (checken, verschieben, lassen, bieten, sorgen, beachten, begleiten, an|stellen, existieren, starten, an|sprechen, weiter|geben, übersetzen, unternehmen, zurecht|kommen, weiter|arbeiten, abonnieren, beschweren)",
+  "all function words and adverbs (sowieso, übrigens, wohl, tagsüber, voneinander, stundenweise, lang, was für ein, dabei haben, mündlich, schriftlich, ausländisch, der/die Angehörige, der Arbeitgeber)"
+ ]
+}

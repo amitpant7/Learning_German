@@ -1,0 +1,220 @@
+{
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band",
+ "words": {
+  "der Bauernhof, \"-e": {
+   "query": "farm barn cows",
+   "score": 34,
+   "file": "A2K10_Bauernhof.jpg",
+   "url": "https://live.staticflickr.com/439/19970764385_806fa1b643_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "die Kuh, \"-e": {
+   "query": "cow pasture",
+   "score": 32,
+   "file": "A2K10_Kuh.jpg",
+   "url": "https://live.staticflickr.com/6208/6064227108_201e743d6f_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Dach, \"-er": {
+   "query": "house roof tiles",
+   "score": 34,
+   "file": "A2K10_Dach.jpg",
+   "url": "https://live.staticflickr.com/103/309300767_f15e10a093.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "der Keller, -": {
+   "query": "basement cellar stairs",
+   "score": 34,
+   "file": "A2K10_Keller.jpg",
+   "url": "https://live.staticflickr.com/7427/9552258860_5d408faa67_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "das Ufer, -": {
+   "query": "lake shore water",
+   "score": 32,
+   "file": "A2K10_Ufer.jpg",
+   "url": "https://live.staticflickr.com/35/71058423_1359bf5611_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "die Torte, -n": {
+   "query": "layer cake cream strawberries",
+   "score": 34,
+   "note": "query aims at the fancy layered cake, not everyday Kuchen",
+   "file": "A2K10_Torte.jpg",
+   "url": "https://live.staticflickr.com/6069/6138257629_7b4a018e64_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "der Wein, -e": {
+   "query": "red wine glass bottle",
+   "score": 32,
+   "file": "A2K10_Wein.jpg",
+   "url": "https://live.staticflickr.com/4078/4895878520_9a67a860cc_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Boden, \"-": {
+   "query": "parquet floor wooden",
+   "score": 24,
+   "note": "floor-surface sense, not Stockwerk/storey; query repaired after a 429 on the first attempt",
+   "file": "A2K10_Boden.jpg",
+   "url": "https://live.staticflickr.com/7337/8887681449_3f63308a06.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Kerze, -n": {
+   "query": "burning candle flame",
+   "score": 34,
+   "file": "A2K10_Kerze.jpg",
+   "url": "https://live.staticflickr.com/7043/7026260583_05267fa1a4_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "das Kissen, -": {
+   "query": "sofa cushions pillows",
+   "score": 34,
+   "file": "A2K10_Kissen.jpg",
+   "url": "https://live.staticflickr.com/3663/3685357058_fc2bf0a459_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Spielzeug, -e": {
+   "query": "children toys wooden",
+   "score": 34,
+   "file": "A2K10_Spielzeug.jpg",
+   "url": "https://live.staticflickr.com/6162/6155651060_fe787c1b17_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "das Päckchen, -": {
+   "query": "small parcel cardboard package",
+   "score": 34,
+   "file": "A2K10_Päckchen.jpg",
+   "url": "https://live.staticflickr.com/4126/5116363810_67bb840881_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Briefkasten, \"-": {
+   "query": "letterbox house mail",
+   "score": 34,
+   "file": "A2K10_Briefkasten.jpg",
+   "url": "https://live.staticflickr.com/5729/23143602121_2485fb6f06_b.jpg",
+   "license": "cc0",
+   "source": "flickr"
+  },
+  "der Bär, -en": {
+   "query": "brown bear forest",
+   "score": 32,
+   "file": "A2K10_Bär.jpg",
+   "url": "https://live.staticflickr.com/8673/16110851751_2c59e2ed8d_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "der Hase, -n": {
+   "query": "hare field grass",
+   "score": 32,
+   "file": "A2K10_Hase.jpg",
+   "url": "https://live.staticflickr.com/5451/9631355850_6052fb7482_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "die Katze, -n": {
+   "query": "cat sitting",
+   "score": 34,
+   "file": "A2K10_Katze.jpg",
+   "url": "https://live.staticflickr.com/5016/5393223611_e839a89aef_b.jpg",
+   "license": "by-nd",
+   "source": "flickr"
+  },
+  "das Schwein, -e": {
+   "query": "pig farm mud",
+   "score": 32,
+   "file": "A2K10_Schwein.jpg",
+   "url": "https://live.staticflickr.com/3/3701921_95ad36cba8_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Vogel, \"-": {
+   "query": "bird branch",
+   "score": 34,
+   "file": "A2K10_Vogel.jpg",
+   "url": "https://live.staticflickr.com/5065/5665709612_bd195d5f3b_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "das Schaf, -e": {
+   "query": "sheep meadow flock",
+   "score": 32,
+   "file": "A2K10_Schaf.jpg",
+   "url": "https://live.staticflickr.com/4163/34589608435_4e94af50af_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Bauer, -n / die Bäuerin, -nen": {
+   "query": "farmer field tractor",
+   "score": 32,
+   "file": "A2K10_Bauer.jpg",
+   "url": "https://live.staticflickr.com/65535/51362539661_2b110140bd_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "gießen": {
+   "query": "watering can plants garden",
+   "score": 24,
+   "file": "A2K10_gießen.jpg",
+   "url": "https://live.staticflickr.com/4023/4589516102_5677e63a57_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "füttern": {
+   "query": "feeding animals hand",
+   "score": 24,
+   "file": "A2K10_füttern.jpg",
+   "url": "https://live.staticflickr.com/3193/2664038411_30e1fd515c.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "schmutzig": {
+   "query": "dirty muddy hands",
+   "score": 24,
+   "file": "A2K10_schmutzig.jpg",
+   "url": "https://live.staticflickr.com/3604/3470908889_f8cf2f9f48_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "dick": {
+   "query": "thick book stack",
+   "score": 25,
+   "note": "contrast pair with dünn — image both or neither",
+   "file": "A2K10_dick.jpg",
+   "url": "https://live.staticflickr.com/4035/4263328317_329e667327_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "dünn": {
+   "query": "thin slice bread",
+   "score": 25,
+   "note": "contrast pair with dick — image both or neither",
+   "file": "A2K10_dünn.jpg",
+   "url": "https://live.staticflickr.com/74/188836814_8fc8f2b63f_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  }
+ },
+ "skipped_c1_band": [
+  "das Poster, - (transparent cognate, image adds nothing)",
+  "das Haustier, -e (covered visually by Katze/Vogel/Hase)",
+  "das Stockwerk, -e (a photo of a building does not show 'storey' unambiguously)",
+  "ein|ziehen / aus|packen (moving-box images would be near-identical to each other)",
+  "der Mieter, - / die Mieterin, -nen (a photo of a person cannot show 'tenant')",
+  "möbliert, nass, einsam, der Lärm, das Zuhause (C1 — feeling/abstract)",
+  "hängen (both), legen (position/direction verbs — taught by the grammar cards, not a photo)",
+  "die Fläche, die Breite, die Länge, die Höhe (measurement abstractions)",
+  "all function words, adverbs and process verbs (per, mitten, zumindest, nämlich, gelten, kündigen, verbessern, vorkommen, stinken, weglaufen, zurücklaufen, auspacken)"
+ ]
+}

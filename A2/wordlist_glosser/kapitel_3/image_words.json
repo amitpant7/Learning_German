@@ -1,0 +1,208 @@
+{
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; 22 of 72 notes (~31%)",
+ "words": {
+  "der Laptop, -s": {
+   "query": "laptop computer",
+   "score": 34,
+   "file": "A2K3_Laptop.jpg",
+   "url": "https://live.staticflickr.com/3287/2885312134_cf031c3b8d.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "das Smartphone, -s": {
+   "query": "smartphone screen",
+   "score": 34,
+   "file": "A2K3_Smartphone.jpg",
+   "url": "https://live.staticflickr.com/5070/5686999794_a5afacc848_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Tablet, -s": {
+   "query": "tablet computer",
+   "score": 34,
+   "file": "A2K3_Tablet.jpg",
+   "url": "https://live.staticflickr.com/3/4282923_e2f498254b_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "die Tastatur, -en": {
+   "query": "computer keyboard",
+   "score": 34,
+   "file": "A2K3_Tastatur.jpg",
+   "url": "https://live.staticflickr.com/6154/6144359613_969768c421_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "der Bildschirm, -e": {
+   "query": "computer monitor",
+   "score": 34,
+   "file": "A2K3_Bildschirm.jpg",
+   "url": "https://live.staticflickr.com/5006/5371825855_ceb37a5692_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "das Kabel, -": {
+   "query": "usb cable",
+   "score": 32,
+   "file": "A2K3_Kabel.jpg",
+   "url": "https://live.staticflickr.com/3694/11728892063_a143d10f65_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Lautsprecher, -": {
+   "query": "loudspeaker",
+   "score": 32,
+   "file": "A2K3_Lautsprecher.jpg",
+   "url": "https://live.staticflickr.com/4001/4678566215_2bec419f88.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Radio, -s": {
+   "query": "radio receiver",
+   "score": 34,
+   "file": "A2K3_Radio.jpg",
+   "url": "https://live.staticflickr.com/1185/1199678056_91a5e60c68_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "das Tier, -e": {
+   "query": "wild animal",
+   "score": 32,
+   "file": "A2K3_Tier.jpg",
+   "url": "https://live.staticflickr.com/6180/6210779208_745b29033f_b.jpg",
+   "license": "by-nd",
+   "source": "flickr"
+  },
+  "das E-Book, -s": {
+   "query": "ebook reader",
+   "score": 24,
+   "file": "A2K3_E_Book.jpg",
+   "url": "https://live.staticflickr.com/3941/15557789686_50b7dfdde2.jpg",
+   "license": "by-nd",
+   "source": "flickr"
+  },
+  "die Webseite, -n": {
+   "query": "website browser",
+   "score": 22,
+   "file": "A2K3_Webseite.jpg",
+   "url": "https://live.staticflickr.com/2221/1827191349_eb4a9c54e7_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "der Enkel, - / die Enkelin, -nen": {
+   "query": "grandparent grandchild",
+   "score": 24,
+   "file": "A2K3_Enkel.jpg",
+   "url": "https://live.staticflickr.com/8447/8016372670_06f56af115.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "der Krimi, -s": {
+   "query": "crime novel",
+   "score": 22,
+   "file": "A2K3_Krimi.jpg",
+   "url": "https://live.staticflickr.com/708/22600123479_c161d693f8_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "das Band, \"-er": {
+   "query": "red ribbon",
+   "score": 30,
+   "file": "A2K3_Band.jpg",
+   "url": "https://live.staticflickr.com/961/40466097810_6c8243991b_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "lachen": {
+   "query": "laughing woman",
+   "score": 27,
+   "file": "A2K3_lachen.jpg",
+   "url": "https://live.staticflickr.com/8442/7760119788_553f0e5733_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "weinen": {
+   "query": "crying child",
+   "score": 27,
+   "file": "A2K3_weinen.jpg",
+   "url": "https://live.staticflickr.com/3045/2959228565_b0a50aae4c_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "tippen": {
+   "query": "typing keyboard",
+   "score": 24,
+   "file": "A2K3_tippen.jpg",
+   "url": "https://live.staticflickr.com/1088/5148984867_32bbca29a0_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "chatten": {
+   "query": "text messaging phone",
+   "score": 24,
+   "file": "A2K3_chatten.jpg",
+   "url": "https://live.staticflickr.com/8099/8567961719_149876676a_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "gewinnen": {
+   "query": "winner trophy",
+   "score": 24,
+   "file": "A2K3_gewinnen.jpg",
+   "url": "https://live.staticflickr.com/5595/14932488337_079b29cd7b_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "fröhlich": {
+   "query": "happy smiling",
+   "score": 24,
+   "file": "A2K3_fröhlich.jpg",
+   "url": "https://live.staticflickr.com/41/79675597_32af5f7cf4.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "die Umfrage, -n": {
+   "query": "survey questionnaire",
+   "score": 22,
+   "file": "A2K3_Umfrage.jpg",
+   "url": "https://live.staticflickr.com/7031/6731134363_1e4aa5627b_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "der/die Studierende, -n": {
+   "query": "university students",
+   "score": 24,
+   "file": "A2K3_der_die_Studierende.jpg",
+   "url": "https://live.staticflickr.com/3220/2950342775_be3261ddbe_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  }
+ },
+ "skipped_c1_band": [
+  "der Link, -s",
+  "an|klicken",
+  "löschen",
+  "senden",
+  "herunter|laden",
+  "hoch|laden",
+  "mit|teilen",
+  "teilen",
+  "bloggen",
+  "mailen",
+  "checken",
+  "kopieren",
+  "das Detail, -s",
+  "die Runde, -n",
+  "der Vergleich, -e",
+  "der Witz, -e",
+  "der Humor (Sg.)",
+  "das Talent, -e",
+  "die Sorge, -n",
+  "die Kindheit (Sg.)",
+  "die Freundschaft, -en",
+  "sterben / tot (grim imagery, deliberately not imaged)",
+  "gründen",
+  "entwickeln",
+  "all adjectives/adverbs/function words (blöd, dumm, still, nah, privat, kritisch, peinlich, vorsichtig, schwierig, plötzlich, unbedingt, überhaupt, zuletzt, genauso, super, manche, dass, als, so … wie, worum, einfach)"
+ ]
+}

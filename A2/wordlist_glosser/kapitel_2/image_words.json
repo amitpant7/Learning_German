@@ -1,0 +1,246 @@
+{
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band",
+ "words": {
+  "die Klasse, -n": {
+   "query": "school class pupils sitting at desks classroom",
+   "score": 34,
+   "file": "A2K2_Klasse.jpg",
+   "url": "https://live.staticflickr.com/2800/4114256699_d5d7d1c5cd_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "der Schüler, - / die Schülerin, -nen": {
+   "query": "schoolboy desk",
+   "score": 34,
+   "note": "query shortened on retry (Openverse ANDs all terms; long queries returned 0)",
+   "file": "A2K2_Schüler.jpg",
+   "url": "https://live.staticflickr.com/7426/12097798504_2a8865beef_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Zeugnis, -se": {
+   "query": "school report card with grades document",
+   "score": 34,
+   "file": "A2K2_Zeugnis.jpg",
+   "url": "https://live.staticflickr.com/4060/5119801008_1ac11e2b4b_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Stundenplan, \"-e": {
+   "query": "school timetable",
+   "score": 34,
+   "note": "query shortened on retry (Openverse ANDs all terms; long queries returned 0)",
+   "file": "A2K2_Stundenplan.jpg",
+   "url": "https://live.staticflickr.com/65535/51326090928_11ca2db90b_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "die Grafik, -en": {
+   "query": "bar chart diagram statistics",
+   "score": 34,
+   "file": "A2K2_Grafik.jpg",
+   "url": "https://live.staticflickr.com/20/71232780_358ebc1c96_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "die Grundschule, -n": {
+   "query": "elementary school building entrance",
+   "score": 34,
+   "file": "A2K2_Grundschule.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/df/Twinbrook_Elementary_School_building_entrance_Rockville_MD_MCPS_2021-07-03_11-01-38_1.jpg",
+   "license": "by",
+   "source": "wikimedia"
+  },
+  "die Krankenschwester, -n": {
+   "query": "nurse in uniform hospital ward",
+   "score": 34,
+   "file": "A2K2_Krankenschwester.jpg",
+   "url": "https://live.staticflickr.com/7042/6986712773_877faac314_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "Mathe (Sg. ohne Artikel)": {
+   "query": "mathematics blackboard equations school",
+   "score": 34,
+   "file": "A2K2_Mathe.jpg",
+   "url": "https://live.staticflickr.com/2361/2172850095_2df402e49f_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "der Rollstuhl, \"-e": {
+   "query": "wheelchair",
+   "score": 32,
+   "note": "query shortened on retry (Openverse ANDs all terms; long queries returned 0)",
+   "file": "A2K2_Rollstuhl.jpg",
+   "url": "https://live.staticflickr.com/1/188649282_284e71ded4.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "die Cafeteria, Cafeterien": {
+   "query": "school canteen",
+   "score": 32,
+   "note": "query shortened on retry (Openverse ANDs all terms; long queries returned 0)",
+   "file": "A2K2_Cafeteria.jpg",
+   "url": "https://live.staticflickr.com/4041/4472855454_3ee9d92c06_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "das Reisebüro, -s": {
+   "query": "travel agency shop window street",
+   "score": 32,
+   "file": "A2K2_Reisebüro.jpg",
+   "url": "https://live.staticflickr.com/3888/14419194939_cddb549fc8_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Arztpraxis, Arztpraxen": {
+   "query": "doctors waiting room",
+   "score": 32,
+   "note": "query shortened on retry (Openverse ANDs all terms; long queries returned 0)",
+   "file": "A2K2_Arztpraxis.jpg",
+   "url": "https://live.staticflickr.com/116/310695024_ec747da2c7.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "Chemie (Sg. ohne Artikel)": {
+   "query": "chemistry laboratory beakers experiment",
+   "score": 32,
+   "file": "A2K2_Chemie.jpg",
+   "url": "https://live.staticflickr.com/7175/6767422267_c606255c37_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "Physik (Sg. ohne Artikel)": {
+   "query": "physics experiment school laboratory",
+   "score": 32,
+   "file": "A2K2_Physik.jpg",
+   "url": "https://live.staticflickr.com/2775/4121382648_2916feccb3_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "Geografie (Sg. ohne Artikel)": {
+   "query": "globe and world map geography",
+   "score": 32,
+   "file": "A2K2_Geografie.jpg",
+   "url": "https://live.staticflickr.com/2737/4219375539_3518a42707_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "die Messe, -n": {
+   "query": "trade fair exhibition",
+   "score": 30,
+   "note": "homonym penalty applied (Messe = church mass) query shortened on retry (Openverse ANDs all terms; long queries returned 0)",
+   "file": "A2K2_Messe.jpg",
+   "url": "https://live.staticflickr.com/2900/14061684218_690026f62f_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Berufsschule, -n": {
+   "query": "vocational school workshop training students",
+   "score": 24,
+   "file": "A2K2_Berufsschule.jpg",
+   "url": "https://live.staticflickr.com/5161/5321469312_a5bf949fe6_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "der Azubi, -s": {
+   "query": "apprentice workshop",
+   "score": 24,
+   "note": "query shortened on retry (Openverse ANDs all terms; long queries returned 0)",
+   "file": "A2K2_Azubi.jpg",
+   "url": "https://live.staticflickr.com/4380/36015798493_da4cb53b77_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "das Bundesland, \"-er": {
+   "query": "map of Germany federal states borders",
+   "score": 24,
+   "file": "A2K2_Bundesland.jpg",
+   "url": "https://live.staticflickr.com/5041/5221894358_81047ffd94.jpg",
+   "license": "by-nd",
+   "source": "flickr"
+  },
+  "Medizin (Sg. ohne Artikel)": {
+   "query": "medical students",
+   "score": 24,
+   "note": "query shortened on retry (Openverse ANDs all terms; long queries returned 0)",
+   "file": "A2K2_Medizin.jpg",
+   "url": "https://live.staticflickr.com/7183/7001513971_94bcc3991e_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "die Ferien (Pl.)": {
+   "query": "school holidays children summer beach",
+   "score": 24,
+   "file": "A2K2_Ferien.jpg",
+   "url": "https://live.staticflickr.com/4544/24389404288_4024693eb6_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "wütend": {
+   "query": "angry man shouting face expression",
+   "score": 24,
+   "file": "A2K2_wütend.jpg",
+   "url": "https://live.staticflickr.com/3387/4616665294_3dd731fec7_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "üben": {
+   "query": "violin practice",
+   "score": 24,
+   "note": "query shortened on retry (Openverse ANDs all terms; long queries returned 0)",
+   "file": "A2K2_üben.jpg",
+   "url": "https://live.staticflickr.com/2134/5791980571_16bb30bff4_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "das Gymnasium, Gymnasien": {
+   "query": "grammar school building",
+   "score": 22,
+   "note": "homonym penalty applied (English 'gymnasium' = sports hall) query shortened on retry (Openverse ANDs all terms; long queries returned 0)",
+   "file": "A2K2_Gymnasium.jpg",
+   "url": "https://live.staticflickr.com/65535/51614156643_f23c7b187f_b.jpg",
+   "license": "pdm",
+   "source": "flickr"
+  },
+  "Kunsterziehung (Sg. ohne Artikel)": {
+   "query": "art class children painting easel",
+   "score": 22,
+   "file": "A2K2_Kunsterziehung.jpg",
+   "url": "https://live.staticflickr.com/4146/5079103604_425dfcfbf0_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Erholung (Sg.)": {
+   "query": "hammock relax",
+   "score": 22,
+   "note": "query shortened on retry (Openverse ANDs all terms; long queries returned 0)",
+   "file": "A2K2_Erholung.jpg",
+   "url": "https://live.staticflickr.com/1518/24511081326_65dc609557_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  }
+ },
+ "skipped_c1_band": [
+  "das Abitur (Sg.) (a certificate photo would duplicate Zeugnis)",
+  "der/die Auszubildende, -n (covered visually by Azubi)",
+  "der Direktor, Direktoren / die Direktorin, -nen",
+  "die Gesamtschule, -n / die Hauptschule, -n / die Realschule, -n (school buildings look identical in a photo)",
+  "die Lehre, -n",
+  "das Fach, \"-er",
+  "die Fremdsprache, -n",
+  "Latein / Sozialkunde / Wirtschaft / Geschichte (no unambiguous single image)",
+  "der Beitrag, \"-e",
+  "die Erinnerung, -en",
+  "die Vorbereitung, -en",
+  "die Dauer (Sg.)",
+  "der Unterschied, -e",
+  "die Hauptsache, -n",
+  "die Erfahrung, -en",
+  "der Abschluss, \"-e",
+  "die Meinung, -en",
+  "Süd- / Traum- / Lieblings- (prefixes, not picturable on their own)",
+  "erwachsen, jobben, besuchen, verlieren, überraschen, ablehnen, zustimmen",
+  "all adjectives of judgement (streng, witzig, furchtbar, schlecht, sozial, freiwillig, nützlich, unabhängig) and all function words/adverbs"
+ ]
+}

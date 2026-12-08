@@ -1,0 +1,180 @@
+{
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band, cut at the 24-point cliff (17 of 53 notes = 32%)",
+ "words": {
+  "das Feuer, -": {
+   "query": "campfire flames",
+   "score": 34,
+   "file": "A2K11_Feuer.jpg",
+   "url": "https://live.staticflickr.com/5302/5900195812_d4eff04139_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Einkaufszentrum, -zentren": {
+   "query": "shopping mall",
+   "score": 34,
+   "file": "A2K11_Einkaufszentrum.jpg",
+   "url": "https://live.staticflickr.com/5301/5557256203_2e8f8bfdc0_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "die Heizung, -en": {
+   "query": "radiator heating",
+   "score": 34,
+   "file": "A2K11_Heizung.jpg",
+   "url": "https://live.staticflickr.com/7375/11973660305_60c7bd0b5a_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "backen": {
+   "query": "baking bread",
+   "score": 34,
+   "file": "A2K11_backen.jpg",
+   "url": "https://live.staticflickr.com/7237/13827154494_ba5bbd97bf_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "bauen": {
+   "query": "house construction",
+   "score": 34,
+   "file": "A2K11_bauen.jpg",
+   "url": "https://live.staticflickr.com/7354/9090609867_cff082ee49.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "das Gold (Sg.)": {
+   "query": "gold bars",
+   "score": 32,
+   "file": "A2K11_Gold.jpg",
+   "url": "https://live.staticflickr.com/3387/3592550718_e8ea951130_b.jpg",
+   "license": "by-nd",
+   "source": "flickr"
+  },
+  "die Hausfrau, -en": {
+   "query": "housewife kitchen",
+   "score": 25,
+   "file": "A2K11_Hausfrau.jpg",
+   "url": "https://live.staticflickr.com/3527/3871145916_fe2a47f6fe_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "der Hausmann, \"-er": {
+   "query": "father cooking kitchen",
+   "score": 25,
+   "file": "A2K11_Hausmann.jpg",
+   "url": "https://live.staticflickr.com/7209/7012353691_9152953a2b_b.jpg",
+   "license": "by-nd",
+   "source": "flickr"
+  },
+  "klingeln": {
+   "query": "doorbell",
+   "score": 24,
+   "file": "A2K11_klingeln.jpg",
+   "url": "https://live.staticflickr.com/2267/1856907257_1a7ce8bf91_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "das Gas, -e": {
+   "query": "gas stove flame",
+   "score": 24,
+   "file": "A2K11_Gas.jpg",
+   "url": "https://live.staticflickr.com/5313/13936690129_5eff49dc1f_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Strom (Sg.)": {
+   "query": "power lines electricity",
+   "score": 24,
+   "file": "A2K11_Strom.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/11/Overhead_power_line-electricity_pylon_-_without_polarization_filter.JPG",
+   "license": "by-sa",
+   "source": "wikimedia"
+  },
+  "sparen": {
+   "query": "piggy bank",
+   "score": 24,
+   "file": "A2K11_sparen.jpg",
+   "url": "https://live.staticflickr.com/7159/6793819699_23933ea007_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "die Ehe, -n": {
+   "query": "wedding rings",
+   "score": 24,
+   "file": "A2K11_Ehe.jpg",
+   "url": "https://live.staticflickr.com/167/434922876_5690095c28_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "der Papa, -s": {
+   "query": "father child",
+   "score": 24,
+   "file": "A2K11_Papa.jpg",
+   "url": "https://live.staticflickr.com/181/391440083_55d91b70db_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "der Notfall, \"-e": {
+   "query": "ambulance emergency",
+   "score": 24,
+   "file": "A2K11_Notfall.jpg",
+   "url": "https://live.staticflickr.com/8193/8447720077_02e7079a80.jpg",
+   "license": "by-nd",
+   "source": "flickr"
+  },
+  "die Unterkunft, \"-e": {
+   "query": "hostel room",
+   "score": 24,
+   "file": "A2K11_Unterkunft.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7d/Japanese_youth_hostel_room.jpg",
+   "license": "by",
+   "source": "wikimedia"
+  },
+  "brechen": {
+   "query": "broken arm cast",
+   "score": 24,
+   "file": "A2K11_brechen.jpg",
+   "url": "https://live.staticflickr.com/51/108349477_b23747fde6_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  }
+ },
+ "skipped_c1_band": [
+  "der Export, -e (22 — container port photo would be near-identical to Import)",
+  "der Import, -e (22)",
+  "produzieren (22)",
+  "ein|richten (22)",
+  "träumen (von + D.) (22)",
+  "heizen (22 — die Heizung already imaged)",
+  "der Alkohol (Sg.) (22)",
+  "bluten (22)",
+  "verletzen (24-2 — physical vs. emotional hurt, a photo would fix the wrong one)",
+  "betrunken (22-2 — search results for 'drunk' are unreliable)",
+  "der Werktag, -e (12)",
+  "die Frist, -en (12)",
+  "der Rat (Sg.) (12)",
+  "das Sprichwort, \"-er (12)",
+  "die Erklärung, -en (10)",
+  "herein|kommen (12)",
+  "besitzen (12)",
+  "damals (2)",
+  "kühl (12)",
+  "niedrig (12)",
+  "reich (12)",
+  "meist (2)",
+  "ständig (2)",
+  "vor allem (2)",
+  "die Stelle (Sg.) (2 — the idiom 'an deiner Stelle', nothing to photograph)",
+  "werden (0)",
+  "aus|schalten (14)",
+  "verbringen (mit + D.) (4)",
+  "verreisen (14)",
+  "Acht geben (4)",
+  "behalten (4)",
+  "entlassen (4)",
+  "besorgen (4)",
+  "verzichten (auf + A.) (4)",
+  "schimpfen (4)",
+  "interessieren (sich) (für + A.) (2)",
+  "der Alkohol, der Import/Export and the remaining abstract time/work words all fall below the 24-point cliff"
+ ]
+}

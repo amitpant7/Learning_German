@@ -1,0 +1,226 @@
+{
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; 26 of 76 notes = 34%",
+ "words": {
+  "die Polizei (Sg.)": {
+   "query": "German police officers street",
+   "score": 34,
+   "file": "A2K5_Polizei.jpg",
+   "url": "https://live.staticflickr.com/1066/1256423284_4a870cd658_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Feuerwehr (Sg.)": {
+   "query": "fire engine firefighters",
+   "score": 34,
+   "file": "A2K5_Feuerwehr.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a9/Csepel_fire_engine%2C_Firefighting_museum%2C_2017_Mosonmagyar%C3%B3v%C3%A1r.jpg",
+   "license": "by-sa",
+   "source": "wikimedia"
+  },
+  "die Müllabfuhr (Sg.)": {
+   "query": "garbage truck collection",
+   "score": 32,
+   "note": "truck/crew sense, kept visually distinct from Müll (waste itself) and Mülltonne (the bin)",
+   "file": "A2K5_Müllabfuhr.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/Maple_Street_Garbage_Truck_Collection_Post_Gustav.JPG",
+   "license": "by-sa",
+   "source": "wikimedia"
+  },
+  "der Müll (Sg.)": {
+   "query": "garbage bags waste",
+   "score": 34,
+   "file": "A2K5_Müll.jpg",
+   "url": "https://live.staticflickr.com/3780/14071874157_1fdac41fa9_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "die Mülltonne, -n": {
+   "query": "wheelie bin street",
+   "score": 34,
+   "file": "A2K5_Mülltonne.jpg",
+   "url": "https://live.staticflickr.com/3558/3411388089_5da88258c2_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Dom, -e": {
+   "query": "cathedral gothic towers",
+   "score": 34,
+   "file": "A2K5_Dom.jpg",
+   "url": "https://live.staticflickr.com/179/404071730_858b846696_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Daumen, -": {
+   "query": "thumb hand gesture",
+   "score": 34,
+   "file": "A2K5_Daumen.jpg",
+   "url": "https://live.staticflickr.com/4141/4857593259_a2b5bb85c5_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Geldbörse, -n": {
+   "query": "wallet coins money",
+   "score": 34,
+   "file": "A2K5_Geldbörse.jpg",
+   "url": "https://live.staticflickr.com/8069/8251349152_c73943f0d4_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "der Stadtplan, \"-e": {
+   "query": "city map street plan",
+   "score": 34,
+   "file": "A2K5_Stadtplan.jpg",
+   "url": "https://live.staticflickr.com/5081/5379226266_886821c52e_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Gebäude, -": {
+   "query": "office building facade",
+   "score": 32,
+   "file": "A2K5_Gebäude.jpg",
+   "url": "https://live.staticflickr.com/7368/10193689836_0b31953688_b.jpg",
+   "license": "cc0",
+   "source": "flickr"
+  },
+  "das Visum, Visa": {
+   "query": "passport visa stamp",
+   "score": 34,
+   "file": "A2K5_Visum.jpg",
+   "url": "https://live.staticflickr.com/3029/3102463704_d05f452346_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "bunt": {
+   "query": "colourful painted houses",
+   "score": 34,
+   "file": "A2K5_bunt.jpg",
+   "url": "https://live.staticflickr.com/8174/8029059823_6059ce81fb_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "der Fahrer, - / die Fahrerin, -nen": {
+   "query": "bus driver steering wheel",
+   "score": 34,
+   "file": "A2K5_Fahrer.jpg",
+   "url": "https://live.staticflickr.com/6019/6291929903_451cdebef1_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Grenze, -n": {
+   "query": "border checkpoint barrier",
+   "score": 32,
+   "note": "query repaired: first query returned an SVG road sign (unusable as .jpg)",
+   "file": "A2K5_Grenze.jpg",
+   "url": "https://live.staticflickr.com/2625/3862806189_f63404bb9d_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Parlament, -e": {
+   "query": "parliament building Vienna",
+   "score": 32,
+   "file": "A2K5_Parlament.jpg",
+   "url": "https://live.staticflickr.com/5506/14243583912_c82a5c7aae_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "der Tourist, -en / die Touristin, -nen": {
+   "query": "tourists camera sightseeing",
+   "score": 32,
+   "file": "A2K5_Tourist.jpg",
+   "url": "https://live.staticflickr.com/628/20483032279_6515c8ed6d_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "die Disco, -s": {
+   "query": "disco dance floor lights",
+   "score": 32,
+   "file": "A2K5_Disco.jpg",
+   "url": "https://live.staticflickr.com/2509/3960412155_32a2ccbae5_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "der Fan, -s": {
+   "query": "football fans stadium",
+   "score": 32,
+   "file": "A2K5_Fan.jpg",
+   "url": "https://live.staticflickr.com/7298/11351359965_213cf5b441_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Zutat, -en": {
+   "query": "cooking ingredients table",
+   "score": 32,
+   "file": "A2K5_Zutat.jpg",
+   "url": "https://live.staticflickr.com/7091/7308566078_367211ebf1_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Operation, -en": {
+   "query": "surgery operating room",
+   "score": 32,
+   "file": "A2K5_Operation.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2e/Cardiac_surgery_operating_room.jpg",
+   "license": "by-sa",
+   "source": "wikimedia"
+  },
+  "das Verkehrsmittel, -": {
+   "query": "tram city public transport",
+   "score": 24,
+   "file": "A2K5_Verkehrsmittel.jpg",
+   "url": "https://live.staticflickr.com/7054/13815586414_f012a33de8_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "ab|heben": {
+   "query": "atm cash machine",
+   "score": 24,
+   "file": "A2K5_ab_heben.jpg",
+   "url": "https://live.staticflickr.com/2623/3824053344_6c5e93dace_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "das Vorstellungsgespräch, -e": {
+   "query": "job interview office",
+   "score": 24,
+   "file": "A2K5_Vorstellungsgespräch.jpg",
+   "url": "https://live.staticflickr.com/4150/5029242391_495df8b0c5_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "der Maler, - / die Malerin, -nen": {
+   "query": "artist painting easel",
+   "score": 30,
+   "note": "homonym penalty: Maler = artist here (Vienna section), not house painter",
+   "file": "A2K5_Maler.jpg",
+   "url": "https://live.staticflickr.com/3276/2650862549_6b81673668.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "auf|räumen": {
+   "query": "tidying room boxes",
+   "score": 24,
+   "file": "A2K5_auf_räumen.jpg",
+   "url": "https://live.staticflickr.com/1248/1479254938_a57ceee601_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Antrag, \"-e": {
+   "query": "application form paper",
+   "score": 24,
+   "file": "A2K5_Antrag.jpg",
+   "url": "https://live.staticflickr.com/46/152626650_de067bc2ab.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  }
+ },
+ "skipped_c1_band": [
+  "das Amt / die Behörde / die Verwaltung (an office counter photo does not distinguish them)",
+  "der/die Angestellte, der Beamte, der Politiker (generic office/person shots, C2 but not distinctive)",
+  "das Dokument, die Unterlagen (overlap with Antrag)",
+  "der Lohn, der Betrag, der Kredit (money shots all look alike)",
+  "die Ordnung, leeren (covered visually by aufräumen / Mülltonne)",
+  "modern (abstract adjective; the Gebäude image already carries it)",
+  "die Sicherheit, das Gesetz, die Ruhe, die Teilzeit, die Aushilfe, die Einbürgerung, die Fortsetzung, das Wunder, der Gedanke, der Bescheid",
+  "all remaining verbs (bedienen, pflegen, prüfen, genehmigen, transportieren, erledigen, erwarten, beantragen, verlängern, melden, kümmern, bitten, leihen, funktionieren, eröffnen, ausgeben, abgeben, ausdrucken) and function words (öffentlich, dringend, gültig, über, weg sein)"
+ ]
+}

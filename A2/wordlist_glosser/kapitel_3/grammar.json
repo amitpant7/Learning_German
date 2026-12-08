@@ -1,0 +1,66 @@
+{
+  "deck": "Learning German A2::Kapitel 3 - Grammar",
+  "model": "LG-Grammar",
+  "tags": [
+    "A2_Kapitel_3",
+    "Netzwerk_A2",
+    "grammar"
+  ],
+  "notes": [
+    {
+      "Chapter": "A2-3",
+      "Question": "How do you say \"faster\", \"lighter\", \"more expensive\" — and how do you say \"than\"?",
+      "Rule": "Add <b>-er</b> to the adjective: schnell → <b>schneller</b>, leicht → <b>leichter</b>.<br>Most short adjectives also take an Umlaut: alt → <b>älter</b>, groß → <b>größer</b>, dumm → <b>dümmer</b>.<br>\"Than\" is <b>als</b>: Ein Laptop kostet mehr <b>als</b> ein Tablet.<br>German never says \"mehr schnell\" — there is no 'more' + adjective.",
+      "Example1_DE": "Das Tablet ist viel leichter als ein Laptop.",
+      "Example1_EN": "The tablet is a lot lighter than a laptop.",
+      "Example2_DE": "Mein Bruder chattet mehr als ich.",
+      "Example2_EN": "My brother chats more than I do.",
+      "Notes": "Learn these irregulars by heart: gut → <b>besser</b>, viel → <b>mehr</b>, gern → <b>lieber</b>, hoch → <b>höher</b>, nah → <b>näher</b>.<br>Before a noun the comparative still takes normal adjective endings: ein <b>leichteres</b> Tablet, mein <b>älterer</b> Bruder.<br>New use of <b>als</b>: A1-K4 taught it as \"when (in the past)\" / \"as a\".",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-3",
+      "Question": "How do you say two things are the SAME — \"as light as\", \"just as fast as\"?",
+      "Rule": "Equal → <b>so</b> + basic adjective + <b>wie</b>:<br>Mein Tablet ist <b>so</b> schnell <b>wie</b> dein Laptop.<br>Stronger: <b>genauso … wie</b> (exactly as … as).<br>Not equal → <b>nicht so … wie</b>: Der Laptop ist <b>nicht so</b> leicht <b>wie</b> das Tablet.",
+      "Example1_DE": "Sie chattet genauso gern wie ich.",
+      "Example1_EN": "She likes chatting just as much as I do.",
+      "Example2_DE": "Ein E-Book ist nicht so teuer wie ein Buch aus Papier.",
+      "Example2_EN": "An e-book is not as expensive as a paper book.",
+      "Notes": "Rule of thumb: <b>wie</b> = the same, <b>als</b> = different. Many Germans say \"größer wie\" in speech, but it counts as wrong — use als after a comparative.<br>The adjective after <b>so</b> stays in its basic form: never \"so leichter wie\".<br>New use of <b>wie</b>: A1-K1 taught it as the question word \"how\".",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-3",
+      "Question": "How do you say \"the fastest\" or \"I like it best of all\"?",
+      "Rule": "After a verb: <b>am …-sten</b> — Sie tippt <b>am schnellsten</b>.<br>Before a noun: <b>der/die/das …-ste</b> — das <b>schnellste</b> Handy.<br>Short adjectives keep the Umlaut: alt → am <b>ältesten</b>, dumm → am <b>dümmsten</b>.<br>After -t, -d, -s, -ß, -z insert an e: am <b>ältesten</b>, am <b>kürzesten</b>.",
+      "Example1_DE": "Von allen Geräten finde ich das Tablet am praktischsten.",
+      "Example1_EN": "Of all the devices I find the tablet the most practical.",
+      "Example2_DE": "Welches Handy hat den größten Bildschirm?",
+      "Example2_EN": "Which phone has the biggest screen?",
+      "Notes": "Irregulars: gut → am <b>besten</b>, viel → am <b>meisten</b>, gern → am <b>liebsten</b>, nah → am <b>nächsten</b>, hoch → am <b>höchsten</b>.<br><b>am liebsten</b> is the everyday way to say what you like best: <i>Am liebsten lese ich Krimis.</i><br>Same three-step ladder for every adjective: leicht – leichter – am leichtesten.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-3",
+      "Question": "How do you say \"I think that we have to be more careful\" — where does the verb go after dass?",
+      "Rule": "<b>dass</b> opens a Nebensatz, so the conjugated verb moves to the <b>END</b>:<br>Ich meine, <b>dass</b> wir vorsichtiger sein <b>müssen</b>.<br>There is always a comma before dass.<br>Typical openers: Ich meine / Ich finde / Ich glaube / Es ist schade …",
+      "Example1_DE": "Ich glaube, dass meine Oma jeden Tag mit ihrem Enkel chattet.",
+      "Example1_EN": "I think that my grandma chats with her grandson every day.",
+      "Example2_DE": "Es ist peinlich, dass er das Foto hochgeladen hat.",
+      "Example2_EN": "It's embarrassing that he uploaded the photo.",
+      "Notes": "Exactly the word order of <b>weil</b> (A2-K1) — and the opposite of <b>denn</b> (A1-K12), which keeps normal main-clause order.<br><b>dass</b> (conjunction, double s) and <b>das</b> (the / which) sound identical — only the job in the sentence tells them apart.<br>In speech you can drop dass, but then the verb jumps back to position 2: <i>Ich meine, wir müssen vorsichtiger sein.</i>",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-3",
+      "Question": "How do you say what a film, a book or a text is about?",
+      "Rule": "Ask: <b>Worum</b> geht es in dem Film?<br>Answer: <b>Es geht um</b> + <b>Akkusativ</b> — Es geht um eine Freundschaft.<br>For the place or the time use <b>spielen</b>: Der Film <b>spielt</b> in Berlin / in den 1980er-Jahren.",
+      "Example1_DE": "Worum geht es in dem Text?",
+      "Example1_EN": "What is the text about?",
+      "Example2_DE": "Der Krimi spielt in Hamburg und es geht um einen alten Fall.",
+      "Example2_EN": "The crime story is set in Hamburg and it's about an old case.",
+      "Notes": "The <b>es</b> is a dummy subject and never disappears: <i>In dem Buch geht <b>es</b> um …</i><br><b>worum</b> follows the wo(r)- rule from A2-K2 (worüber, wofür); for a person you ask <i>Um wen geht es?</i><br>Both <b>gehen</b> and <b>spielen</b> are new uses of A1 words — see their vocab cards.",
+      "Image": ""
+    }
+  ]
+}

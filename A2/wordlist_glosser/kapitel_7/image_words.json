@@ -1,0 +1,209 @@
+{
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band",
+ "words": {
+  "landen": {
+   "query": "airplane landing runway",
+   "score": 35,
+   "note": "contrast pair with ab|fliegen (take off / land)",
+   "file": "A2K7_landen.jpg",
+   "url": "https://live.staticflickr.com/3798/9563435527_00a87735fd_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "ab|fliegen": {
+   "query": "airplane takeoff runway",
+   "score": 35,
+   "note": "contrast pair with landen",
+   "file": "A2K7_ab_fliegen.jpg",
+   "url": "https://live.staticflickr.com/2063/2070878323_5a94bdfebc_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "die Ampel, -n": {
+   "query": "traffic light street",
+   "score": 34,
+   "file": "A2K7_Ampel.jpg",
+   "url": "https://live.staticflickr.com/4063/4338849951_449d5e9431_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Stau, -s": {
+   "query": "traffic jam highway",
+   "score": 34,
+   "file": "A2K7_Stau.jpg",
+   "url": "https://live.staticflickr.com/2865/9165649819_883a20322c_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "der Parkplatz, \"-e": {
+   "query": "parking lot cars",
+   "score": 34,
+   "file": "A2K7_Parkplatz.jpg",
+   "url": "https://live.staticflickr.com/129/403349203_5dc0fe5a22.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Tankstelle, -n": {
+   "query": "petrol station",
+   "score": 34,
+   "file": "A2K7_Tankstelle.jpg",
+   "url": "https://live.staticflickr.com/2816/12877237193_405de9fc27_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "das E-Bike, -s": {
+   "query": "electric bicycle",
+   "score": 34,
+   "file": "A2K7_E_Bike.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9c/Electric_Bicycle.jpg",
+   "license": "by-sa",
+   "source": "wikimedia"
+  },
+  "der Radfahrer, - / die Radfahrerin, -nen": {
+   "query": "cyclist bicycle city",
+   "score": 34,
+   "file": "A2K7_Radfahrer.jpg",
+   "url": "https://live.staticflickr.com/8402/8926384711_c316775d23_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Parkhaus, \"-er": {
+   "query": "parking garage interior",
+   "score": 32,
+   "file": "A2K7_Parkhaus.jpg",
+   "url": "https://live.staticflickr.com/3118/2481423180_a0d05a115f_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "der Reifen, -": {
+   "query": "car tire wheel",
+   "score": 32,
+   "file": "A2K7_Reifen.jpg",
+   "url": "https://live.staticflickr.com/3872/14694992910_82d6dbf2c7_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Motor, -en": {
+   "query": "car engine",
+   "score": 32,
+   "file": "A2K7_Motor.jpg",
+   "url": "https://live.staticflickr.com/98/209493609_9e71adb962_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "die Garage, -n": {
+   "query": "garage house",
+   "score": 32,
+   "file": "A2K7_Garage.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4e/Car_garage_-House_Detached-_July_4th_2008.JPG",
+   "license": "by",
+   "source": "wikimedia"
+  },
+  "das Kennzeichen, -": {
+   "query": "license plate car",
+   "score": 32,
+   "file": "A2K7_Kennzeichen.jpg",
+   "url": "https://live.staticflickr.com/106/255295364_62aed26a33_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "der Kinderwagen, -": {
+   "query": "baby stroller",
+   "score": 32,
+   "file": "A2K7_Kinderwagen.jpg",
+   "url": "https://live.staticflickr.com/662/20912000962_b80ac1cbae_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "die Kreuzung, -en": {
+   "query": "street intersection",
+   "score": 32,
+   "file": "A2K7_Kreuzung.jpg",
+   "url": "https://live.staticflickr.com/8611/16468867140_893728f0ea_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Gewitter, -": {
+   "query": "thunderstorm lightning",
+   "score": 32,
+   "file": "A2K7_Gewitter.jpg",
+   "url": "https://live.staticflickr.com/5107/5834983778_e43aaf2a55_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "die Panne, -n": {
+   "query": "broken car roadside",
+   "score": 24,
+   "file": "A2K7_Panne.jpg",
+   "url": "https://live.staticflickr.com/7117/13605421605_953925496f_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "die Innenstadt, \"-e": {
+   "query": "pedestrian zone city",
+   "score": 24,
+   "file": "A2K7_Innenstadt.jpg",
+   "url": "https://live.staticflickr.com/7311/16571867335_358e7b86bf_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Großstadt, \"-e": {
+   "query": "city skyline",
+   "score": 24,
+   "file": "A2K7_Großstadt.jpg",
+   "url": "https://live.staticflickr.com/3772/10244068985_e8a02a3cc6_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Benzin (Sg.)": {
+   "query": "fuel nozzle",
+   "score": 24,
+   "file": "A2K7_Benzin.jpg",
+   "url": "https://live.staticflickr.com/7493/15057403824_a0cbc8016a_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "die SMS, -": {
+   "query": "text message phone",
+   "score": 24,
+   "file": "A2K7_SMS.jpg",
+   "url": "https://live.staticflickr.com/8099/8567961719_149876676a_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "der Abflug, \"-e": {
+   "query": "airport departure board",
+   "score": 22,
+   "note": "departure board rather than a plane, so it does not duplicate ab|fliegen's image",
+   "file": "A2K7_Abflug.jpg",
+   "url": "https://live.staticflickr.com/2681/4264537521_dd189f5f05_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "die Werbung, -en": {
+   "query": "billboard advertising",
+   "score": 22,
+   "file": "A2K7_Werbung.jpg",
+   "url": "https://live.staticflickr.com/2274/2796553615_58cf10efe1.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "die Schlange, -n": {
+   "query": "people queue",
+   "score": 22,
+   "note": "homonym penalty applied (snake sense) — query targets the queue sense only",
+   "file": "A2K7_Schlange.jpg",
+   "url": "https://live.staticflickr.com/2582/3694082478_d788eb9e41_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  }
+ },
+ "skipped_c1_band": [
+  "tanken / parken / bremsen (actions that would duplicate Tankstelle / Parkplatz photos)",
+  "der Diesel / der Pkw / das Fahrzeug / das Kraftfahrzeug (generic car or pump shots, already covered by Benzin, Tankstelle, Parkplatz)",
+  "die Monatskarte / die Linie (paper ticket and route number photograph badly and read as random text)",
+  "der TÜV / die Versicherung / die Kaution / der Tarif / die Fahrt (abstract, no single image)",
+  "die Luft / die Mama / setzen (sich) (unimageable or ambiguous)",
+  "all function words, adverbs and abstract nouns (ob, etwa, sogar, immer, ewig, nötig, sinnvoll, allgemein, unterschiedlich, dorthin, hinten, rückwärts, vorwärts, Konsequenz, Untersuchung, Beschreibung, Meinung-type words)"
+ ]
+}

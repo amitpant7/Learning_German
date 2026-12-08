@@ -1,0 +1,55 @@
+{
+ "deck": "Learning German A2::Kapitel_12 - Grammar",
+ "model": "LG-Grammar",
+ "tags": [
+  "A2_Kapitel_12",
+  "Netzwerk_A2",
+  "grammar"
+ ],
+ "notes": [
+  {
+   "Chapter": "A2-12",
+   "Question": "How do you join two sentences with \"who\", \"which\" or \"that\" — \"the singer who lives in Berlin\"?",
+   "Rule": "Use <b>der / die / das</b> as the relative pronoun — the same words as the article.<br>Comma first, relative pronoun second, and the verb goes to the <b>very end</b>.<br>Das ist der Sänger. Er lebt in Berlin. → Das ist der Sänger, <b>der</b> in Berlin <b>lebt</b>.<br>Unlike English, German can never leave the pronoun out.",
+   "Example1_DE": "Das ist der Sänger, der in Berlin lebt.",
+   "Example1_EN": "That's the singer who lives in Berlin.",
+   "Example2_DE": "Ich höre gerade das Lied, das ich im Radio gehört habe.",
+   "Example2_EN": "I'm listening to the song (that) I heard on the radio.",
+   "Notes": "Der Relativsatz (glossary sections 7d/8b). Word order is the same Nebensatz pattern you already know from weil (A2-K1) and dass (A2-K3): verb last. English drops the pronoun freely — \"the song I heard\" — German never does: das Lied, DAS ich gehört habe.",
+   "Image": ""
+  },
+  {
+   "Chapter": "A2-12",
+   "Question": "Relative clauses: how do you know whether to write der, den, dem or denen?",
+   "Rule": "Two separate questions:<br>1. <b>Gender + number</b> come from the word in front (das Bezugswort).<br>2. <b>Case</b> comes from the job the pronoun does <i>inside</i> its own clause.<br>Nom: der / die / das / die · Akk: <b>den</b> / die / das / die · Dat: dem / der / dem / <b>denen</b>.<br>Only <b>den</b> (Akk m.) and <b>denen</b> (Dat pl.) differ from the normal article.",
+   "Example1_DE": "Das ist der Film, den ich gestern gesehen habe.",
+   "Example1_EN": "That's the film (that) I watched yesterday.",
+   "Example2_DE": "Das ist der Sender, bei dem sie arbeitet.",
+   "Example2_EN": "That's the station she works at.",
+   "Notes": "Das Bezugswort = the antecedent (glossary 8b). Der Film is masculine, so the pronoun is masculine — but inside the clause it is the object, so Akkusativ den. With a preposition, the preposition comes FIRST and decides the case: bei dem, mit der, für den, auf die. German never strands it at the end the way English does (\"the station she works AT\"). Case forms come straight off the A1-K7 article table.",
+   "Image": ""
+  },
+  {
+   "Chapter": "A2-12",
+   "Question": "You have to describe a picture in German — what do you actually say?",
+   "Rule": "Open: Auf dem Bild <b>sieht man</b> … / Das Bild zeigt …<br>Place things: im <b>Vordergrund</b> … / im <b>Hintergrund</b> … / <b>dahinter</b>, davor, links, rechts.<br>React: Mir <b>fällt</b> sofort … <b>auf</b>. / Die Farben sind hell- bzw. dunkelblau.<br>Interpret: Ich glaube, die Farbe <b>steht für</b> … / Der <b>Titel</b> passt gut, weil …",
+   "Example1_DE": "Im Vordergrund sieht man ein Pferd, dahinter liegt ein Schloss.",
+   "Example1_EN": "In the foreground you can see a horse; behind it there is a castle.",
+   "Example2_DE": "Mir fällt sofort auf, dass die Farben sehr hell sind.",
+   "Example2_EN": "What immediately strikes me is that the colours are very light.",
+   "Notes": "Die Bildbeschreibung (glossary 11a/11b) is a standard A2 exam task, so learn it as a script. Two traps: auf|fallen is separable, takes sein in the Perfekt, and the person who notices goes in the Dativ — \"Das ist MIR aufgefallen\". And hell-/dunkel- glue straight onto the colour with no space: hellblau, dunkelgrün.",
+   "Image": ""
+  },
+  {
+   "Chapter": "A2-12",
+   "Question": "How do you say \"about 5,000 visitors\" — and what is the difference between knapp and gut?",
+   "Rule": "<b>etwa / ungefähr / rund</b> + number = roughly, either side.<br><b>knapp</b> 5.000 = a bit <b>less</b> than 5,000.<br><b>gut</b> 5.000 = a bit <b>more</b> than 5,000.<br><b>fast</b> 5.000 = almost, not quite there yet.<br>These words stand directly in front of the number and change nothing else.",
+   "Example1_DE": "Zum Festival kamen knapp 5.000 Besucher.",
+   "Example1_EN": "Just under 5,000 visitors came to the festival.",
+   "Example2_DE": "Das Konzert dauerte gut zwei Stunden.",
+   "Example2_EN": "The concert lasted a good two hours (a bit more).",
+   "Notes": "The glossary lists knapp as \"hier: around\", which hides the direction — knapp always points downwards. Pairs with fast (A2-K1), which is the same idea but stronger: fast fertig = nearly finished. German writes thousands with a dot (5.000) and decimals with a comma (2,5) — the opposite of English.",
+   "Image": ""
+  }
+ ]
+}

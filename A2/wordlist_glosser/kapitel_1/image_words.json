@@ -1,0 +1,156 @@
+{
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band",
+ "words": {
+  "das Pferd, -e": {
+   "query": "horse meadow brown",
+   "score": 34,
+   "file": "A2K1_Pferd.jpg",
+   "url": "https://live.staticflickr.com/1188/5157793726_79e16ee75c_b.jpg",
+   "license": "by-nd",
+   "source": "flickr"
+  },
+  "reiten": {
+   "query": "horseback riding rider horse",
+   "score": 34,
+   "file": "A2K1_reiten.jpg",
+   "url": "https://live.staticflickr.com/426/20282733131_d85f3892d7_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "die Hochzeit, -en": {
+   "query": "wedding couple ceremony",
+   "score": 34,
+   "file": "A2K1_Hochzeit.jpg",
+   "url": "https://live.staticflickr.com/42/121971930_51e2b53102_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Handy, -s": {
+   "query": "smartphone in hand",
+   "score": 34,
+   "file": "A2K1_Handy.jpg",
+   "url": "https://live.staticflickr.com/7502/27160977795_7c5ef43e28_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Zigarette, -n": {
+   "query": "cigarette closeup",
+   "score": 32,
+   "file": "A2K1_Zigarette.jpg",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4NjQzNzUzLWltYWdlLWt3dnY4cnlrLmpwZw.jpg",
+   "license": "cc0",
+   "source": "rawpixel"
+  },
+  "der Flohmarkt, \"-e": {
+   "query": "flea market stalls antiques",
+   "score": 32,
+   "file": "A2K1_Flohmarkt.jpg",
+   "url": "https://live.staticflickr.com/1437/1238664937_4d7dc8aace_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "das WC, -s": {
+   "query": "wc toilet sign door",
+   "score": 32,
+   "file": "A2K1_WC.jpg",
+   "url": "https://live.staticflickr.com/65535/51433314705_d685acd430_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "das Land (Sg.)": {
+   "query": "countryside village fields landscape",
+   "score": 30,
+   "note": "homonym penalty applied (country sense)",
+   "file": "A2K1_Land.jpg",
+   "url": "https://live.staticflickr.com/2461/3565114314_bb45a183ca_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Eingang, \"-e": {
+   "query": "building entrance door",
+   "score": 24,
+   "file": "A2K1_Eingang.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Building_entrance_door_flanked_by_Zodiac_symbols%2C_Avenida_Jo%C3%A3o_Cris%C3%B3stomo_8%2C_Lisbon%2C_Portugal_julesvernex2.jpg",
+   "license": "by-sa",
+   "source": "wikimedia"
+  },
+  "die Grippe, -n": {
+   "query": "flu sick bed tissues",
+   "score": 24,
+   "file": "A2K1_Grippe.jpg",
+   "source": "wikimedia-fallback"
+  },
+  "die Angst, \"-e": {
+   "query": "scared face fear expression",
+   "score": 24,
+   "file": "A2K1_Angst.jpg",
+   "url": "https://live.staticflickr.com/1332/1297590375_3009ae7520_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Rentner, - / die Rentnerin, -nen": {
+   "query": "elderly man park bench",
+   "score": 22,
+   "file": "A2K1_Rentner.jpg",
+   "url": "https://live.staticflickr.com/93/235051813_dfb4d27274_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "renovieren": {
+   "query": "painting wall paint roller renovation",
+   "score": 22,
+   "file": "A2K1_renovieren.jpg",
+   "url": "https://live.staticflickr.com/7017/6728827979_03db5e287a_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Note, -n": {
+   "query": "Schulzeugnis",
+   "score": 22,
+   "note": "German query to avoid English report cards",
+   "file": "A2K1_Note.jpg",
+   "url": "https://live.staticflickr.com/65535/52503648016_1ff4d919af_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "geboren": {
+   "query": "newborn baby",
+   "score": 22,
+   "file": "A2K1_geboren.jpg",
+   "url": "https://live.staticflickr.com/2502/3843719790_af31332df0.jpg",
+   "license": "by-nd",
+   "source": "flickr"
+  },
+  "sauer": {
+   "query": "lemon sliced closeup",
+   "score": 27,
+   "note": "taste-contrast set with bitter/salzig (those two too weakly imageable)",
+   "file": "A2K1_sauer.jpg",
+   "url": "https://live.staticflickr.com/3714/12568660284_34cd262e16.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "scharf": {
+   "query": "red chili peppers",
+   "score": 27,
+   "note": "taste-contrast set with bitter/salzig (those two too weakly imageable)",
+   "file": "A2K1_scharf.jpg",
+   "url": "https://live.staticflickr.com/8019/7698343400_966335843b_b.jpg",
+   "license": "cc0",
+   "source": "flickr"
+  }
+ },
+ "skipped_c1_band": [
+  "Ausbildung",
+  "Verein",
+  "Aufenthalt",
+  "Sinn",
+  "Überstunde",
+  "mieten",
+  "auswählen",
+  "empfangen",
+  "heiraten (covered visually by Hochzeit)",
+  "geschieden",
+  "all function words/adverbs"
+ ]
+}

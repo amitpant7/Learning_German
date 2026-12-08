@@ -1,0 +1,127 @@
+{
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; 14 of 47 notes = 30%",
+ "words": {
+  "der König, -e": {
+   "query": "king crown throne",
+   "score": 35,
+   "file": "A2K12_König.jpg",
+   "url": "https://live.staticflickr.com/7171/6558204727_743c8b3d98_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "die Königin, -nen": {
+   "query": "queen crown portrait",
+   "score": 35,
+   "file": "A2K12_Königin.jpg",
+   "url": "https://live.staticflickr.com/7110/7044542981_7aa2d0d1f6_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "der Rucksack, \"-e": {
+   "query": "backpack hiking",
+   "score": 34,
+   "file": "A2K12_Rucksack.jpg",
+   "url": "https://live.staticflickr.com/1747/28585555808_91c5c0f34a_b.jpg",
+   "license": "pdm",
+   "source": "flickr"
+  },
+  "das Schloss, \"-er": {
+   "query": "Neuschwanstein castle",
+   "score": 32,
+   "file": "A2K12_Schloss.jpg",
+   "url": "https://live.staticflickr.com/518/19728031982_9948121cc6_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "der Roman, -e": {
+   "query": "paperback novel book",
+   "score": 32,
+   "file": "A2K12_Roman.jpg",
+   "url": "https://live.staticflickr.com/3471/3219733198_dfc4d6acd2_b.jpg",
+   "license": "by-nc",
+   "source": "flickr"
+  },
+  "die Reihe, -n": {
+   "query": "theater seats row",
+   "score": 30,
+   "file": "A2K12_Reihe.jpg",
+   "url": "https://live.staticflickr.com/5094/14010104872_6fdd16f6e8_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Führung, -en": {
+   "query": "guided tour museum",
+   "score": 24,
+   "file": "A2K12_Führung.jpg",
+   "url": "https://live.staticflickr.com/3428/3728604649_de245b90fc_b.jpg",
+   "license": "by-nd",
+   "source": "flickr"
+  },
+  "live": {
+   "query": "live concert stage",
+   "score": 24,
+   "file": "A2K12_live.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/10/Heritage_Live_concert_stage_at_Sandringham_-_geograph.org.uk_-_7586055.jpg",
+   "license": "by-sa",
+   "source": "wikimedia"
+  },
+  "der Hörer, - / die Hörerin, -nen": {
+   "query": "listening headphones radio",
+   "score": 22,
+   "file": "A2K12_Hörer.jpg",
+   "url": "https://live.staticflickr.com/2005/2533549796_b468d2c4f5_m.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "die Überweisung, -en": {
+   "query": "bank transfer form",
+   "score": 22,
+   "file": "A2K12_Überweisung.jpg",
+   "url": "https://live.staticflickr.com/5508/10470858325_fa1e1bbcb8_b.jpg",
+   "license": "cc0",
+   "source": "flickr"
+  },
+  "das Quiz, -ze": {
+   "query": "quiz show television",
+   "score": 22,
+   "file": "A2K12_Quiz.jpg",
+   "url": "https://live.staticflickr.com/3752/14123728270_1d07c306b5_m.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "die Mehrwertsteuer (Sg.) (Mwst.)": {
+   "query": "receipt invoice tax",
+   "score": 22,
+   "file": "A2K12_Mehrwertsteuer.jpg",
+   "url": "https://live.staticflickr.com/172/364747996_6778898344_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "das Werk, -e": {
+   "query": "painting gallery wall",
+   "score": 22,
+   "file": "A2K12_Werk.jpg",
+   "url": "https://live.staticflickr.com/40/100761143_226e540b49.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "wild": {
+   "query": "wild horses",
+   "score": 22,
+   "file": "A2K12_wild.jpg",
+   "url": "https://live.staticflickr.com/5028/5656445995_74bba638ae_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  }
+ },
+ "skipped_c1_band": [
+  "das Mobiltelefon (deliberate: would duplicate A2-K1's Handy image almost exactly)",
+  "die Übernachtung (an event, not an object — a photo reads as 'hotel room', wrong sense)",
+  "hell- (a colour prefix, not a thing; and its contrast partner dunkel- is non-bold, so no pair)",
+  "die Stimme, die Stimmung, der Wert, wertvoll, die Bedeutung, die Meldung, der Titel",
+  "die Gewalt, die Gesellschaft, die Realität, die Unterhaltung, der Hit",
+  "der Kauf, die Gebühr, die Steuer, netto, inklusive, Mobil-, die Vorwahl",
+  "hübsch, verrückt, wild-adjacent abstractions, jährlich, knapp, meist-, dahinter",
+  "all verbs (erhalten, bestätigen, auf|fallen, stehen für) and function words"
+ ]
+}

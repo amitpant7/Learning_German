@@ -1,0 +1,62 @@
+{
+  "deck": "Learning German A2::Kapitel 7 - Grammar",
+  "model": "LG-Grammar",
+  "tags": ["A2_Kapitel_7", "Netzwerk_A2", "grammar"],
+  "notes": [
+    {
+      "Chapter": "A2-7",
+      "Question": "How do you turn \"Wann fährt der Bus?\" into the politer \"Can you tell me when the bus leaves?\"",
+      "Rule": "Hang the question onto an opener and keep the question word:<br>Wann fährt der Bus? → Können Sie mir sagen, <b>wann der Bus fährt</b>?<br>After the comma the verb goes to the <b>END</b>.<br>No second question mark inside the sentence.",
+      "Example1_DE": "Wissen Sie, wo die Haltestelle ist?",
+      "Example1_EN": "Do you know where the stop is?",
+      "Example2_DE": "Ich möchte gern wissen, wie lange die Fahrt dauert.",
+      "Example2_EN": "I'd like to know how long the journey takes.",
+      "Notes": "This is the indirekter Fragesatz. Word order is the same verb-final pattern as weil (A2-K1 card) and dass. Usual openers: Können Sie mir sagen, …? / Wissen Sie, …? / Ich möchte gern wissen, … — the last one is a statement, so it ends with a full stop, not a question mark. The question words themselves are the A1-K1 W-Fragen.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-7",
+      "Question": "The question has no question word — \"Kann ich hier parken?\" How do you put that inside \"I'd like to know …\"?",
+      "Rule": "Use <b>ob</b> (= if / whether) as the connector:<br>Kann ich hier parken? → Ich möchte wissen, <b>ob</b> ich hier parken <b>kann</b>.<br>Verb last, like in every Nebensatz.<br>Never <i>wenn</i> here — wenn is 'if' for conditions and 'when' for time.",
+      "Example1_DE": "Weißt du, ob der Zug pünktlich ist?",
+      "Example1_EN": "Do you know if the train is on time?",
+      "Example2_DE": "Er fragt, ob wir das Auto überall abstellen können.",
+      "Example2_EN": "He's asking whether we can park the car anywhere.",
+      "Notes": "Simple test: is there a W-word in the original question? Yes → keep it (wann, wo, wie …). No (yes/no question) → ob. English lets you drop 'that/whether' in speech; German never drops ob.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-7",
+      "Question": "How do you tell someone to go \"past the department store\", \"as far as the crossroads\" and \"opposite the post office\"?",
+      "Rule": "All three take the <b>Dativ</b>:<br><b>an</b> … <b>vorbei</b>: Gehen Sie am Kaufhaus vorbei.<br><b>bis zu</b>: Fahren Sie bis zur Kreuzung.<br><b>gegenüber von</b>: Es ist gegenüber vom Bahnhof.<br>Then simply: <b>immer geradeaus</b>.",
+      "Example1_DE": "Gehen Sie an der Ampel vorbei und dann immer geradeaus.",
+      "Example1_EN": "Go past the traffic light and then keep straight on.",
+      "Example2_DE": "Die Haltestelle ist gegenüber von der Post.",
+      "Example2_EN": "The stop is opposite the post office.",
+      "Notes": "Extends the A1-K3 directions card with the A2 wording. The article almost always contracts: an dem → am, zu dem → zum, zu der → zur, von dem → vom. 'an … vorbei' wraps around the noun — vorbei comes last, like a separable prefix. A1-K12 taught bare gegenüber (Das Hotel ist gegenüber); with a noun you normally need gegenüber von + Dativ.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-7",
+      "Question": "How do you say \"I'm for it\" / \"I'm against it\" without repeating the thing you're talking about?",
+      "Rule": "For <b>things</b>, glue <b>da(r)-</b> onto the preposition:<br>für das → <b>dafür</b>, gegen das → <b>dagegen</b>, mit dem → damit, über das → darüber.<br>An extra <b>r</b> slips in before a vowel: da<b>r</b>über, da<b>r</b>auf, da<b>r</b>an.",
+      "Example1_DE": "Eine autofreie Innenstadt? Ich bin dafür!",
+      "Example1_EN": "A car-free city centre? I'm for it!",
+      "Example2_DE": "Mein Nachbar ist dagegen, weil er sein Auto jeden Tag braucht.",
+      "Example2_EN": "My neighbour is against it because he needs his car every day.",
+      "Notes": "Only for things and ideas. For people you keep preposition + pronoun: 'Ich bin für ihn', never 'dafür'. Builds on gegen + Akkusativ (A1-K8). Together with 'Ich bin der Meinung, dass …' (A2-K2) this is the chapter's standard way of giving an opinion; you can also expand it: 'Ich bin dafür, dass die Autos aus der Stadt verschwinden.'",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-7",
+      "Question": "When is it \"dort\" and when \"dorthin\" — and why \"hinten\" but \"nach hinten\"?",
+      "Rule": "<b>Wo?</b> (position) → hier, dort, vorn(e), hinten, oben, unten.<br><b>Wohin?</b> (movement) → hierher, dorthin, nach vorn, nach hinten, nach oben.<br>The <b>-hin</b> or the <b>nach</b> carries the movement.",
+      "Example1_DE": "Vorne ist noch ein Platz frei – geh schnell nach vorn!",
+      "Example1_EN": "There's still a free seat at the front – go to the front quickly!",
+      "Example2_DE": "Der Bahnhof ist dort, aber wie komme ich am schnellsten dorthin?",
+      "Example2_EN": "The station is over there, but what's the quickest way to get there?",
+      "Notes": "Same Wo?/Wohin? split as the Wechselpräpositionen on the A1-K9 card (in der Stadt vs. in die Stadt) — here it turns up in the adverbs instead. hin = away from the speaker (Geh dorthin!), her = towards the speaker (Komm her!). vorn and vorne are the same word; vorn is slightly more northern.",
+      "Image": ""
+    }
+  ]
+}

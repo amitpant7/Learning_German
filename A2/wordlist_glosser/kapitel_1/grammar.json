@@ -1,0 +1,29 @@
+{
+  "deck": "Learning German A2::Kapitel 1 - Grammar",
+  "model": "LG-Grammar",
+  "tags": ["A2_Kapitel_1", "Netzwerk_A2", "grammar"],
+  "notes": [
+    {
+      "Chapter": "A2-1",
+      "Question": "How do you say \"Lisa's brother\" or \"Paul's car\" in German?",
+      "Rule": "Add -s directly to the name — no apostrophe:<br>Lisas Bruder, Pauls Auto.<br>Names already ending in an s-sound get only an apostrophe: Klaus' Hund.<br>In everyday speech, von + name is just as common: der Bruder von Lisa.",
+      "Example1_DE": "Das ist Lisas Bruder.",
+      "Example1_EN": "That is Lisa's brother.",
+      "Example2_DE": "Der Hund von Klaus ist süß.",
+      "Example2_EN": "Klaus's dog is cute.",
+      "Notes": "This is the Genitiv with names (glossary section 3b). At A2 you only need it for names — the full genitive article forms (des Mannes) appear on the A1-K7 article table as a preview and aren't drilled yet.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-1",
+      "Question": "Where do the verbs go in a weil-sentence with two verbs — \"...because I have to work\"?",
+      "Rule": "In a weil-clause ALL verbs move to the end,<br>and the conjugated verb goes LAST:<br>…, weil ich arbeiten <b>muss</b>.<br>…, weil ich gearbeitet <b>habe</b>.",
+      "Example1_DE": "Ich kann nicht kommen, weil ich arbeiten muss.",
+      "Example1_EN": "I can't come because I have to work.",
+      "Example2_DE": "Sie ist müde, weil sie nicht geschlafen hat.",
+      "Example2_EN": "She is tired because she didn't sleep.",
+      "Notes": "Builds on the A1-K12 card (denn vs. weil): denn keeps normal word order, weil starts a Nebensatz (subordinate clause) with the verb at the end. The main clause before the comma keeps its normal verb-second order.",
+      "Image": ""
+    }
+  ]
+}

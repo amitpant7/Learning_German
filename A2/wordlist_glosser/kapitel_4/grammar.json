@@ -1,0 +1,51 @@
+{
+  "deck": "Learning German A2::Kapitel 4 - Grammar",
+  "model": "LG-Grammar",
+  "tags": ["A2_Kapitel_4", "Netzwerk_A2", "grammar"],
+  "notes": [
+    {
+      "Chapter": "A2-4",
+      "Question": "How do you say \"When my friend goes away, I'm sad\" — where do the verbs go with wenn?",
+      "Rule": "<b>wenn</b> starts a Nebensatz: its verb goes to the <b>end</b>.<br>If the wenn-part comes first, the main clause starts with its <b>verb</b> (often after <b>dann</b>):<br>Wenn sie <b>wegfährt</b>, <b>bin</b> ich traurig.<br>Wenn sie <b>wegfährt</b>, <b>dann bin</b> ich traurig.<br>Turn it around and nothing moves in the main clause: Ich bin traurig, wenn sie wegfährt.",
+      "Example1_DE": "Wenn ich Musik höre, bin ich gleich besser gelaunt.",
+      "Example1_EN": "When I listen to music, my mood improves straight away.",
+      "Example2_DE": "Ich ärgere mich, wenn der Bus zu spät kommt.",
+      "Example2_EN": "I get annoyed when the bus is late.",
+      "Notes": "Same end-position rule as weil (A2-K1) and dass. wenn covers both English \"when(ever)\" for repeated events and \"if\" for conditions — context decides. Don't confuse it with <b>wann</b>, which only asks a question (Wann kommst du?) or introduces an indirect question (Ich weiß nicht, wann er kommt). For a single event in the past, German uses als, not wenn — that comes later.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-4",
+      "Question": "Why does \"I'm annoyed\" become \"Ich ärgere MICH\" — what is that extra word?",
+      "Rule": "Many German feeling/action verbs need a <b>reflexive pronoun</b> pointing back at the subject:<br>ich → <b>mich</b> · du → <b>dich</b> · er/sie/es → <b>sich</b><br>wir → <b>uns</b> · ihr → <b>euch</b> · sie/Sie → <b>sich</b><br>It is not optional: <i>Ich ärgere.</i> is simply wrong.",
+      "Example1_DE": "Ich ruhe mich nach der Arbeit aus.",
+      "Example1_EN": "I rest after work.",
+      "Example2_DE": "Habt ihr euch gut unterhalten?",
+      "Example2_EN": "Did you have a nice chat?",
+      "Notes": "Chapter verbs that work this way: sich ärgern, sich freuen, sich entscheiden, sich erinnern, sich unterhalten, sich ausruhen, sich langweilen, sich streiten, sich gewöhnen, sich bedanken, sich fühlen (A2-K1). Word order: the pronoun sits right after the conjugated verb (Ich <b>ärgere mich</b> über …) or straight after the subject in a Nebensatz (…, weil ich <b>mich</b> ärgere). In the Perfekt it stays put: Ich <b>habe mich</b> geärgert. A few of these verbs also exist without sich, and then the meaning flips outward: <i>Mein Bruder ärgert mich</i> = he annoys me.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-4",
+      "Question": "How do I know it's \"sich ärgern ÜBER\" and not \"sich ärgern AN\"?",
+      "Rule": "The preposition is <b>fixed with the verb</b> — learn them as one unit, and learn the case with it:<br>sich ärgern / sich freuen <b>über + Akk.</b><br>sich erinnern / sich gewöhnen <b>an + Akk.</b><br>sich entscheiden <b>für + Akk.</b><br>sich unterhalten / sich streiten <b>mit + Dat.</b><br>sich bedanken <b>bei + Dat.</b> (person) <b>für + Akk.</b> (thing)",
+      "Example1_DE": "Ich erinnere mich gern an unsere Hochzeit.",
+      "Example1_EN": "I like remembering our wedding.",
+      "Example2_DE": "Sie hat sich bei ihm für die Blumen bedankt.",
+      "Example2_EN": "She thanked him for the flowers.",
+      "Notes": "These prepositions have nothing to do with their normal spatial meaning, so translating from English will mislead you — write the preposition into your vocabulary card, which is why the glossary prints them as \"ärgern (sich) (über + A.)\". Same pattern as A1's teil|nehmen an + D. and A2-K1's sich informieren über + A.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-4",
+      "Question": "What is the quickest way to say the opposite of glücklich, ordentlich or angenehm?",
+      "Rule": "Put <b>un-</b> in front of the adjective — and move the stress onto it:<br>glücklich → <b>un</b>glücklich<br>ordentlich → <b>un</b>ordentlich<br>angenehm → <b>un</b>angenehm<br>wichtig → <b>un</b>wichtig, sympathisch → <b>un</b>sympathisch",
+      "Example1_DE": "Sie ist unglücklich in ihrem neuen Job.",
+      "Example1_EN": "She is unhappy in her new job.",
+      "Example2_DE": "Das Gespräch mit dem Chef war mir unangenehm.",
+      "Example2_EN": "The conversation with the boss was uncomfortable for me.",
+      "Notes": "It does not work on every adjective — the opposite of gut is schlecht, not <i>ungut</i>; of groß it is klein; of traurig it is glücklich. Treat un- as a shortcut you check, not a rule you apply blindly. Other ways to build an opposite: -los (kostenlos = without cost, arbeitslos, A1-K10) and simple word pairs (das Gegenteil von …). Ask \"Wie heißt das Gegenteil von …?\" to check a new word.",
+      "Image": ""
+    }
+  ]
+}

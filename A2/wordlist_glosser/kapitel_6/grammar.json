@@ -1,0 +1,66 @@
+{
+  "deck": "Learning German A2::Kapitel 6 - Grammar",
+  "model": "LG-Grammar",
+  "tags": [
+    "A2_Kapitel_6",
+    "Netzwerk_A2",
+    "grammar"
+  ],
+  "notes": [
+    {
+      "Chapter": "A2-6",
+      "Question": "How do you say \"I'll take one\" or \"I don't have one any more\" without repeating the noun?",
+      "Rule": "Drop the noun and let the article word stand alone — it then takes the <b>der/die/das endings</b>:<br>der Platz → Ist noch <b>einer</b> frei? · das Ticket → Ich nehme <b>eins</b>.<br>Sie hat keinen Chef mehr. → Sie hat <b>keinen</b> mehr.<br>Welches Konzert? → <b>Welches</b> nimmst du?<br>Watch masculine <b>einer</b> and neuter <b>eins</b> — endings 'ein' never has in front of a noun.",
+      "Example1_DE": "Brauchst du noch ein Blatt Papier? – Danke, ich habe schon eins.",
+      "Example1_EN": "Do you need another sheet of paper? – Thanks, I already have one.",
+      "Example2_DE": "Es gibt zwei Konzerte am Feiertag. Welches möchtest du sehen?",
+      "Example2_EN": "There are two concerts on the public holiday. Which one would you like to see?",
+      "Notes": "The endings are exactly the article table from A1-K7, so there is nothing new to memorise — the only surprise is that ein/kein grow an extra ending when they stand alone (ein Ticket → eins, ein Platz → einer), because a pronoun on its own has to show the gender. There is no 'ein' in the plural, so use keine / welche: Freie Plätze? – Nein, es gibt keine mehr. Builds on A1-K11 (welcher/dieser decline like der-words).",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-6",
+      "Question": "How do you talk about your future plans — do you need a German future tense?",
+      "Rule": "Usually not. Use the <b>Präsens</b> plus a <b>time expression</b>:<br><b>Nächstes Jahr</b> mache ich mich selbstständig.<br><b>Mit 30</b> möchte ich Leiterin sein.<br><b>In zehn Jahren</b> arbeiten wir alle mobil.<br>The time word carries the future — leave it out and the sentence means 'now'.",
+      "Example1_DE": "Nächsten Monat fange ich bei einem neuen Betrieb an.",
+      "Example1_EN": "Next month I'm starting at a new company.",
+      "Example2_DE": "Mit 40 will er noch einmal komplett neu anfangen.",
+      "Example2_EN": "At 40 he wants to start completely from scratch again.",
+      "Notes": "Ages take <b>mit + Dativ</b>: mit 18 Jahren, mit 30, mit fünfzig. 'werden + Infinitiv' (ich werde arbeiten) does exist, but German keeps it for predictions and promises rather than everyday plans. It is the mirror image of A1-K10: there the Perfekt plus gestern/letztes Jahr handled the past, here the Präsens plus nächstes Jahr handles the future — the tense stays simple and the time word points to when.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-6",
+      "Question": "How do you say you don't do something ANY MORE?",
+      "Rule": "Add <b>mehr</b> to the negation, at the end:<br>with a verb → <b>nicht mehr</b>: Ich arbeite <b>nicht mehr</b> in der Fabrik.<br>with a noun → <b>kein … mehr</b>: Sie hat <b>keinen Chef mehr</b>.<br>kein keeps its normal ending, and <b>mehr</b> follows the noun.<br>Opposite: <b>noch</b> — Ich arbeite <b>noch</b> dort.",
+      "Example1_DE": "Sie ist selbstständig und hat keinen Chef mehr.",
+      "Example1_EN": "She is self-employed and doesn't have a boss any more.",
+      "Example2_DE": "Nach dem Berufswechsel fährt er nicht mehr Lkw.",
+      "Example2_EN": "After the career change he doesn't drive a truck any more.",
+      "Notes": "A1-K9 gave you 'nicht mehr' as a ready-made phrase; this is the pattern behind it, plus the kein version, which English speakers usually get wrong by producing 'nicht kein'. Don't confuse it with the other mehr (A1-K4 = more): 'Ich möchte mehr Freiheit' = more freedom, but 'Ich möchte keine Überstunden mehr' = no more overtime. The chapter's own example sentence is the one to memorise.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-6",
+      "Question": "The colleague your caller wants isn't there — what do you actually say on the phone at work?",
+      "Rule": "Answer: <b>Firma Berger, Klein am Apparat.</b> / <b>Was kann ich für Sie tun?</b><br>She's out: Frau Mankel ist leider <b>außer Haus</b>.<br>Offer: <b>Kann ich etwas ausrichten?</b> / Möchten Sie eine Nachricht <b>hinterlassen</b>?<br>Promise: Sie <b>ruft</b> Sie <b>zurück</b>. – <b>Ja, in Ordnung.</b>",
+      "Example1_DE": "Herr Klein ist gerade in einem Meeting. Soll ich ihm etwas ausrichten?",
+      "Example1_EN": "Mr Klein is in a meeting right now. Can I take a message?",
+      "Example2_DE": "Könnten Sie ihn bitten, mich zurückzurufen? – Ja, mache ich.",
+      "Example2_EN": "Could you ask him to call me back? – Yes, will do.",
+      "Notes": "aus|richten = pass the message ON to the colleague, and the person goes in the Dativ: Ich richte IHM etwas aus. hinterlassen = the caller leaves the message behind — and despite the long prefix it is NOT separable (hat hinterlassen, no ge-). If nobody picks up you get den Anrufbeantworter: then speak langsam und deutlich and say your number twice. 'Könnten Sie …?' is the polite request form; a bare 'Rufen Sie an!' sounds like an order.",
+      "Image": ""
+    },
+    {
+      "Chapter": "A2-6",
+      "Question": "How do you buy a train ticket at the counter in one sentence?",
+      "Rule": "Say it in this order: <b>how many – where to – single or return – class – seat</b>:<br><b>Einmal</b> Hamburg, <b>hin und zurück</b>, <b>zweite Klasse</b>, bitte.<br>One-way = <b>einfach</b>. Seat = <b>am Gang</b> or <b>am Fenster</b>.<br>Ask for money off: Gibt es eine <b>Ermäßigung</b>?",
+      "Example1_DE": "Einmal Berlin einfach, zweite Klasse, bitte. – Möchten Sie einen Platz reservieren?",
+      "Example1_EN": "One single to Berlin, second class, please. – Would you like to reserve a seat?",
+      "Example2_DE": "Wo möchten Sie sitzen? – Am Gang, bitte. – In Wagen 12 ist noch etwas frei.",
+      "Example2_EN": "Where would you like to sit? – On the aisle, please. – There's still something free in carriage 12.",
+      "Notes": "'Einmal / zweimal + city' is the normal way to say 'one / two tickets to …' — no preposition needed. Watch the two meanings of einfach: 'easy, simple' (A1-K3) and 'one-way' here. On the platform, listen for the Durchsage: 'Der Zug nach Hamburg fährt heute von Gleis 7 ab.' — this picks up A1-K12's travel vocabulary (Gleis, Bahnsteig, Abfahrt, Ankunft, umsteigen).",
+      "Image": ""
+    }
+  ]
+}

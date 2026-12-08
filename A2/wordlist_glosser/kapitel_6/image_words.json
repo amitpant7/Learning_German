@@ -1,0 +1,170 @@
+{
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band. Work-world chapter: the business-travel and telephone sections are concrete, but the whole 'Traumberuf?' / 'moderne Arbeitswelt' half is abstract (Chance, Risiko, Freiheit, Wissen, Zusammenarbeit, beruflich, befristet), so the shortlist is 19 of 73 = 26%.",
+ "words": {
+  "das Bier, -e": {
+   "query": "glass of beer",
+   "score": 34,
+   "file": "A2K6_Bier.jpg",
+   "url": "https://live.staticflickr.com/8095/8455870150_9b7c13154d.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Bahn, -en": {
+   "query": "train station platform",
+   "score": 34,
+   "file": "A2K6_Bahn.jpg",
+   "url": "https://live.staticflickr.com/7180/6892090337_48674cfdb2_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "der Musiker, - / die Musikerin, -nen": {
+   "query": "musician playing guitar",
+   "score": 34,
+   "file": "A2K6_Musiker.jpg",
+   "url": "https://live.staticflickr.com/8018/7509223818_ecf953af9a_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Sänger, - / die Sängerin, -nen": {
+   "query": "singer microphone stage",
+   "score": 34,
+   "file": "A2K6_Sänger.jpg",
+   "url": "https://live.staticflickr.com/4153/5036393063_0b09f1c5d0_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Fahrplan, \"-e": {
+   "query": "railway timetable board",
+   "score": 32,
+   "file": "A2K6_Fahrplan.jpg",
+   "url": "https://live.staticflickr.com/5259/5392461572_75783ee0fa_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "die Band, -s": {
+   "query": "rock band concert stage",
+   "score": 32,
+   "note": "must show a music group, not a ribbon — A2-K3 owns das Band = ribbon",
+   "file": "A2K6_Band.jpg",
+   "url": "https://live.staticflickr.com/3498/3735171010_90582fc99c_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Lastwagen, -": {
+   "query": "truck lorry highway",
+   "score": 32,
+   "note": "der Lkw (same chapter, same referent) deliberately gets no image so the two cards don't carry the same picture",
+   "file": "A2K6_Lastwagen.jpg",
+   "url": "https://live.staticflickr.com/2435/3970874160_037b75e40a_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "das Plastik (Sg.)": {
+   "query": "plastic bottles",
+   "score": 32,
+   "file": "A2K6_Plastik.jpg",
+   "url": "https://live.staticflickr.com/3187/2735667602_e46d01b429_m.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "die Fabrik, -en": {
+   "query": "factory building industry",
+   "score": 32,
+   "file": "A2K6_Fabrik.jpg",
+   "url": "https://live.staticflickr.com/4/4271245_cbdaeb4e01_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "die Maschine, -n": {
+   "query": "industrial machine factory",
+   "score": 32,
+   "file": "A2K6_Maschine.jpg",
+   "url": "https://live.staticflickr.com/1154/686452489_8b049702c7.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr"
+  },
+  "der Anrufbeantworter, -": {
+   "query": "answering machine telephone",
+   "score": 32,
+   "file": "A2K6_Anrufbeantworter.jpg",
+   "url": "https://live.staticflickr.com/8197/8189056913_37ba090ab3_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "das Blatt, \"-er": {
+   "query": "blank sheet of paper",
+   "score": 32,
+   "file": "A2K6_Blatt.jpg",
+   "url": "https://live.staticflickr.com/4135/4930020401_36ec5211da_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "schwanger": {
+   "query": "pregnant woman belly",
+   "score": 32,
+   "file": "A2K6_schwanger.jpg",
+   "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvZnJiYWJ5X2JlbGx5X2JvZHlfYm95LWltYWdlLWt5YmU2N3M2LmpwZw.jpg",
+   "license": "cc0",
+   "source": "rawpixel"
+  },
+  "der Schalter, -": {
+   "query": "railway ticket counter",
+   "score": 30,
+   "note": "homonym penalty applied (light switch sense) — query forces the station-counter reading",
+   "file": "A2K6_Schalter.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/Moscow_railway_ticket_counter_2024-09_1725820394.tif",
+   "license": "by",
+   "source": "wikimedia"
+  },
+  "der Trainer, - / die Trainerin, -nen": {
+   "query": "sports coach training team",
+   "score": 24,
+   "file": "A2K6_Trainer.jpg",
+   "url": "https://live.staticflickr.com/5110/5664786032_5fa61fc254_b.jpg",
+   "license": "pdm",
+   "source": "flickr"
+  },
+  "lächeln": {
+   "query": "smiling woman portrait",
+   "score": 24,
+   "file": "A2K6_lächeln.jpg",
+   "url": "https://live.staticflickr.com/5062/5614050826_16cfb37664_b.jpg",
+   "license": "by",
+   "source": "flickr"
+  },
+  "der Wagen, -": {
+   "query": "train carriage interior seats",
+   "score": 22,
+   "note": "homonym penalty applied (car sense) — query forces the railway-carriage reading, which is the chapter's sense",
+   "file": "A2K6_Wagen.jpg",
+   "url": "https://live.staticflickr.com/1340/1360833849_2686c816f1_b.jpg",
+   "license": "by-sa",
+   "source": "flickr"
+  },
+  "die Durchsage, -n": {
+   "query": "train station loudspeaker",
+   "score": 22,
+   "file": "A2K6_Durchsage.jpg",
+   "url": "https://live.staticflickr.com/5747/21048418230_fda1f2a62e_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  },
+  "die Umwelt (Sg.)": {
+   "query": "forest nature landscape",
+   "score": 22,
+   "file": "A2K6_Umwelt.jpg",
+   "url": "https://live.staticflickr.com/8063/8176058257_0dd10eacd4_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr"
+  }
+ },
+ "skipped_c1_band": [
+  "die Chance, die Freiheit, das Risiko, das Wissen, die Zusammenarbeit, der Ärger, die Tätigkeit, die Rückmeldung, das Gehalt, das Jahrhundert — abstract nouns, no unambiguous photo",
+  "der Leiter / die Leiterin, der Übersetzer / die Übersetzerin — a person doing this job looks like any other office worker; der Leiter additionally collides with die Leiter (ladder)",
+  "der Betrieb, der Arbeitstag, die Rückfahrt, die Hinfahrt-pair, der Feiertag, die Ermäßigung, der Schritt — situations/periods a single photo cannot pin down; Ermäßigung additionally risks an English 'SALE' sign (no-English-text rule)",
+  "der Gang — would duplicate the Wagen photo (train interior) and is three-way ambiguous (aisle / corridor / gear)",
+  "beeilen, klappen, beraten, erleben, nutzen, stören, ausrichten, hinterlassen, konzentrieren, verändern, zurückkommen, zunehmen — action/mental verbs that need a caption to read correctly",
+  "einfach, fest, komisch, häufig, möglich, komplett, deutlich, preiswert, fantastisch, erfolgreich, finanziell, beruflich, befristet, mobil, virtuell, problemlos, selbstständig — attributes, C1 or lower",
+  "unter, einige, nun, mehr, hin und zurück, auf keinen Fall — function words / expressions, C0"
+ ]
+}
