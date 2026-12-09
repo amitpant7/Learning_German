@@ -27,9 +27,9 @@ Honor the [[feedback-german-anki-workflow]] memory: ask before deciding, keep up
     ├── snapshot.json                 all notes of every EARLIER level (gitignored)
     ├── renders/                      page PNGs for transcription (gitignored)
     ├── dedup_report.md               (gitignored)
+    ├── spotcheck/                    bold spot-check contact sheets + sample.json (gitignored)
     └── kapitel_1 … kapitel_12/
         ├── lines.json                bold detection, per line (gitignored)
-        ├── bold_spotcheck/           300dpi crops from the spot-check (gitignored)
         ├── transcription.json        every glossary row, verbatim (gitignored)
         ├── worklist.json             rows surviving dedup (gitignored)
         ├── vocab.json, grammar.json  ← finished cards (published)
@@ -38,7 +38,7 @@ Honor the [[feedback-german-anki-workflow]] memory: ask before deciding, keep up
         └── img_candidates/           (gitignored)
 ```
 
-Tools: `scripts/` at repo root (shared by all levels). **As of 2026-12-08 they still live in `A2/scripts/`** and three of them (`check_duplicates_offline.py`, `dupe_audit.py`, `verify_chapter.py`) hard-code A2 paths/deck/tags — generalizing them is Phase 0 step 4. Note creation still uses `A1/scripts/create_notes.py`.
+Tools live in `A2/scripts/` (shared by all levels from A2 on; commands below write `scripts/` for short — prefix `A2/`). Level-aware as of 2026-12-08: `extract_rows.py` (`--pdf`, `--prefix`), `build_snapshot.py`, `check_duplicates_offline.py` (`--snapshot`, `--level`, `--ordered`), `build_worklist.py`, `verify_chapter.py` (`--level`, `--pending-audio` while files are still to be fetched), `fetch_commons_audio.py`, `fetch_images.py`, `gemini_tts.py`, `dupe_audit.py` + `dupe_triage.py` (`--level`). Note creation uses `A1/scripts/create_notes.py`.
 
 ## Guardrails (each one is a past incident — don't relearn them)
 - **Never hand-build note fields.** Always `vocab.json`/`grammar.json` → `create_notes.py` (keys by field name). A1-K8 shifted every field by one and corrupted another note.
@@ -61,7 +61,7 @@ Tools: `scripts/` at repo root (shared by all levels). **As of 2026-12-08 they s
 2. **Text-layer check** (PyMuPDF, per page: `len(page.get_text())`, `len(page.get_images())`). ~340 chars + ~200 images/page = copy-protected (A2, B1): glossary text is 2×2 colour tiles painted through ~600dpi SMask glyph images → use the A2 method below. Real text → A1's `extract_bold.py` works instead.
 3. **Chapter boundaries**: find each `Kapitel N:` header's page **and y-coordinate** (it's real text even in protected PDFs). Record `{N: [start_page, start_y, end_page, end_y]}`; anything above a header on its page belongs to the previous chapter.
 4. **Generalize the tools** for L (one-time per new level; skip once `scripts/` is level-agnostic): level/deck/tag/`Chapter` prefix and snapshot path as arguments, not constants.
-5. **Snapshot** every earlier level: read `collection.anki2` **read-only** (copy it to the scratchpad first; Anki may hold a lock) → all `LG-Vocab` + `LG-Grammar` notes with German, English, Chapter, deck → `<L>/wordlist_glosser/snapshot.json`. Cross-check note counts against `CLAUDE.md`'s status tables.
+5. **Snapshot** every earlier level: copy `~/.local/share/Anki2/User 1/collection.anki2` to the scratchpad (never read the live file Anki may be holding), then `python3 A2/scripts/build_snapshot.py <copy> <L>/wordlist_glosser/snapshot.json` → all LG-Vocab / LG-Grammar / LG-Phrase notes with level (A1, A1-reserve, A2, …), deck, German, English, Chapter. Cross-check counts against `CLAUDE.md` (B1's snapshot, 2026-12-08: vocab 918 A1 + 387 A1-reserve + 827 A2 = 2,132; grammar 153; phrases 76).
 6. Confirm the up-front decisions (above).
 
 ## Phase 1 — Render + programmatic bold (scripts)
@@ -69,7 +69,7 @@ Tools: `scripts/` at repo root (shared by all levels). **As of 2026-12-08 they s
 python3 scripts/extract_rows.py render --pdf <L>/NWn_<L>_Glossar_Englisch.pdf --pages 1-<last> --dpi 150 --out <L>/wordlist_glosser/renders
 python3 scripts/extract_rows.py lines  --pdf <L>/NWn_<L>_Glossar_Englisch.pdf --pages <a>-<b> --out <L>/wordlist_glosser/kapitel_N/lines.json   # per chapter
 ```
-Bold = stroke width measured on each run's SMask: regular/italic ≈ 1.08pt, bold ≈ 1.9–2.4pt, threshold **1.30pt**. A line is bold if any German-column run is bold (articles are drawn regular, so `der` 1.08 + noun 2.06 = bold line). Re-confirm these numbers on page 1 of each new PDF before trusting them (B1 p1, 2026-12-08: 45 lines, 31 bold, same widths as A2).
+Bold = stroke width measured on each run's SMask: regular/italic ≈ 1.08pt, bold ≈ 1.9–2.4pt, threshold **1.45pt** (was 1.30 — B1's K5–12 spot-check found a 1.38pt × 11.5pt run in two plainly regular lines, *Süßes* and *Salsa*; the bold-verb `|` bar is 1.57pt, so 1.45 sits between them; no A2 line changes). A line is bold if any German-column run is bold (articles are drawn regular, so `der` 1.08 + noun 2.06 = bold line). Re-confirm these numbers on page 1 of each new PDF before trusting them (B1 p1, 2026-12-08: 45 lines, 31 bold, same widths as A2).
 
 ## Phase 1b — Bold spot-check (Claude itself, BEFORE transcription)
 Independent of the agents' own cross-check. Build the sample from all `lines.json` files:
@@ -78,7 +78,9 @@ Independent of the agents' own cross-check. Build the sample from all `lines.jso
 - **Every short line**: total German-column width < ~15pt (short headwords like *ob*, *zu* are where a bold run could fall under the script's 6pt minimum-run filter and be dropped).
 - **Every regular-classified line containing an isolated ≥1.30pt run** (usually a comma/plural mark — confirm it).
 
-For each: crop the row at 300dpi into `kapitel_N/bold_spotcheck/`, view it, compare to the script's verdict. Record results in a short table in the chat (and later in `CLAUDE.md`).
+Lay the 300dpi row crops out as labelled contact sheets (~12 rows per sheet, label = `#n K p y SCRIPT=BOLD/regular [reason]`) in `<L>/wordlist_glosser/spotcheck/` and view the sheets — far cheaper than one image per row. Compare each row to the script's verdict; record the result (n/n agree) in the chat and later in `CLAUDE.md`.
+- **Group before viewing**: if many flagged runs share one identical (stroke, width) signature — e.g. B1's 177 regular-row runs all at 2.4pt × 6pt, the comma of the plural mark — it's one glyph; check one example per chapter, not all.
+- **Blue section headings are drawn bold** and land in the German column, so the script flags their lines bold. Correct for the font, but they aren't headwords — the transcription brief must say to skip them.
 - **Any missed bold or false bold → stop.** Diagnose, adjust threshold/filters, re-run Phase 1 for all chapters, re-sample. Don't transcribe on a detector with a known miss.
 - **Theme sanity check** per chapter: the chapter title's obvious nouns (clothing in a clothing chapter, money in a money chapter) must be in the bold list; if a whole category is missing, investigate.
 
@@ -91,18 +93,22 @@ Each agent gets: exact page + y boundaries, the renders, its `lines.json`. It wr
 Then Claude: row counts per chapter vs `lines.json` line counts; skim each report's mismatch list.
 
 ## Phase 3 — Central ordered dedup (Claude, serial K1 → K12)
-`check_duplicates_offline.py` on each chapter's bold rows against `snapshot.json` + all earlier chapters of this level → `dedup_report.md`. For every match, judge the **sense**:
+`python3 A2/scripts/check_duplicates_offline.py <L>/wordlist_glosser/kapitel_N/transcription.json --snapshot <L>/wordlist_glosser/snapshot.json --level <L>` — bold rows vs every earlier level + this level's finished chapters → `dedup_report.md`. For every match, judge the **sense**:
 - same sense → skip;
 - new sense → keep, with a qualifier in `German` (Karte precedent: A1-K12 "map" vs A1-K5 "card");
 - m/f pair → one note `der Rentner, - / die Rentnerin, -nen`, English "... (m/f)".
-Write `kapitel_N/worklist.json` (rows to author + skip reasons). Order matters: a word is "new" only in its first chapter.
+- **match against an A1-reserve (suspended, never-studied) note** with the same sense → SKIP in the new level and list it under `unsuspend_a1` in the worklist; in the Anki write session move that note back to its A1 chapter deck and unsuspend it (A2 precedent, e.g. `fett`; B1-K1 `vorbei sein`). A *different* sense of a reserve word is a normal NEW-SENSE note with a qualifier.
+Then a **loose pass** (strip spaces, `|`, hyphens, `sich`, parentheses before comparing): it caught B1-K2 `dabei|haben` vs A2 `dabei haben`, which the strict check missed. Use `--ordered` so each chapter is compared only with EARLIER chapters of this level (their `worklist.json` until authored), and a word is "new" only in its first chapter.
+Write `kapitel_N/worklist.json` (A2/B1 format: `verdict` NEW / NEW-SENSE / SKIP, `reason`, suggested `german_field` qualifier, `merged_fem` for m/f pairs, `unsuspend_a1` list). Build it with `python3 A2/scripts/build_worklist.py <L> N`: bold rows + your hand-judged verdicts from `<L>/wordlist_glosser/dedup_verdicts.json` + automatic m/f pairing (`der X` immediately followed by `die Xin, -nen`, umlauts folded). The verdict file is the audit trail of every skip / new-sense call — publish it.
 
 ## Phase 4 — Authoring (parallel agents, one per chapter)
 Each agent gets its `worklist.json`, `snapshot.json`, an existing finished chapter (`A2/wordlist_glosser/kapitel_1/vocab.json`) as the format reference, and these rules:
 - **Grep the snapshot itself** for synonyms, gender pairs, `sein`/reflexive variants, compounds — report any extra dupes it finds instead of authoring them.
+- **No two notes may share an English gloss** — the English→German card would have two right answers. Transcription agents list same-gloss pairs (B1-K4 `fair`/`gerecht`, K3 `Speise`/`Nahrungsmittel`); authoring adds a usage/register hint to each English. Phase 7 checks this across all levels.
+- **No German in `English`.** The English→German front shows only `English`, so "to count (numbers: bis zehn zählen)" gives the answer away. Usage hints go in English; collocations (`im Durchschnitt = on average`) go in the examples or `Pronunciation_Tip`. B1 K1–8 shipped ~36 such leaks before this rule was in the brief (fixed 2026-12-08).
 - Nouns: article + plural in `German` (`die Flasche, -n`). Verbs: `Part_of_Speech` "verb", `Conjugation_Forms` = `3sg · Prät · Perf` (shown on both backs, never on the English→German front).
 - 2–3 natural example sentences, reusing earlier-level vocab; #1 always visible, #2/#3 collapsible.
-- `IPA` authored (not scraped); `Pronunciation_Tip` only where English speakers slip.
+- `IPA` authored (not scraped); `Pronunciation_Tip` is a short learner tip (A2 99%, B1 ~90% filled: pronunciation trap, stress, false friend, irregular forms, register, collocations).
 - **Correct book errors** on the card and list them (A2 had swapped genders, wrong glosses, German text in the English column) — they go into `CLAUDE.md`.
 - Grammar: `Question` = practical question, `Rule` = short red rule (3–5 lines), examples, `Notes`. When a topic was taught piecemeal across chapters/levels, make **one consolidation card with a table image** at the chapter that completes it, instead of fragments.
 - Output `vocab.json`, `grammar.json` with the exact deck/tags/`Chapter` from the conventions table.
@@ -111,18 +117,20 @@ Each agent gets its `worklist.json`, `snapshot.json`, an existing finished chapt
 ```
 python3 scripts/fetch_commons_audio.py kapitel_N/audio_words.txt --outdir <L>/wordlist_glosser/kapitel_N/audio
 ```
-Batches Wikimedia Commons `File:De-<Wort>.ogg` lookups (50/request), writes `attribution.json` **before** downloading, backs off on 429s. A2 got 811/827 native. Misses (multi-word expressions, abbreviations) → edge-tts `de-DE-KatjaNeural` at `rate="-10%"`. Put `[sound:...]` tags into `vocab.json` directly — no post-creation audio pass. Set `WIKIMEDIA_CONTACT` in the environment if a contact is wanted in the User-Agent.
+Batches Wikimedia Commons `File:De-<Wort>.ogg` lookups (50/request), writes `attribution.json` **before** downloading, honours `Retry-After` on 429s, paces 2s per file. A2 got 811/827 native. Lookup tries `De-<Wort>.ogg`, then `.oga` for misses (same Ogg container; saved under the `.ogg` name, original title kept as `commons_file` in attribution.json) — B1-K2 found Gefahr and genügen only as .oga.
+**Run it centrally, ONE instance at a time — never inside parallel chapter agents.** The lookup API is fine in parallel, but upload.wikimedia.org throttles the whole IP: on 2026-12-08 four B1 authoring agents downloading at once got `429 Too many requests` with `Retry-After: 600` and managed 6 files in 12 minutes. Authoring agents may run the lookup (`--no-download`) to learn which words are found, set `Audio` to the `De-<Wort>.ogg` names from `attribution.json`, and leave the files to a single sequential download pass afterwards. Misses (multi-word expressions, abbreviations) → **Gemini TTS** (user decision 2026-12-08, replaces edge-tts Katja): `python3 scripts/gemini_tts.py jobs.json --outdir <dir>` — `gemini-3.8-flash-tts`, voice Kore, `languageCode de-DE`, key `GEMINI_API_KEY` from the gitignored `.env`. Jobs are `[{text, file: de_gemini_<slug>.mp3, german}]`; `spoken_text()` strips forms/qualifiers, but hand-override abbreviations (`usw.` → "und so weiter", `Pkw` → "der PKW"). **Send only the German** — an instruction in the prompt ("Sprich auf Hochdeutsch: …") is read aloud (8 s clips). ~35 audio tokens/word; existing files are never regenerated; usage logged to `gemini_tts.json` beside the clips. Generate them centrally after the Commons pass, not in authoring agents. Put `[sound:...]` tags into `vocab.json` directly — no post-creation audio pass. **`WIKIMEDIA_CONTACT` is effectively required**: without a contact in the User-Agent, upload.wikimedia.org allowed ~4 files per 10 minutes (B1, 2026-12-08); with it, 33 files in 90 s and zero 429s. It lives in the gitignored `.env` (user-approved); export it for the run without sourcing the whole file: `export WIKIMEDIA_CONTACT="$(grep '^WIKIMEDIA_CONTACT=' .env | cut -d= -f2-)"`.
 
 ## Phase 6 — Images (script) — mainly concrete nouns
 Pictures bind the German word straight to the thing, and concrete nouns (*Zelt*, *Gepäck*, *Fahrrad*) benefit most.
 1. Score every word: `C` concreteness 0–3, `F` usefulness 0–2, +3 contrast pair (image both or neither), −2 homonym; `score = C*10 + F*2 + pair − pen`. Cut where C drops 2 → 1. Target ~30% (up to 50% for image-rich chapters); A2 landed at 31%.
 2. `kapitel_N/image_words.json`: `{German field: search query in the German *sense*}` (e.g. "park bench wooden", not "Bank").
-3. `python3 scripts/fetch_images.py <L>/wordlist_glosser/kapitel_N --prefix <L>K<N>` — top Openverse result, Wikimedia fallback, **no vision QA per image** (2026-07-13 cost decision). It re-encodes WebP/GIF to JPEG, refuses SVG, keeps files ≤ 1MB.
+3. **Vetted sourcing (user decision 2026-12-08: checking is worth it).** Per word up to 3 candidates — Openverse top result, then a rephrased query / next result, then Wikimedia Commons; view only a ≤256px thumbnail of each (never the full image), accept the first that unambiguously shows the sense with one clear subject and no giveaway English text. Run it as background agents, one per batch of chapters (B1: two, K1–6 and K7–12), briefed to judge ~12 thumbnails per labelled contact sheet (one view per sheet). Pexels / Pixabay first when `PEXELS_API_KEY` / `PIXABAY_API_KEY` are in `.env` (user OK'd them 2026-12-08). Send the `WIKIMEDIA_CONTACT` User-Agent **only to `*.wikimedia.org`** — every other host gets the generic UA. Strip `?utm_…` query strings from Commons URLs before any extension check (A2 round 2 lost seven words to this), and treat Openverse 5xx/timeouts (~12 s/query, frequent 504s) as retry-later, not "no result". No identifiable real public figures (A2 round 2 picked a real president for *Politiker*). A2 round 2: +83 images, 31% → 41%, 1.46 attempts per accept. Wikimedia thumbnails: request a standard width (960; list at https://w.wiki/GHai) — API requests for other widths are rounded up to the next standard size.
+   Unvetted fallback (old 2026-07-13 policy, for speed): `python3 scripts/fetch_images.py <L>/wordlist_glosser/kapitel_N --prefix <L>K<N>` — top Openverse result, Wikimedia fallback, **no vision QA per image** (2026-07-13 cost decision). It re-encodes WebP/GIF to JPEG, refuses SVG, keeps files ≤ 1MB.
 4. `<img src="...">` into the `Image` field (German→English back only, ~340px).
 
 ## Phase 7 — Verify (Claude)
 - `verify_chapter.py` for all 12: fields present, required non-empty, every `[sound:]`/`<img>` resolves to a real file, verbs have real `Conjugation_Forms`, images ≤ 1MB, deck/tags/`Chapter` exact.
-- `dupe_audit.py` + `dupe_triage.py` across **all levels**: fix every **COLLISION** (identical front, different answer); review REDUNDANT/SYNONYM; SPLIT is a deliberate sense-split.
+- `python3 A2/scripts/dupe_audit.py --level <L>` then `dupe_triage.py --level <L>` (new level vs every earlier level in the snapshot): fix every **COLLISION** (identical front, different answer) and every **SAME-ENGLISH** pair (identical English on two fronts → the English→German card has two right answers; also checked within a chapter); review REDUNDANT/SYNONYM (B1 K1–4: all word-family relatives, e.g. möglich/möglichst — fine); SPLIT is a deliberate sense-split.
 - Spot-read ~5 notes per chapter for unnatural sentences or IPA errors.
 
 ## Phase 8 — Anki write session (the ONLY step that needs Anki open)

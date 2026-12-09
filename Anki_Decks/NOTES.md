@@ -90,6 +90,16 @@ Why the two-step (rename + prune) dance on the exported file rather than the liv
 
 Full export of the personal **Learning German A2** deck (all `Kapitel 1–12` Vocabulary + Grammar subdecks, 882 notes / 1,709 cards, all media), `includeSched: false`. Internally renamed to **German A2 Vocab** with the same exported-file-only rename step as above (`OLD = "Learning German A2"`, `NEW = "German A2 Vocab"`). A2 has no leech-suspended cards as of 2026-12-08, so no pruning was needed; if that changes, prune exactly as for A1.
 
-Both files were last regenerated 2026-12-08 from the 2026-08-13 exports in `Anki_Decks/share/` (gitignored — raw, un-renamed, A1 still containing leeches). Leech card IDs were read from a read-only copy of the local `collection.anki2`, not via AnkiConnect.
+The A2 file was regenerated **2026-12-09** straight from the live deck, picking up the hand-vetted second image round (+81 images, 256 → 337) and the 16 non-Commons audio clips now being Gemini TTS instead of edge-tts Katja. Note and card counts are unchanged.
 
-Kapitel 10–12 subdecks are named `Kapitel_10` etc. (A2) / `Kapitel_ 10`, `Kapitel_11`, `Kapitel_12` (A1) in the live collection and therefore in the exports — deliberate, so Anki sorts them after Kapitel 9.
+The A1 file was last regenerated 2026-12-08 from the 2026-08-13 export in `Anki_Decks/share/` (gitignored — raw, un-renamed, still containing leeches). Leech card IDs were read from a read-only copy of the local `collection.anki2`, not via AnkiConnect. (8 A1 TTS clips have since been swapped to Gemini in the live collection only; the A1 file doesn't have them yet.)
+
+---
+
+# German_B1_Vocab.apkg
+
+Full export of the personal **Learning German B1** deck (all `Kapitel 1–12` Vocabulary + Grammar subdecks, 927 notes / 1,799 cards = 872 vocabulary + 55 grammar notes, all media), `includeSched: false`. Internally renamed to **German B1 Vocab** with the same exported-file-only rename step as above (`OLD = "Learning German B1"`, `NEW = "German B1 Vocab"`). B1 is bold-only with nothing suspended and no reserve deck, so no leech pruning was needed. First exported 2026-12-09.
+
+---
+
+Kapitel 10–12 subdecks are named `Kapitel_10` etc. (A2 and B1) / `Kapitel_ 10`, `Kapitel_11`, `Kapitel_12` (A1) in the live collection and therefore in the exports — deliberate, so Anki sorts them after Kapitel 9.

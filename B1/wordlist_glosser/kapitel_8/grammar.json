@@ -1,0 +1,66 @@
+{
+ "deck": "Learning German B1::Kapitel 8 - Grammar",
+ "model": "LG-Grammar",
+ "tags": [
+  "B1_Kapitel_8",
+  "Netzwerk_B1",
+  "grammar"
+ ],
+ "notes": [
+  {
+   "Chapter": "B1-8",
+   "Question": "How do you say \"both … and\", \"not only … but also\", \"either … or\" and \"neither … nor\" in German?",
+   "Rule": "<b>sowohl</b> … <b>als auch</b> = both … and<br><b>nicht nur</b> …, <b>sondern auch</b> = not only …, but also<br><b>entweder</b> … <b>oder</b> = either … or<br><b>weder</b> … <b>noch</b> = neither … nor — already negative: <b>no</b> nicht / kein!<br>The second part (als auch, sondern auch, oder, noch) never changes the word order.",
+   "Example1_DE": "Musik hilft sowohl beim Lernen als auch beim Entspannen.",
+   "Example1_EN": "Music helps both with studying and with relaxing.",
+   "Example2_DE": "Ich habe weder Hunger noch Durst – ich bin nur müde.",
+   "Example2_EN": "I'm neither hungry nor thirsty – I'm just tired.",
+   "Notes": "New at B1 — no earlier card covers these <b>zweiteilige Konnektoren</b> (two-part connectors); they work like und / oder / aber (A1) with a partner word in front. Most often they link two words or phrases: sowohl Kinder als auch Erwachsene. Linking two whole clauses: <b>entweder</b> can stand before the subject or take the verb straight after it — Entweder <b>du rufst</b> an, oder … / Entweder <b>rufst du</b> an, oder …; <b>weder</b> at the start takes the verb straight after it: Weder <b>habe</b> ich Zeit, noch <b>habe</b> ich Lust. Verb agreement: sowohl Anna als auch Ben <b>kommen</b> (plural); with entweder … oder / weder … noch the verb agrees with the nearer subject. Watch the English trap: \"I don't have either …\" = Ich habe <b>weder</b> … <b>noch</b> … (not *nicht entweder*). For weighing up two sides, see the zwar … aber / einerseits … andererseits card.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-8",
+   "Question": "How do you weigh up pros and cons — \"It's true it's old, but …\" or \"On the one hand …, on the other hand …\"?",
+   "Rule": "<b>zwar</b> …, <b>aber</b> … = admittedly / it's true …, but … (you concede a point, then the important one follows)<br><b>einerseits</b> …, <b>andererseits</b> … = on the one hand …, on the other hand … (two sides of equal weight)<br>zwar, einerseits, andererseits are adverbs: at the start of a clause the <b>verb comes straight after</b> them. aber sits in position 0.",
+   "Example1_DE": "Das Krankenhaus ist zwar alt, aber die Pfleger sind sehr freundlich.",
+   "Example1_EN": "The hospital is old, it's true, but the nurses are very friendly.",
+   "Example2_DE": "Einerseits hilft das Schmerzmittel, andererseits macht es mich sehr müde.",
+   "Example2_EN": "On the one hand the painkiller helps, on the other hand it makes me very tired.",
+   "Notes": "Positions: zwar usually comes after the verb — Das Zimmer <b>ist zwar</b> klein, aber es ist ruhig; at the start: <b>Zwar ist</b> das Zimmer klein, aber … andererseits also works alone at the start of a new sentence (= on the other hand): Das ist teuer. <b>Andererseits ist</b> es sehr praktisch. Common combination: einerseits …, andererseits <b>aber</b> … Builds on B1-K1's obwohl / trotzdem card: zwar … aber says the same thing in two main clauses — Obwohl das Zimmer klein ist, gefällt es mir. = Das Zimmer ist zwar klein, aber es gefällt mir. Don't confuse with <b>und zwar</b> (= namely, to be precise): Ich komme morgen, und zwar um acht. Typical B1 opinion text: Einerseits …, andererseits … Ich finde aber, dass …",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-8",
+   "Question": "How do you say \"You don't need to come\" or \"You only need to ring\" — without müssen?",
+   "Rule": "<b>nicht brauchen + zu + Infinitiv</b> = nicht müssen (don't have to)<br><b>nur brauchen + zu + Infinitiv</b> = nur müssen (only have to)<br>brauchen is conjugated in position 2; the infinitive with <b>zu</b> goes to the end:<br>Du brauchst nicht <b>zu kommen</b>. = Du musst nicht kommen.",
+   "Example1_DE": "Sie brauchen keine Angst zu haben, die Untersuchung tut nicht weh.",
+   "Example1_EN": "You don't need to be afraid – the examination doesn't hurt.",
+   "Example2_DE": "Wenn Sie etwas möchten, brauchen Sie nur zu klingeln.",
+   "Example2_EN": "If you'd like anything, you only need to ring.",
+   "Notes": "Only with a negative (nicht, kein, nie) or a limiting word (nur, erst, bloß) — never in a plain positive sentence: say Du <b>musst</b> kommen, not *Du brauchst zu kommen*. Separable verbs put zu in the middle: Du brauchst nicht an<b>zu</b>rufen. In everyday speech many people drop the zu (Du brauchst nicht kommen) — fine in conversation, but write it with zu. Builds on the zu + Infinitiv from A2-K4. Trap from A1-K5: nicht müssen ≠ nicht dürfen — Du <b>brauchst</b> nicht zu kommen (you don't have to) vs. Du <b>darfst</b> nicht kommen (you mustn't / you're not allowed to). brauchen + noun keeps its A1 meaning: Ich brauche ein Schmerzmittel.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-8",
+   "Question": "Why do Germans say \"Ich putze mir die Zähne\" — and not \"Ich putze meine Zähne\"?",
+   "Rule": "For your own body (and clothes), German uses a <b>dative pronoun + der/die/das</b> instead of a possessive:<br>Ich wasche <b>mir die</b> Hände. · Er kämmt <b>sich die</b> Haare.<br>Ich habe <b>mir das</b> Bein gebrochen. = I broke my leg.<br>Only ich and du change (mir, dir); sich, uns, euch stay the same.",
+   "Example1_DE": "Ich habe mir beim Sport die Schulter verletzt.",
+   "Example1_EN": "I hurt my shoulder doing sport.",
+   "Example2_DE": "Die Pflegerin kämmt dem alten Mann die Haare.",
+   "Example2_EN": "The carer combs the old man's hair.",
+   "Notes": "Builds on A2-K5 (ich stelle mich vor / ich stelle mir … vor): the reflexive pronoun turns dative because the body part is the accusative object. Compare: Ich wasche <b>mich</b> (all of me — Akk.) vs. Ich wasche <b>mir</b> die Haare (Dat. + body part). It works for other people too, with a normal dative: Der Arzt hat <b>ihm</b> den Arm verbunden. Everyday list: sich die Zähne putzen, sich die Haare waschen / kämmen / föhnen, sich die Hände eincremen, sich die Nase putzen, sich das Bein brechen, sich den Fuß verletzen, sich die Jacke anziehen. *Meine Zähne putzen* isn't wrong, but it sounds foreign. Same idea as A1's Mir tut <b>der</b> Kopf weh.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-8",
+   "Question": "A word is on the tip of your tongue — what do you say while you're searching for it?",
+   "Rule": "Buy time: <b>Wie heißt das noch mal?</b> · <b>Es liegt mir auf der Zunge.</b><br>Admit it: <b>Ich komme gerade nicht drauf.</b> · <b>Da bin ich (leider) überfragt.</b><br>Describe it: <b>Das ist so ein Ding / Gerät, mit dem man …</b><br>Rephrase: <b>Mit anderen Worten …</b> · <b>Ich meine …</b>",
+   "Example1_DE": "Wie heißt das noch mal? Es liegt mir auf der Zunge … ach ja, die Fernbedienung!",
+   "Example1_EN": "What's it called again? It's on the tip of my tongue … oh yes, the remote control!",
+   "Example2_DE": "Ich komme nicht auf das Wort – das ist so ein Gerät, mit dem man den Blutdruck misst.",
+   "Example2_EN": "I can't think of the word – it's a sort of device you measure blood pressure with.",
+   "Notes": "Uses this chapter's <b>kommen auf + Akk.</b> (Ich komme nicht auf seinen Namen → spoken: Ich komme nicht <b>drauf</b>) and <b>die Worte</b> (mit anderen Worten). <b>überfragt sein</b> = not to know the answer to a question (polite and a bit self-deprecating): Wo die Notaufnahme ist? Da bin ich leider überfragt. Asking others: Weißt du noch, wie … heißt? Woran denkst du? Describing with a relative clause (A2-K12): ein Gerät, <b>mit dem</b> man …; eine Person, <b>die</b> …; ein Ort, <b>wo</b> … Memory tip from the chapter: unusual pictures and stories stick better — ungewöhnliche Bilder merkt man sich leichter.",
+   "Image": ""
+  }
+ ]
+}

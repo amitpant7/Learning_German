@@ -1,5 +1,5 @@
 {
- "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band",
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; round 2 (2026-12-08): vetted, up to 3 candidates per word, thumbnails <=256px",
  "words": {
   "der Bauernhof, \"-e": {
    "query": "farm barn cows",
@@ -204,6 +204,132 @@
    "url": "https://live.staticflickr.com/74/188836814_8fc8f2b63f_b.jpg",
    "license": "by-nc-nd",
    "source": "flickr"
+  },
+  "aus|packen": {
+   "query": "unpacking suitcase",
+   "file": "A2K10_auspacken.jpg",
+   "url": "https://live.staticflickr.com/152/412165857_df29e21ccc_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
+  },
+  "das Haustier, -e": {
+   "query": "pet cat and dog at home",
+   "file": "A2K10_Haustier.jpg",
+   "url": "https://live.staticflickr.com/7215/7172648717_36138d0638.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "das Poster, -": {
+   "query": "poster on bedroom wall",
+   "file": "A2K10_Poster.jpg",
+   "url": "https://live.staticflickr.com/17/23508414_5e1b792609_b.jpg",
+   "license": "by-nc",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "das Stockwerk, -e": {
+   "query": "apartment building floors storeys",
+   "file": "A2K10_Stockwerk.jpg",
+   "url": "https://live.staticflickr.com/8560/8750799951_e6a12f98d4_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "das Zuhause, -": {
+   "query": "cozy home living room",
+   "file": "A2K10_Zuhause.jpg",
+   "url": "https://live.staticflickr.com/3096/2340953610_4107b5e006.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "der Lärm (Sg.)": {
+   "query": "loud noise covering ears",
+   "file": "A2K10_Lärm.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/53/Let%27s_get_loud_%286072770839%29.jpg/1280px-Let%27s_get_loud_%286072770839%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY-SA 2.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "round": 2
+  },
+  "einsam": {
+   "query": "lonely person alone bench",
+   "file": "A2K10_einsam.jpg",
+   "url": "https://live.staticflickr.com/117/315728765_910d63f019_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "ein|ziehen": {
+   "query": "moving into new apartment boxes",
+   "file": "A2K10_einziehen.jpg",
+   "url": "https://live.staticflickr.com/6004/5923657097_bf9002e523_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "hängen (Wo? + D.)": {
+   "query": "picture hanging on wall",
+   "file": "A2K10_hängen_Wo.jpg",
+   "url": "https://live.staticflickr.com/4029/4304581412_f424b2e6d1_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "hängen (Wohin? + A.)": {
+   "query": "hanging lanterns in tree",
+   "file": "A2K10_hängen_Wohin.jpg",
+   "url": "https://live.staticflickr.com/1152/1475032698_7388a1d6f4.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
+  },
+  "legen": {
+   "query": "putting book on table",
+   "file": "A2K10_legen.jpg",
+   "url": "https://live.staticflickr.com/3435/3266494801_b4afca26d6.jpg",
+   "license": "by-nc",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "nass": {
+   "query": "wet dog dripping water",
+   "file": "A2K10_nass.jpg",
+   "url": "https://live.staticflickr.com/3247/2879794262_7dd856cd02_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
+  },
+  "stinken": {
+   "query": "person holding nose bad smell",
+   "file": "A2K10_stinken.jpg",
+   "url": "https://live.staticflickr.com/1459/24445365953_a0299f6fce_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "weg|laufen": {
+   "query": "dog running away",
+   "file": "A2K10_weglaufen.jpg",
+   "url": "https://live.staticflickr.com/2290/2252948519_dca8d2470a_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
   }
  },
  "skipped_c1_band": [

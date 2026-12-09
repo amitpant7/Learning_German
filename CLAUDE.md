@@ -276,6 +276,7 @@ Accept the consequence: some images will be wrong-sense, cluttered, or otherwise
 | `slow_down_katja_audio.py` | Regenerates existing `de_katja_*.mp3` files at 0.9x speed (`rate="-10%"`) for clarity — same filenames, so no Anki note update needed, just overwrites media. Run 2026-07-20 over all 381 active edge-tts words (see Next Steps) |
 | `A2/scripts/fetch_commons_audio.py` | Batch Commons `De-<Wort>.ogg` lookup + download. Writes `attribution.json` **before** downloading and retries 429s with exponential backoff (5s→600s), so a rate-limited run resumes instead of losing the API index. Replaces all Wiktionary scraping |
 | `A2/scripts/fetch_images.py` | Openverse top-result image fetch (Wikimedia fallback). Sniffs magic bytes: re-encodes WebP/GIF to JPEG and refuses SVGs — a `.jpg` URL often serves neither, and Anki won't render it |
+| `A2/scripts/gemini_tts.py` | Gemini TTS fallback (replaced edge-tts Katja 2026-12-08) for headwords with no Commons recording. Jobs JSON `[{text, file, german}]` → mp3; skips existing files, logs token usage to `gemini_tts.json`. Key from gitignored `.env`, never printed |
 | `A2/scripts/extract_rows.py` | `render` / `lines` for the rasterized A2 PDF; stroke-width bold detection (see A2 section) |
 | `A2/scripts/dupe_audit.py` + `dupe_triage.py` | Cross-level duplicate audit. Inverted-index blocking on 4 signals (identical headword / morphological stem / shared audio file / English-gloss overlap), then triage into COLLISION (identical card front — must fix), REDUNDANT, SYNONYM, and SPLIT (deliberate sense-splits, suppressed). Run before any bulk write |
 | `A2/scripts/verify_chapter.py` | Schema + media check for an authored chapter: all 15/9 fields present, required ones non-empty, every `[sound:]`/`<img>` resolves to a real file, verbs carry Conjugation_Forms, no images >1MB |
@@ -319,6 +320,8 @@ Source: `A2/NWn_A2_Glossar_Englisch.pdf` — 12 chapters, 37 pages (K1 pp.1–2,
 | 11 | Wie die Zeit vergeht! | 53 | 5 | 17 | 52/53 |
 | 12 | Gute Unterhaltung! | 47 | 4 | 14 | 47/47 |
 
+**Image round 2 (vetted, 2026-12-08/09): +81 → 337 images (41%)** — Politiker dropped (identifiable real public figure, user decision), bluten held back pending the user's call (graphic); `A2/wordlist_glosser/image_round2.json` has accepted + rejected with reasons. **The 16 Katja clips below were replaced with Gemini TTS on 2026-12-09** (plus 8 A1 ones).
+
 **Audio: 811/827 (98.1%) real human Wikimedia Commons recordings.** Only 16 words fell back to edge-tts Katja — all multi-word expressions or abbreviations Commons has no file for (aus sein, weg sein, dabei haben, hin und zurück, so … wie, was für ein, usw., Pkw, Kunsterziehung, Band, super, Schrift, schriftlich, quer, schimpfen, einverstanden sein). Images 256 (31%).
 
 **Pipeline that produced it** (reusable for B1): 11 parallel transcription agents → central ordered dedup → per-chapter `worklist.json` → 12 parallel authoring agents → central verify → single Anki write session. Chapter dirs hold `transcription.json`, `worklist.json`, `vocab.json`, `grammar.json`, `image_words.json`, `audio_words.txt`, `audio/`, `img_candidates/`.
@@ -337,9 +340,38 @@ Source: `A2/NWn_A2_Glossar_Englisch.pdf` — 12 chapters, 37 pages (K1 pp.1–2,
 
 A1 + A2 pushed to GitHub: `Anki_Decks/German_A1_Vocab.apkg` regenerated from the 2026-08-13 export (now 1,098 notes / 2,073 cards, 898/907 vocab with real human audio after the Commons backfill, 31 leech cards pruned) and new `Anki_Decks/German_A2_Vocab.apkg` (882 / 1,709). README covers both levels; A1 counts corrected (907 active, 387 reserve, 85 images — the old "110 images" figure was wrong). Intermediate pipeline outputs (renders, transcriptions, worklists, snapshots, staged media, backups) are gitignored — only finished per-chapter data is published. Wikimedia contact info now comes from the `WIKIMEDIA_CONTACT` env var, not hard-coded in the A2 fetch scripts.
 
-## B1 – Netzwerk neu B1 (started 2026-12-08)
+## B1 – Netzwerk neu B1 (started 2026-12-08) — LIVE in Anki 2026-12-09
 
-Source: `B1/NWn_B1_Glossar_Englisch.pdf` (45 pp., copy-protected exactly like A2 — ~340 text chars + ~220 SMask image tiles per page). `A2/scripts/extract_rows.py --pdf` works unchanged (p1: 45 lines, 31 bold, same 1.08 / 1.9–2.4pt stroke widths). Chapter headers on pp. 1, 4, 7, 11, 16, 20, 23, 27, 32, 35, 39, 42 (y-positions still to be measured). Workflow: the `process-new-level` skill. A2 image round 2 (vetted, up to 3 candidates/word, target +5–10%) running separately → `A2/wordlist_glosser/image_round2.json`, to be merged into vocab.json + Anki in the next Anki session.
+Source: `B1/NWn_B1_Glossar_Englisch.pdf` (45 pp., copy-protected exactly like A2 — SMask glyph tiles, no text layer). Same A2 pipeline and scripts (`A2/scripts/*` with `--level B1`), driven by the `process-new-level` skill. Target decks `Learning German B1::Kapitel N - Vocabulary` / `- Grammar`, **K10–12 as `Kapitel_10`/`_11`/`_12`** from the start. Tags `B1_Kapitel_N` + `Netzwerk_B1`; Chapter field `B1-N`. Scope: **bold-only**, all 12 chapters (user-confirmed).
+
+**Bold threshold raised 1.30 → 1.45pt** (`extract_rows.py`): B1's regular text sometimes measures 1.38pt (false bold on Süßes, Salsa); bold is still 1.9–2.4pt, the bold-verb `|` bar 1.57pt. Re-running A2 at 1.45 changes 0 of 1,992 lines. Chapter boundaries (page, PDF y from the bottom): K5 p16 y<729.7 · K6 p20 y<299.6 · K7 p23 y<186.0 · K8 p27 y<211.6 · K9 p32 y<704.7 · K10 p35 y<251.4 · K11 p39 y<324.5 · K12 p42 y<338.4 (K1–4 in `kapitel_N/lines_pages.json`). Spillover past the header is the norm again.
+
+| K | Theme | Vocab | Grammar | Images | Commons audio |
+|---|---|---|---|---|---|
+| 1 | Gute Reise! | 68 | 4 | 20 | 68/68 |
+| 2 | Das ist ja praktisch! | 79 | 4 | 19 | 78/79 |
+| 3 | Veränderungen | 99 | 5 | 22 | 99/99 |
+| 4 | Arbeitswelt | 91 | 5 | 18 | 91/91 |
+| 5 | Umweltfreundlich? | 95 | 5 | 22 | 94/95 |
+| 6 | Blick nach vorn | 52 | 4 | 13 | 52/52 |
+| 7 | Zwischenmenschliches | 83 | 5 | 16 | 83/83 |
+| 8 | Rund um Körper und Geist | 73 | 5 | 18 | 67/73 |
+| 9 | Kunststücke | 64 | 4 | 18 | 63/64 |
+| 10 | Miteinander | 73 | 5 | 21 | 73/73 |
+| 11 | Stadt, Land, Fluss | 46 | 5 | 10 | 45/46 |
+| 12 | Geld regiert die Welt? | 49 | 4 | 11 | 47/49 |
+| **Σ** | | **872** | **55** | **208 (24%)** | **860/872 (98.6%)** |
+
+**What changed from A2:**
+- **Gemini TTS replaces edge-tts Katja** for the misses (`A2/scripts/gemini_tts.py`, `gemini-3.8-flash-tts`, voice Kore, de-DE). B1 needed only 12 clips (mostly two-part conjunctions: entweder … oder, je … desto, zwar … aber). Send **only** the German text — any instruction in the prompt gets read aloud. ~35 audio tokens per word. The same pass made Gemini replacements for 24 live A1/A2 Katja clips (`pending_anki/audio_swaps.json`).
+- **Commons downloads need `WIKIMEDIA_CONTACT`** in the User-Agent (gitignored `.env`): without it ~4 files/10 min, with it ~33/90 s and no 429s. Send it **only to `*.wikimedia.org`** — other hosts (Openverse, Flickr) get a generic UA. (Both B1 image agents sent it to Openverse/Flickr for ~50 words before this was corrected.)
+- **Images vetted again** (the A1 no-QA rule doesn't apply): up to 3 candidates per word, judged on ≤256px thumbnails in ~12-per-sheet contact sheets; reject wrong sense, readable English answer text, dominant watermarks, identifiable real public figures. 208 accepted, ~1.75 attempts per accept; sources Openverse (mostly Flickr) + Wikimedia Commons. No Pexels/Pixabay keys yet. Weak accepts worth revisiting: Backofen, Margarine, Notaufnahme, Menü, Frisur, Schulter, Bundestag.
+- **No German in the English field** — the E→G card front shows only `English`, so a gloss like `to discuss (diskutieren)` gives the answer away. 45 such leaks fixed after authoring; now a Phase 4 rule in the skill.
+- **`dupe_audit.py` / `dupe_triage.py` take `--level`** and have a SAME-ENGLISH signal (two notes with identical English = an unanswerable E→G card). B1 result: 0 COLLISION, 0 SAME-ENGLISH, 10 REDUNDANT (fine word-family pairs), 31 SYNONYM.
+- **Overlapping grammar cards go to the EARLIER chapter** (user decision 2026-12-08): K12's discussion turn-taking card was merged into K11 card 4 and removed from K12.
+- **Same-sense A1-reserve hits are unsuspended, not re-authored**: vorbei sein (A1-K10), circa (A1-K3), die Rolle, bewegen (A1-K8) — triggered by B1 K1/K1/K6/K9 — were moved from `Suspended - German` back to their A1 chapter decks and unsuspended (2026-12-09).
+
+**Anki write session done 2026-12-09:** 24 decks created and diffed against the JSON `deck` fields → `create_notes.py` per chapter (0 failures) → storeMediaFile (1,063 unique files: 855 audio — some notes share a recording — + 208 images) → live verify: **927 notes / 1,799 cards**, tag search finds the same 1,799 (no orphans), 0 suspended, every referenced media file present → sync. Same session: the 4 A1 unsuspends, 24 live A1/A2 Katja clips swapped to Gemini (each read back), and the A2 image round 2 (see A2 section).
 
 ## Next Steps
 - [x] Kapitel 11–12 Wortnetz word map — done 2026-07-14 (`word_maps/wortnetz_k11_12.html` → `Wortnetz_Kapitel11-12.pdf`), closes the ziehen-family and oben/unten threads the K8–10 map left open

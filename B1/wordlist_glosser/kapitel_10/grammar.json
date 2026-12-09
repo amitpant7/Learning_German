@@ -1,0 +1,66 @@
+{
+ "deck": "Learning German B1::Kapitel_10 - Grammar",
+ "model": "LG-Grammar",
+ "tags": [
+  "B1_Kapitel_10",
+  "Netzwerk_B1",
+  "grammar"
+ ],
+ "notes": [
+  {
+   "Chapter": "B1-10",
+   "Question": "How do you say what IS DONE when it doesn't matter who does it — \"The rubbish is collected on Mondays\", \"The children are looked after by volunteers\"?",
+   "Rule": "Passive = <b>werden</b> (position 2) + <b>Partizip II</b> (at the end):<br>Der Müll <b>wird</b> montags <b>abgeholt</b>. · Die Kinder <b>werden</b> <b>betreut</b>.<br>The object of the active sentence becomes the subject: Man holt <b>den Müll</b> ab → <b>Der Müll</b> wird abgeholt.<br>Who does it (only if it matters): <b>von</b> + Dativ — <b>von</b> freiwilligen Helfern.",
+   "Example1_DE": "In unserem Verein werden die Kinder nachmittags von Jugendlichen betreut.",
+   "Example1_EN": "In our club the children are looked after by teenagers in the afternoons.",
+   "Example2_DE": "Wo werden hier eigentlich die alten Batterien entsorgt?",
+   "Example2_EN": "Where are old batteries actually disposed of around here?",
+   "Notes": "New at B1. The passive puts the action in focus, not the person — you'll meet it constantly in news, rules, recipes and descriptions of processes: Zuerst <b>wird</b> das Fleisch <b>gewürzt</b>, dann <b>wird</b> es <b>gebraten</b>. Only verbs with an accusative object make a normal passive. In everyday speech Germans often use <b>man</b> instead: Man holt den Müll montags ab = Der Müll wird montags abgeholt. The doer takes <b>von</b> + D. (Das Projekt wird <b>von der Stadt</b> finanziert); a cause or means can take <b>durch</b> + A. (<b>durch Spenden</b> finanziert). It's the same werden as the future (A2-K11, B1-K6) — the second verb tells you which: + Infinitiv = future, + Partizip II = passive (see this chapter's werden overview card).",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-10",
+   "Question": "How do you say what WAS done — \"The treaty was signed in 1957\", \"Our town hall has been rebuilt\"?",
+   "Rule": "Präteritum: <b>wurde</b> + Partizip II — Der Vertrag <b>wurde</b> 1957 <b>unterschrieben</b>.<br>Perfekt: <b>ist</b> + Partizip II + <b>worden</b> — Das Rathaus <b>ist</b> neu <b>gebaut worden</b>.<br>In the passive it's <b>worden</b>, never geworden!<br>ich wurde · du wurdest · er wurde · wir wurden · ihr wurdet · sie wurden",
+   "Example1_DE": "1957 wurde in Rom ein Vertrag zwischen sechs europäischen Ländern unterschrieben.",
+   "Example1_EN": "In 1957 a treaty between six European countries was signed in Rome.",
+   "Example2_DE": "Unser Rathaus ist im Krieg zerstört und danach wieder aufgebaut worden.",
+   "Example2_EN": "Our town hall was destroyed in the war and rebuilt afterwards.",
+   "Notes": "Builds on the passive-present card above. For history, reports and the news, the passive Präteritum (<b>wurde</b> …) is the normal form — and even in speech it's often preferred to the Perfekt because it's shorter. Handy questions: <b>Wann wurde</b> die EU <b>gegründet</b>? <b>Von wem wurde</b> das Bild <b>gemalt</b>? The Perfekt passive always takes <b>sein</b> (because werden does): ist … worden. Compare: Er ist Lehrer <b>geworden</b> (he became a teacher) ↔ Er ist gestern operiert <b>worden</b> (he was operated on yesterday). In a subordinate clause the conjugated verb goes last: …, weil das Rathaus im Krieg zerstört worden <b>ist</b>.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-10",
+   "Question": "How do you state rules and duties — \"Rubbish must be separated\", \"No smoking here\", \"The form can be filled in online\"?",
+   "Rule": "Modal verb (position 2) + Partizip II + <b>werden</b> at the very end:<br>Der Müll <b>muss</b> getrennt <b>werden</b>. · Hier <b>darf</b> nicht geraucht <b>werden</b>.<br>Das Formular <b>kann</b> online ausgefüllt <b>werden</b>.<br>Past: Der Müll <b>musste</b> getrennt <b>werden</b>.",
+   "Example1_DE": "Der Antrag muss bis Freitag im Rathaus abgegeben werden.",
+   "Example1_EN": "The application has to be handed in at the town hall by Friday.",
+   "Example2_DE": "Kinder unter sieben Jahren können leider nicht zugelassen werden.",
+   "Example2_EN": "Unfortunately children under seven can't be admitted.",
+   "Notes": "Typical on signs, in house rules, forms and official letters (compare untersagt sein, B1-K8, and die Vorschrift, this chapter). werden stays as an infinitive at the end — only the modal changes: muss, darf, kann, soll, sollte … Negative bans: Hier darf nicht geparkt werden = No parking here. In a subordinate clause the modal goes to the very end: Ich weiß, dass der Müll getrennt werden <b>muss</b>. The active alternative is <b>man</b> + modal: Man muss den Müll trennen = Der Müll muss getrennt werden.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-10",
+   "Question": "werden, werden, werden — how do you tell \"to become\", \"will\" and \"is being done\" apart?",
+   "Rule": "Look at what goes with it:<br>werden + noun / adjective = <b>to become</b>: Sie wird Ärztin. Es wird kalt.<br>werden + <b>Infinitiv</b> = <b>will</b> (future): Ich werde dich besuchen.<br>werden + <b>Partizip II</b> = <b>passive</b>: Das Haus wird renoviert.<br>Perfekt: ist <b>geworden</b> (became) ↔ ist … <b>worden</b> (passive)",
+   "Example1_DE": "Es wird dunkel, und die Straßenlampen werden eingeschaltet.",
+   "Example1_EN": "It's getting dark, and the street lamps are being switched on.",
+   "Example2_DE": "Ich werde morgen operiert. – Keine Sorge, ich werde dich im Krankenhaus besuchen.",
+   "Example2_EN": "I'm having an operation tomorrow. – Don't worry, I'll visit you in hospital.",
+   "Notes": "Consolidation card — werden has now appeared in all three jobs: A1-K6 (werden = to become), A2-K11 and B1-K6 (werden + Infinitiv = future, prediction) and this chapter's passive. The conjugation is the same for all three: ich werde, du <b>wirst</b>, er/sie/es <b>wird</b>, wir werden, ihr werdet, sie/Sie werden; Präteritum <b>wurde</b>. Only the Perfekt splits: Er ist krank <b>geworden</b> ↔ Er ist operiert <b>worden</b>. And a fourth relative: <b>würde</b> + Infinitiv = would (Konjunktiv II, A2-K11) — Ich würde gern helfen.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-10",
+   "Question": "In Munich you buy Semmeln, in Hamburg Brötchen — which everyday words change across Germany, Austria and Switzerland?",
+   "Rule": "Standard German has regional variants — all correct, all understood:<br><b>Brötchen</b> (north) · <b>Semmel</b> (south, Austria) · Schrippe (Berlin)<br><b>Pflaume</b> (north) · <b>Zwetschge</b> (south, Switzerland) · Zwetschke (Austria)<br><b>Apfelsine</b> (north, older) · <b>Orange</b> (everywhere)<br><b>Marmelade</b> (everyday, Germany) · <b>Konfitüre</b> (labels, Switzerland)",
+   "Example1_DE": "In Wien bestelle ich eine Semmel, in Berlin eine Schrippe und in Hamburg ein Brötchen – und bekomme überall dasselbe.",
+   "Example1_EN": "In Vienna I order a 'Semmel', in Berlin a 'Schrippe' and in Hamburg a 'Brötchen' – and get the same thing everywhere.",
+   "Example2_DE": "Grüß Gott! Ich hätte gern ein Kilo Zwetschgen und zwei Hörnchen, bitte.",
+   "Example2_EN": "Hello! I'd like a kilo of plums and two croissants, please.",
+   "Notes": "This chapter's food words come in regional pairs. More you'll hear in Austria: Topfen (= Quark), Schlagobers (= Schlagsahne), Faschiertes (= Hackfleisch), Marille (= Aprikose), Kipferl (= Hörnchen), Erdapfel (= Kartoffel); in Bavaria and Austria das Hendl (= Hähnchen / Hühnchen), in Switzerland das Poulet. Greetings vary too: Grüß Gott / Servus (south, Austria), Moin (north); Swiss words (Grüezi, Velo, Billett) get their own card in B1-K11. The tag question <b>gell?</b> (south) = <b>ne?</b> (north) = right? You don't need to use them all — just recognise them when you travel. When in doubt, the standard word (Brötchen, Pflaume, Orange, Sahne) is understood everywhere.",
+   "Image": ""
+  }
+ ]
+}

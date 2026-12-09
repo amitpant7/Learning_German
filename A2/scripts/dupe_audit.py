@@ -1,6 +1,8 @@
 #!/usr/bin/env python3
 """
-Robust cross-level duplicate audit (A1 + A2).
+Robust cross-level duplicate audit: a new level's chapters vs every earlier level.
+
+Usage: python3 A2/scripts/dupe_audit.py [--level B1]   (default A2; then dupe_triage.py --level B1)
 
 Cheap cascade of blocking keys -> small candidate set -> ranked by suspicion.
 At ~2k notes the cost is irrelevant; the scarce resource is judgment, so the
@@ -12,11 +14,11 @@ Signals (each near-linear via an inverted index):
   3 GLOSS  shared rare English content word       (Krankenschwester/Krankenpfleger)
   4 AUDIO  same De-*.ogg file referenced          (same spoken word, cosmetic string diff)
   5 MF     feminine -in form whose masculine exists separately
+  6 ENGLISH identical English text -> unanswerable English->German card (checked within a chapter too)
 """
-import json, os, re, sys, collections
+import argparse, json, os, re, sys, collections
 
-GL = "/media/useful/Amit/Learning/Languages/German/A2/wordlist_glosser"
-SP = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
 
 STOP = {"to","the","a","an","of","in","on","at","for","with","be","is","sth","sb","someone",
         "something","hier","here","one","up","out","that","it","and","or","his","her","you",
@@ -50,26 +52,34 @@ def gloss_tokens(e):
     e = re.sub(r"[^a-zA-Z ]", " ", e).lower()
     return {t for t in e.split() if t not in STOP and len(t) > 2}
 
-def load():
+def eng_key(e):
+    return re.sub(r"\s+", " ", re.sub(r"<[^>]+>", " ", e)).strip().lower()
+
+def load(level):
+    """Earlier levels from the snapshot (A2 keeps its original a1_snapshot.json), then this level's chapters."""
+    gl = os.path.join(ROOT, level, "wordlist_glosser")
+    snap_path = os.path.join(gl, "a1_snapshot.json" if level == "A2" else "snapshot.json")
     notes = []
-    snap = json.load(open(os.path.join(GL, "a1_snapshot.json")))
-    for v in snap["vocab"]:
-        notes.append({"src": "A1", "chapter": v["Chapter"] or ",".join(v["tags"]),
+    for v in json.load(open(snap_path))["vocab"]:
+        notes.append({"src": v.get("level", "A1"), "new": False, "chapter": v["Chapter"] or ",".join(v["tags"]),
                       "german": v["German"], "english": re.sub("<[^>]+>", "", v["English"]),
                       "audio": ""})
     for ch in range(1, 13):
-        p = os.path.join(GL, f"kapitel_{ch}", "vocab.json")
+        p = os.path.join(gl, f"kapitel_{ch}", "vocab.json")
         if not os.path.exists(p):
             continue
         for n in json.load(open(p))["notes"]:
-            notes.append({"src": f"A2-K{ch}", "chapter": f"A2-{ch}", "german": n["German"],
+            notes.append({"src": f"{level}-K{ch}", "new": True, "chapter": f"{level}-{ch}", "german": n["German"],
                           "english": n["English"], "audio": n.get("Audio", "")})
-    return notes
+    return notes, gl
 
 def main():
-    notes = load()
-    print(f"corpus: {len(notes)} notes "
-          f"({sum(1 for n in notes if n['src']=='A1')} A1 + {sum(1 for n in notes if n['src']!='A1')} A2)\n")
+    ap = argparse.ArgumentParser()
+    ap.add_argument("--level", default="A2", help="the level being audited against all earlier ones")
+    args = ap.parse_args()
+    notes, gl = load(args.level)
+    print(f"corpus: {len(notes)} notes ({sum(not n['new'] for n in notes)} earlier levels + "
+          f"{sum(n['new'] for n in notes)} {args.level})\n")
 
     idx = collections.defaultdict(list)   # signal -> key -> [i]
     for i, n in enumerate(notes):
@@ -80,6 +90,7 @@ def main():
         m = re.search(r"\[sound:(De-[^\]]+)\]", n["audio"])
         if m:
             idx[("AUDIO", m.group(1))].append(i)
+        idx[("ENGLISH", eng_key(n["english"]))].append(i)
 
     pair_sig = collections.defaultdict(set)
     for (sig, key), ids in idx.items():
@@ -90,12 +101,14 @@ def main():
                 pair_sig[(ids[a], ids[b])].add(sig)
 
     toks = [gloss_tokens(n["english"]) for n in notes]
-    WEIGHT = {"KEY": 5, "STEM": 3, "AUDIO": 4, "GLOSS": 2}
+    WEIGHT = {"KEY": 5, "STEM": 3, "AUDIO": 4, "GLOSS": 2, "ENGLISH": 4}
     scored = []
     for (i, j), sigs in pair_sig.items():
         a, b = notes[i], notes[j]
-        if a["src"] == b["src"] and a["src"] != "A1":
-            continue                            # same A2 chapter: intra-file, already checked
+        if not (a["new"] or b["new"]):
+            continue                            # both from earlier levels: audited when those were built
+        if a["src"] == b["src"]:
+            sigs = sigs & {"ENGLISH"}           # same chapter: only the English->German clash is unchecked elsewhere
         # a single shared gloss word is noise; require real overlap
         if "GLOSS" in sigs:
             inter, union = toks[i] & toks[j], toks[i] | toks[j]
@@ -119,8 +132,8 @@ def main():
         print(f"[{score:>2}] {'+'.join(sigs):<18} {a['src']:<7} {a['german'][:34]:<34} = {a['english'][:28]:<28}")
         print(f"                          {b['src']:<7} {b['german'][:34]:<34} = {b['english'][:28]}")
     json.dump([{"score": s, "signals": sg, "a": a, "b": b} for s, sg, a, b in scored],
-              open(os.path.join(SP, "dupe_candidates.json"), "w"), ensure_ascii=False, indent=1)
-    print(f"\nfull list -> dupe_candidates.json")
+              open(os.path.join(gl, "dupe_candidates.json"), "w"), ensure_ascii=False, indent=1)
+    print(f"\nfull list -> {os.path.relpath(os.path.join(gl, 'dupe_candidates.json'), ROOT)}")
 
 if __name__ == "__main__":
     main()

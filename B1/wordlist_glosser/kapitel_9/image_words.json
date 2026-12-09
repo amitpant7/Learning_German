@@ -1,0 +1,177 @@
+{
+ "policy": "vetted, up to 3 candidates per word, thumbnails ≤256px (2026-12-08); Pexels/Pixabay first when keys exist, then Openverse, then Wikimedia Commons",
+ "words": {
+  "die Frisur, -en": {
+   "query": "woman with stylish hairstyle portrait",
+   "score": 34,
+   "file": "B1K9_Frisur.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/El_Siete_hairstyle._The_Seven_02.jpg/960px-El_Siete_hairstyle._The_Seven_02.jpg",
+   "license": "CC0",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "der Kuli, -s": {
+   "query": "ballpoint pen lying on notebook",
+   "score": 34,
+   "file": "B1K9_Kuli.jpg",
+   "url": "https://live.staticflickr.com/5213/5417786279_443f718f32_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Briefmarke, -n": {
+   "query": "postage stamp on envelope",
+   "score": 34,
+   "file": "B1K9_Briefmarke.jpg",
+   "url": "https://live.staticflickr.com/8235/8550185994_e65e6264d4_b.jpg",
+   "license": "by-nc-nd 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Couch, -s": {
+   "query": "living room couch with cushions",
+   "score": 34,
+   "file": "B1K9_Couch.jpg",
+   "url": "https://live.staticflickr.com/4014/4336780468_bb1d24f78a_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "der Spiegel, -": {
+   "query": "round wall mirror bathroom",
+   "score": 34,
+   "status": "no-result"
+  },
+  "der Topf, \"-e": {
+   "query": "cooking pot saucepan on stove",
+   "score": 34,
+   "file": "B1K9_Topf.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c9/Pot_%28IMG_0261%29.jpg/960px-Pot_%28IMG_0261%29.jpg",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "der Backofen, \"-": {
+   "query": "kitchen oven door open baking tray",
+   "score": 34,
+   "file": "B1K9_Backofen.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/51/Hamilton_Beach_Toaster_Oven_Model_31300_-_Door_open.jpg/960px-Hamilton_Beach_Toaster_Oven_Model_31300_-_Door_open.jpg",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "die Broschüre, -n": {
+   "query": "information brochure booklet stack",
+   "score": 32,
+   "file": "B1K9_Broschüre.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/9f/NORAH-plastics-arnhem.jpg/960px-NORAH-plastics-arnhem.jpg",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "das Büfett, -s": {
+   "query": "buffet table self-service food",
+   "score": 32,
+   "file": "B1K9_Büfett.jpg",
+   "url": "https://live.staticflickr.com/2271/2589205355_c60e2242f7_b.jpg",
+   "license": "by-sa 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "das Kostüm, -e": {
+   "query": "theatre actors in historical costumes",
+   "score": 32,
+   "file": "B1K9_Kostüm.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/67/Carnival_Costume_in_Trinidad.jpg",
+   "license": "by 2.0",
+   "source": "wikimedia",
+   "attempt": 2
+  },
+  "die Uniform, -en": {
+   "query": "police officer in uniform",
+   "score": 32,
+   "file": "B1K9_Uniform.jpg",
+   "url": "https://live.staticflickr.com/8236/8370811744_45763d3197_b.jpg",
+   "license": "by-sa 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Vase, -n": {
+   "query": "flower vase on table",
+   "score": 32,
+   "status": "no-result"
+  },
+  "die Biene, -n": {
+   "query": "honey bee on flower close-up",
+   "score": 32,
+   "file": "B1K9_Biene.jpg",
+   "url": "https://live.staticflickr.com/8090/8363799485_8e36f173d7_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Rose, -n": {
+   "query": "single red rose flower",
+   "score": 32,
+   "file": "B1K9_Rose.jpg",
+   "url": "https://live.staticflickr.com/3904/14709108904_420a44617d_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "das Treppenhaus, \"-er": {
+   "query": "stairwell apartment building staircase",
+   "score": 32,
+   "file": "B1K9_Treppenhaus.jpg",
+   "url": "https://live.staticflickr.com/2321/2334184252_e5160fd4b4_b.jpg",
+   "license": "by-nc 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Umleitung, -en": {
+   "query": "road diversion detour sign",
+   "score": 32,
+   "file": "B1K9_Umleitung.jpg",
+   "url": "https://live.staticflickr.com/1067/530528187_1074858cb5_b.jpg",
+   "license": "by-nc-nd 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Mauer, -n": {
+   "query": "old stone wall outdoors",
+   "score": 32,
+   "file": "B1K9_Mauer.jpg",
+   "url": "https://live.staticflickr.com/6176/6186595391_140be7655a_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Stufe, -n": {
+   "query": "stone steps outdoor stairs",
+   "score": 30,
+   "file": "B1K9_Stufe.jpg",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL2Zyc3RhaXJzX3N0b25lX3N0ZXBzX3N0cmVldHMtaW1hZ2Uta3liY29qencuanBn.jpg",
+   "license": "cc0 1.0",
+   "source": "rawpixel",
+   "attempt": 1
+  },
+  "die Galerie, -n": {
+   "query": "art gallery interior paintings on wall",
+   "score": 22,
+   "file": "B1K9_Galerie.jpg",
+   "url": "https://live.staticflickr.com/4039/4191970931_7e48b8000a_b.jpg",
+   "license": "by-nc-nd 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "der Dieb, -e": {
+   "query": "burglar thief in mask breaking in",
+   "score": 22,
+   "file": "B1K9_Dieb.jpg",
+   "url": "https://live.staticflickr.com/7182/6818192898_c132e81824_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  }
+ }
+}

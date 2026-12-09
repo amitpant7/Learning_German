@@ -9,10 +9,15 @@ rather than by a hand-maintained list:
   REDUNDANT  different string, overlapping gloss -> two cards teaching one thing.
   SPLIT      different string, disjoint gloss -> deliberate; suppressed.
   SYNONYM    no shared headword, shared gloss, cross-level, shared morpheme.
+  SAME-ENGLISH  identical English on two different fronts -> the English->German card
+                has two right answers. Must fix (give one a usage hint).
+
+Usage: python3 A2/scripts/dupe_triage.py [--level B1]   (reads <level>/wordlist_glosser/dupe_candidates.json)
 """
 import json, os, re, sys
 
-SP = os.path.dirname(os.path.abspath(__file__))
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+LEVEL = sys.argv[sys.argv.index("--level") + 1] if "--level" in sys.argv else "A2"
 STOP = {"to","the","a","an","of","in","on","at","for","with","be","is","hier","here",
         "one","up","out","that","it","and","or","m","f","sg","pl","sth","sb","someone",
         "something","etc","also"}
@@ -40,8 +45,8 @@ def morpheme(a, b, n=5):
     a, b = core(a), core(b)
     return any(a[i:i+n] in b for i in range(max(0, len(a)-n+1)))
 
-cands = json.load(open(os.path.join(SP, "dupe_candidates.json")))
-buckets = {"COLLISION": [], "REDUNDANT": [], "SYNONYM": [], "SPLIT": []}
+cands = json.load(open(os.path.join(ROOT, LEVEL, "wordlist_glosser", "dupe_candidates.json")))
+buckets = {"COLLISION": [], "SAME-ENGLISH": [], "REDUNDANT": [], "SYNONYM": [], "SPLIT": []}
 
 for x in cands:
     a, b = x["a"], x["b"],
@@ -52,17 +57,19 @@ for x in cands:
     headword_match = "KEY" in sig or "AUDIO" in sig
     if headword_match and ga.lower() == gb.lower():
         buckets["COLLISION"].append((x, overlap))
+    elif "ENGLISH" in sig:
+        buckets["SAME-ENGLISH"].append((x, overlap))
     elif headword_match and overlap >= 0.5:
         buckets["REDUNDANT"].append((x, overlap))
     elif headword_match:
         buckets["SPLIT"].append((x, overlap))
     elif "STEM" in sig and overlap >= 0.5:
         buckets["REDUNDANT"].append((x, overlap))
-    elif "GLOSS" in sig and morpheme(ga, gb) and (a["src"] == "A1") != (b["src"] == "A1"):
+    elif "GLOSS" in sig and morpheme(ga, gb) and a.get("new", a["src"] != "A1") != b.get("new", b["src"] != "A1"):
         buckets["SYNONYM"].append((x, overlap))
 
 print(f"triage of {len(cands)} candidate pairs\n")
-for k in ("COLLISION", "REDUNDANT", "SYNONYM"):
+for k in ("COLLISION", "SAME-ENGLISH", "REDUNDANT", "SYNONYM"):
     rows = sorted(buckets[k], key=lambda r: -r[1])
     print(f"### {k} — {len(rows)} pair(s)")
     for x, ov in rows:

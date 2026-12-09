@@ -36,6 +36,7 @@ API = "https://commons.wikimedia.org/w/api.php"
 _CONTACT = os.environ.get("WIKIMEDIA_CONTACT", "personal Anki vocab deck")
 UA = f"GermanAnkiDeck/1.0 ({_CONTACT})"
 BATCH = 50
+PACE = 2  # seconds between file downloads; run ONE instance at a time (upload.wikimedia.org throttles per IP)
 
 
 def api_query(titles):
@@ -60,36 +61,44 @@ def main():
     ap.add_argument("--no-download", action="store_true", help="coverage check only")
     args = ap.parse_args()
 
-    words = [w.strip() for w in open(args.wordfile) if w.strip() and not w.startswith("#")]
+    # one line per note, so a word with two notes (schätzen ×2) appears twice — dedupe, keeping order,
+    # or missing.remove() drops only the first copy and the word is reported both found AND missing
+    words = list(dict.fromkeys(w.strip() for w in open(args.wordfile) if w.strip() and not w.startswith("#")))
     os.makedirs(args.outdir, exist_ok=True)
 
-    # title -> word (spaces become underscores in Commons titles either way)
-    title2word = {f"File:De-{w}.ogg": w for w in words}
-    titles = list(title2word)
-
     found, missing = {}, list(words)
-    for i in range(0, len(titles), BATCH):
-        batch = titles[i:i + BATCH]
-        data = api_query(batch)
-        # API may normalize titles (e.g. spaces/underscores); map back
-        norm = {n["to"]: n["from"] for n in data["query"].get("normalized", [])}
-        for p in data["query"]["pages"]:
-            orig = norm.get(p["title"], p["title"])
-            word = title2word.get(orig)
-            if word is None or p.get("missing"):
-                continue
-            ii = p["imageinfo"][0]
-            meta = ii.get("extmetadata", {})
-            found[word] = {
-                "file": p["title"].replace("File:", "").replace(" ", "_"),
-                "url": ii["url"],
-                "license": clean_html(meta.get("LicenseShortName", {}).get("value")),
-                "creator": clean_html(meta.get("Artist", {}).get("value"))[:120],
-                "source": "Wikimedia Commons",
-            }
-            if word in missing:
-                missing.remove(word)
-        time.sleep(1)
+    # Most Commons pronunciations are De-<Wort>.ogg; some only exist as .oga (same Ogg
+    # container). Look up .ogg first, then .oga for whatever is still missing, and save
+    # .oga hits under the .ogg name so every deck uses one extension.
+    for ext in (".ogg", ".oga"):
+        # title -> word (spaces become underscores in Commons titles either way)
+        title2word = {f"File:De-{w}{ext}": w for w in missing}
+        titles = list(title2word)
+        for i in range(0, len(titles), BATCH):
+            batch = titles[i:i + BATCH]
+            data = api_query(batch)
+            # API may normalize titles (e.g. spaces/underscores); map back
+            norm = {n["to"]: n["from"] for n in data["query"].get("normalized", [])}
+            for p in data["query"]["pages"]:
+                orig = norm.get(p["title"], p["title"])
+                word = title2word.get(orig)
+                if word is None or p.get("missing"):
+                    continue
+                ii = p["imageinfo"][0]
+                meta = ii.get("extmetadata", {})
+                commons_file = p["title"].replace("File:", "").replace(" ", "_")
+                found[word] = {
+                    "file": commons_file[:-4] + ".ogg",
+                    "url": ii["url"],
+                    "license": clean_html(meta.get("LicenseShortName", {}).get("value")),
+                    "creator": clean_html(meta.get("Artist", {}).get("value"))[:120],
+                    "source": "Wikimedia Commons",
+                }
+                if ext != ".ogg":
+                    found[word]["commons_file"] = commons_file
+                if word in missing:
+                    missing.remove(word)
+            time.sleep(1)
 
     print(f"coverage: {len(found)}/{len(words)}")
 
@@ -118,7 +127,7 @@ def main():
                         data = r.read()
                     with open(dest, "wb") as f:
                         f.write(data)
-                    print(f"  [{n}/{len(found)}] {info['file']}")
+                    print(f"  [{n}/{len(found)}] {info['file']}", flush=True)
                     break
                 except Exception as e:
                     code = getattr(e, "code", None)
@@ -126,10 +135,14 @@ def main():
                         failed.append(word)
                         print(f"  [{n}/{len(found)}] {info['file']} FAILED after 7 tries: {e}")
                         break
-                    print(f"      {code or e} — retry {attempt} in {delay}s")
-                    time.sleep(delay)
+                    # Honour Wikimedia's Retry-After (it sends 600s when an IP is throttled)
+                    # instead of hammering it with short exponential retries.
+                    retry_after = (getattr(e, "headers", None) or {}).get("Retry-After")
+                    wait = int(retry_after) if code == 429 and retry_after and retry_after.isdigit() else delay
+                    print(f"      {code or e} — retry {attempt} in {wait}s", flush=True)
+                    time.sleep(wait)
                     delay = min(delay * 2, 600)
-            time.sleep(1)
+            time.sleep(PACE)
         if failed:
             report["download_failed"] = failed
             with open(report_path, "w") as f:

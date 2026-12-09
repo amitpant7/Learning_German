@@ -1,0 +1,62 @@
+{
+  "deck": "Learning German B1::Kapitel 3 - Grammar",
+  "model": "LG-Grammar",
+  "tags": ["B1_Kapitel_3", "Netzwerk_B1", "grammar"],
+  "notes": [
+    {
+      "Chapter": "B1-3",
+      "Question": "You're writing up someone's life story — why does German switch from \"sie hat gelebt\" to \"sie lebte\"?",
+      "Rule": "Written narration (stories, biographies, news, blog posts) uses the <b>Präteritum</b>; conversation uses the <b>Perfekt</b>.<br>Regular verbs: stem + <b>-te</b> + ending: ich/er/sie leb<b>te</b>, du leb<b>test</b>, wir/sie/Sie leb<b>ten</b>, ihr leb<b>tet</b>.<br><b>ich and er/sie/es are identical</b> — no -t at the end.<br>Stem ends in -t / -d: add <b>-ete</b>: arbeiten → arbeit<b>ete</b>, reden → red<b>ete</b>.",
+      "Example1_DE": "Sie lebte zehn Jahre in Hamburg und arbeitete dort als Ärztin.",
+      "Example1_EN": "She lived in Hamburg for ten years and worked there as a doctor.",
+      "Example2_DE": "Gestern habe ich lange mit meiner Schwester telefoniert.",
+      "Example2_EN": "Yesterday I talked to my sister on the phone for a long time. (spoken → Perfekt)",
+      "Notes": "Builds on A1-K10 (Perfekt), A1-K6/K10 (war, hatte) and A2-K2 (musste, konnte, durfte) — those few verbs are Präteritum even in speech; now the rest of the verbs get a Präteritum too. The chapter's own headings show the split: „Plötzlich war alles anders“ (written narration) vs. „Und dann hat sich viel verändert …“ (someone telling it). Regular Präteritum forms from this chapter: veröffentlichte, verursachte, kämpfte, stürzte, ehrte, erstellte, operierte, wachte auf. Separable verbs split just like in the present: aufwachen → er wachte auf. The Perfekt is never wrong in conversation; in the north people use a bit more Präteritum when speaking than in the south.",
+      "Image": ""
+    },
+    {
+      "Chapter": "B1-3",
+      "Question": "Why is it \"sie gewann\" and not \"sie gewinnte\" — how do irregular verbs form the Präteritum?",
+      "Rule": "Irregular (strong) verbs <b>change the stem vowel</b> and add <b>no -te</b>.<br>ich and er/sie/es have <b>no ending</b>: ich kam, sie kam — du kam<b>st</b>, wir/sie kam<b>en</b>, ihr kam<b>t</b>.<br>Common patterns: <b>ei → ie/i</b> bleiben → blieb, schreiben → schrieb · <b>i → a</b> finden → fand, verschwinden → verschwand · <b>e → a</b> geben → gab, sehen → sah · <b>a → ie/u</b> halten → hielt, fahren → fuhr.<br>Learn the three forms together: verschwinden · verschwand · verschwunden.",
+      "Example1_DE": "Plötzlich verschwand die Sonne und es fing an zu regnen.",
+      "Example1_EN": "Suddenly the sun disappeared and it started to rain.",
+      "Example2_DE": "Er fand eine Stelle in Wien und blieb dort zwanzig Jahre.",
+      "Example2_EN": "He found a job in Vienna and stayed there for twenty years.",
+      "Notes": "This is the „Vokaländerung“ (vowel change) from the chapter's k&k box. Mixed verbs change the vowel AND add -te: bringen → brachte, denken → dachte, kennen → kannte, wissen → wusste. Separable verbs split: aufgeben → sie gab auf, aufhalten → er hielt die Tür auf. Every verb card in this deck lists the three forms in Conjugation_Forms (er verschwindet · verschwand · ist verschwunden) — the middle one is the Präteritum. The A1-K10 card on irregular Partizip II (gegeben, gefunden) is the other half of the same pattern.",
+      "Image": ""
+    },
+    {
+      "Chapter": "B1-3",
+      "Question": "How do you say \"during the holidays\", \"within a year\" or \"outside the city\"?",
+      "Rule": "<b>während</b> (during), <b>innerhalb</b> (within), <b>außerhalb</b> (outside of) take the <b>Genitiv</b>:<br>der/das → <b>des</b> + noun <b>-(e)s</b>: während <b>des</b> Urlaub<b>s</b>, innerhalb <b>eines</b> Jahr<b>es</b><br>die / plural → <b>der</b>: außerhalb <b>der</b> Stadt, während <b>der</b> Ferien<br>No article? Use <b>von + Dativ</b>: innerhalb von zwei Wochen.",
+      "Example1_DE": "Während der Ferien arbeite ich in einem Hotel.",
+      "Example1_EN": "During the holidays I work in a hotel.",
+      "Example2_DE": "Wir wohnen außerhalb der Stadt, aber innerhalb einer halben Stunde sind wir im Zentrum.",
+      "Example2_EN": "We live outside the city, but we can be in the centre within half an hour.",
+      "Notes": "Builds on the A1-K7 article table (its Genitiv column was only a preview — this is where you need it) and the A2-K1 card (Lisas Bruder). außerhalb was already A1-K12 vocabulary; trotz and wegen (+ G.) are in B1-K2's vocabulary and work the same way. In everyday speech many Germans say „während dem Urlaub“ (Dativ) — you'll hear it, but write the Genitiv. während is also a conjunction meaning 'while', with the verb at the end: Während ich koche, deckst du den Tisch.",
+      "Image": ""
+    },
+    {
+      "Chapter": "B1-3",
+      "Question": "How do you link the steps of a life story — \"since then\", \"afterwards\", \"in the end\", \"by now\"?",
+      "Rule": "These time words are adverbs: at the start of a sentence the <b>verb comes next</b> (position 2):<br><b>Seitdem</b> lebt sie in Namibia. · <b>Nachher</b> gehen wir essen.<br><b>Schließlich</b> gab er auf. · <b>Mittlerweile</b> ist sie Weltmeisterin.<br>But <b>seitdem</b> can also start a subordinate clause ('since …') → verb at the <b>end</b>:<br><b>Seitdem</b> sie in Namibia lebt, ist sie glücklich.",
+      "Example1_DE": "2015 zog er nach Berlin. Seitdem arbeitet er als Fotograf.",
+      "Example1_EN": "In 2015 he moved to Berlin. Since then he has worked as a photographer.",
+      "Example2_DE": "Zuerst war alles schwer, dann fand ich Freunde und schließlich wollte ich gar nicht mehr zurück.",
+      "Example2_EN": "At first everything was hard, then I made friends, and in the end I didn't want to go back at all.",
+      "Notes": "A typical story order: zuerst → dann / danach → später → schließlich. Watch the tense after seitdem: German uses the PRESENT for something that started in the past and is still going on (Seitdem arbeitet er … = he has been working) — the same logic as seit on the A2-K8 card. nachher (afterwards, later today) is the opposite of vorher; „Bis nachher!“ = see you later. mittlerweile = inzwischen (A2-K4). schließlich in the middle of a sentence means 'after all': Er ist schließlich mein Bruder.",
+      "Image": ""
+    },
+    {
+      "Chapter": "B1-3",
+      "Question": "You've said \"Sie\" to a colleague or neighbour for months — how do you offer to switch to \"du\"?",
+      "Rule": "Usually the <b>older</b> or <b>more senior</b> person offers it:<br>„Wollen wir uns nicht <b>duzen</b>?“ / „Ich bin übrigens Anna.“<br>Accept: „Gern! Ich bin Tom.“<br>Not sure? Keep <b>siezen</b> until it's offered — going back from du to Sie is awkward.",
+      "Example1_DE": "Wir arbeiten jetzt schon so lange zusammen — wollen wir uns nicht duzen?",
+      "Example1_EN": "We've been working together for so long now — shall we say du to each other?",
+      "Example2_DE": "An der Uni und im Sportverein duzen sich fast alle sofort.",
+      "Example2_EN": "At university and in sports clubs almost everyone says du straight away.",
+      "Notes": "Builds on A1-K1 (du vs. Sie). The verbs duzen / siezen are regular and usually reflexive for 'each other' (wir duzen uns, sie siezen sich). Other customs from this chapter's „Höflich, höflich“ section: jemanden mit Handschlag begrüßen, gute Freunde umarmen, in some regions ein Kuss auf die Wange, jemandem die Tür aufhalten. In many young companies everyone says du, even to the boss — watch what the others do.",
+      "Image": ""
+    }
+  ]
+}

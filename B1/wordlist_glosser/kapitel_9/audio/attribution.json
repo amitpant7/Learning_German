@@ -1,0 +1,448 @@
+{
+ "found": {
+  "Rose": {
+   "file": "De-Rose.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/De-Rose.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 3.0",
+   "creator": "User:Tosca",
+   "source": "Wikimedia Commons"
+  },
+  "Galerie": {
+   "file": "De-Galerie.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e5/De-Galerie.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "Public domain",
+   "creator": "Der Abendrotbaum",
+   "source": "Wikimedia Commons"
+  },
+  "anwenden": {
+   "file": "De-anwenden.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3c/De-anwenden.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY 3.0 us",
+   "creator": "Katrin Boxberger, Bernadette Perrin-Riou",
+   "source": "Wikimedia Commons"
+  },
+  "ersetzen": {
+   "file": "De-ersetzen.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ca/De-ersetzen.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY 3.0 us",
+   "creator": "Katrin Boxberger, Bernadette Perrin-Riou",
+   "source": "Wikimedia Commons"
+  },
+  "auftreten": {
+   "file": "De-auftreten.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b1/De-auftreten.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 3.0",
+   "creator": "myself",
+   "source": "Wikimedia Commons"
+  },
+  "rennen": {
+   "file": "De-rennen.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8f/De-rennen.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 3.0",
+   "creator": "Own work",
+   "source": "Wikimedia Commons"
+  },
+  "beschädigen": {
+   "file": "De-beschädigen.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d1/De-besch%C3%A4digen.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 3.0",
+   "creator": "Own work",
+   "source": "Wikimedia Commons"
+  },
+  "besprechen": {
+   "file": "De-besprechen.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/63/De-besprechen.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 3.0",
+   "creator": "Own work",
+   "source": "Wikimedia Commons"
+  },
+  "behandeln": {
+   "file": "De-behandeln.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/De-behandeln.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 3.0",
+   "creator": "Kampy",
+   "source": "Wikimedia Commons"
+  },
+  "bestehen": {
+   "file": "De-bestehen.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/8d/De-bestehen.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 3.0",
+   "creator": "Kampy",
+   "source": "Wikimedia Commons"
+  },
+  "Spiegel": {
+   "file": "De-Spiegel.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/18/De-Spiegel.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 3.0",
+   "creator": "Kampy",
+   "source": "Wikimedia Commons"
+  },
+  "weich": {
+   "file": "De-weich.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/31/De-weich.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 3.0",
+   "creator": "Kampy",
+   "source": "Wikimedia Commons"
+  },
+  "schreien": {
+   "file": "De-schreien.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b6/De-schreien.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 3.0",
+   "creator": "Kampy",
+   "source": "Wikimedia Commons"
+  },
+  "Frieden": {
+   "file": "De-Frieden.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/De-Frieden.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 3.0",
+   "creator": "Lars Engelmann",
+   "source": "Wikimedia Commons"
+  },
+  "Couch": {
+   "file": "De-Couch.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/9e/De-Couch.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Holunder Gabriel",
+   "source": "Wikimedia Commons"
+  },
+  "schminken": {
+   "file": "De-schminken.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/8/88/De-schminken.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "konsumieren": {
+   "file": "De-konsumieren.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/ae/De-konsumieren.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Uniform": {
+   "file": "De-Uniform.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/De-Uniform.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Biene": {
+   "file": "De-Biene.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5f/De-Biene.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "rund": {
+   "file": "De-rund.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5b/De-rund.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "steil": {
+   "file": "De-steil.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/64/De-steil.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "begrenzt": {
+   "file": "De-begrenzt.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a1/De-begrenzt.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Dieb": {
+   "file": "De-Dieb.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/De-Dieb.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "handeln": {
+   "file": "De-handeln.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/03/De-handeln.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Referat": {
+   "file": "De-Referat.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d5/De-Referat.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Eröffnung": {
+   "file": "De-Eröffnung.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/De-Er%C3%B6ffnung.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Balû",
+   "source": "Wikimedia Commons"
+  },
+  "Vase": {
+   "file": "De-Vase.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2b/De-Vase.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "dankbar": {
+   "file": "De-dankbar.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/53/De-dankbar.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "aufführen": {
+   "file": "De-aufführen.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f6/De-auff%C3%BChren.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Frisur": {
+   "file": "De-Frisur.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/7c/De-Frisur.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Original": {
+   "file": "De-Original.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a8/De-Original.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Topf": {
+   "file": "De-Topf.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/De-Topf.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Käufer": {
+   "file": "De-Käufer.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/De-K%C3%A4ufer.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Briefmarke": {
+   "file": "De-Briefmarke.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a3/De-Briefmarke.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Broschüre": {
+   "file": "De-Broschüre.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6b/De-Brosch%C3%BCre.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Büfett": {
+   "file": "De-Büfett.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d4/De-B%C3%BCfett.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "original": {
+   "file": "De-original.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d9/De-original.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Darstellung": {
+   "file": "De-Darstellung.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/De-Darstellung.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Geschmack": {
+   "file": "De-Geschmack.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/ba/De-Geschmack.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Kostüm": {
+   "file": "De-Kostüm.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c2/De-Kost%C3%BCm.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Stellung": {
+   "file": "De-Stellung.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/De-Stellung.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Treppenhaus": {
+   "file": "De-Treppenhaus.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f9/De-Treppenhaus.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "durcheinander": {
+   "file": "De-durcheinander.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f1/De-durcheinander.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Snack": {
+   "file": "De-Snack.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bf/De-Snack.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Qualifikation": {
+   "file": "De-Qualifikation.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/1d/De-Qualifikation.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "erfinden": {
+   "file": "De-erfinden.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/56/De-erfinden.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Kuli": {
+   "file": "De-Kuli.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/aa/De-Kuli.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Stufe": {
+   "file": "De-Stufe.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/1/17/De-Stufe.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Umleitung": {
+   "file": "De-Umleitung.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/3f/De-Umleitung.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Neffe": {
+   "file": "De-Neffe.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/a/a4/De-Neffe.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 3.0",
+   "creator": "User:Tosca",
+   "source": "Wikimedia Commons"
+  },
+  "einzig": {
+   "file": "De-einzig.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c5/De-einzig.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY 3.0 us",
+   "creator": "Katrin Boxberger, Bernadette Perrin-Riou",
+   "source": "Wikimedia Commons"
+  },
+  "schließen": {
+   "file": "De-schließen.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f8/De-schlie%C3%9Fen.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 3.0",
+   "creator": "Own work",
+   "source": "Wikimedia Commons"
+  },
+  "traditionell": {
+   "file": "De-traditionell.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e9/De-traditionell.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "heimlich": {
+   "file": "De-heimlich.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/90/De-heimlich.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Mauer": {
+   "file": "De-Mauer.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b7/De-Mauer.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Virus": {
+   "file": "De-Virus.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/25/De-Virus.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Meister": {
+   "file": "De-Meister.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/5e/De-Meister.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Missverständnis": {
+   "file": "De-Missverständnis.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/ce/De-Missverst%C3%A4ndnis.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Tradition": {
+   "file": "De-Tradition.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c0/De-Tradition.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Backofen": {
+   "file": "De-Backofen.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d8/De-Backofen.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "vergeblich": {
+   "file": "De-vergeblich.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/33/De-vergeblich.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "Vorstellung": {
+   "file": "De-Vorstellung.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/b5/De-Vorstellung.oga?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  },
+  "einsperren": {
+   "file": "De-einsperren.ogg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/49/De-einsperren.ogg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "creator": "Jeuwre",
+   "source": "Wikimedia Commons"
+  }
+ },
+ "missing": [
+  "nicht sondern"
+ ]
+}

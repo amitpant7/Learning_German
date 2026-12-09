@@ -1,5 +1,5 @@
 {
- "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band",
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; round 2 (2026-12-08): vetted, up to 3 candidates per word, thumbnails <=256px",
  "words": {
   "das Pferd, -e": {
    "query": "horse meadow brown",
@@ -138,6 +138,60 @@
    "url": "https://live.staticflickr.com/8019/7698343400_966335843b_b.jpg",
    "license": "cc0",
    "source": "flickr"
+  },
+  "Mathematik (Sg. ohne Artikel)": {
+   "query": "mathematics equations blackboard",
+   "file": "A2K1_Mathematik.jpg",
+   "url": "https://live.staticflickr.com/5016/5417529124_cfb54ca5c7_b.jpg",
+   "license": "by-nc",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "bitter": {
+   "query": "dark chocolate bitter",
+   "file": "A2K1_bitter.jpg",
+   "url": "https://live.staticflickr.com/1009/606739059_bff97744c2_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
+  },
+  "der Platz, \"-e (Sitzplatz)": {
+   "query": "empty seat in train",
+   "file": "A2K1_Platz.jpg",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTQzMzU2My1pbWFnZS1rd3Z2dnBmYy5qcGc.jpg",
+   "license": "cc0",
+   "source": "rawpixel",
+   "attempt": 1,
+   "round": 2
+  },
+  "heiraten": {
+   "query": "bride and groom wedding ceremony",
+   "file": "A2K1_heiraten.jpg",
+   "url": "https://live.staticflickr.com/8367/8470287412_90f3c62b89_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "salzig": {
+   "query": "salt shaker salt",
+   "file": "A2K1_salzig.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/78/Salt_shaker_on_white_background.jpg/1280px-Salt_shaker_on_white_background.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY 2.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "round": 2
+  },
+  "zu|hören (+ D.)": {
+   "query": "listening ear hand",
+   "file": "A2K1_zuhören.jpg",
+   "url": "https://live.staticflickr.com/8562/15670154009_b326d10feb_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
   }
  },
  "skipped_c1_band": [

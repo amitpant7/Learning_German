@@ -1,0 +1,55 @@
+{
+ "deck": "Learning German B1::Kapitel 1 - Grammar",
+ "model": "LG-Grammar",
+ "tags": [
+  "B1_Kapitel_1",
+  "Netzwerk_B1",
+  "grammar"
+ ],
+ "notes": [
+  {
+   "Chapter": "B1-1",
+   "Question": "How do you give a reason with 'da' (as / since) — and when do you use it instead of weil?",
+   "Rule": "<b>da</b> and <b>weil</b> both give a reason, and both send the verb to the <b>end</b>.<br><b>Da</b>-clauses usually come <b>first</b> and give a reason the listener already knows: <b>Da</b> es <b>regnete</b>, <b>blieben</b> wir im Hotel.<br><b>Weil</b> answers 'Warum?' and can stand alone: Warum? – <b>Weil</b> ich müde <b>bin</b>. (da can't.)<br>Side clause first → the main clause starts with its verb.",
+   "Example1_DE": "Da das Hotel direkt am Strand liegt, brauchen wir kein Auto.",
+   "Example1_EN": "As the hotel is right on the beach, we don't need a car.",
+   "Example2_DE": "„Warum bleibt ihr noch eine Woche?“ – „Weil es uns hier so gut gefällt.“",
+   "Example2_EN": "'Why are you staying another week?' – 'Because we like it here so much.'",
+   "Notes": "Builds on A1-K12 (denn vs. weil — denn keeps normal word order) and A2-K1 (weil with two verbs: …, weil ich arbeiten muss). da behaves exactly like weil with verb chains: Da ich morgen früh aufstehen muss, gehe ich jetzt ins Bett. All the 'because' words at a glance: denn (verb 2nd, never at the start of the sentence) · weil / da (verb last) · deshalb / deswegen (the consequence, verb right after: Es regnet, deshalb bleiben wir zu Hause). Don't confuse da (Konjunktion) = as/since with A1's da = there.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-1",
+   "Question": "How do you say 'Although I didn't feel like it, I came along' — and how is obwohl different from trotzdem?",
+   "Rule": "<b>obwohl</b> (= although) starts a side clause → verb at the <b>end</b>: Ich bin mitgekommen, <b>obwohl</b> ich keine Lust <b>hatte</b>.<br><b>trotzdem</b> (= anyway, even so) is an adverb in the main clause → verb in <b>position 2</b>: Ich hatte keine Lust. <b>Trotzdem bin</b> ich mitgekommen.<br>Both say: you'd expect one thing, but the opposite happens.",
+   "Example1_DE": "Obwohl ich keine Lust hatte, bin ich mitgekommen.",
+   "Example1_EN": "Although I didn't feel like it, I came along.",
+   "Example2_DE": "Das Hotel war ziemlich teuer. Trotzdem waren wir nicht zufrieden.",
+   "Example2_EN": "The hotel was quite expensive. Even so, we weren't happy.",
+   "Notes": "The concessive pair is the mirror image of the causal pair: weil / da (verb last) ↔ deshalb (verb 2nd) give a cause and its result; obwohl (verb last) ↔ trotzdem (verb 2nd) give a contradiction. trotzdem is A2-K9 vocab. Check: weil → 'so it makes sense'; obwohl → 'and yet'. Wir gehen schwimmen, weil es warm ist. / Wir gehen schwimmen, obwohl es kalt ist. In speech you'll sometimes hear 'obwohl' with normal word order as an afterthought ('Obwohl – das stimmt nicht ganz.'); in writing, keep the verb at the end.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-1",
+   "Question": "How do you say 'the same beach / the same hotel / at the same time' — derselbe, dasselbe, dieselbe?",
+   "Rule": "der / das / die + <b>selbe</b>, written as <b>one word</b> — and <b>both halves decline</b>: the first part like der/die/das, -selbe takes -e / -en.<br>Nom: <b>derselbe</b> Zug · <b>dasselbe</b> Hotel · <b>dieselbe</b> Stadt · <b>dieselben</b> Leute<br>Akk: <b>denselben</b> Strand · Dat: <b>demselben</b> Tag, <b>derselben</b> Familie<br>After a contracted preposition it splits: <b>im selben</b> Hotel, <b>zur selben</b> Zeit.",
+   "Example1_DE": "Wir fahren jedes Jahr an denselben Strand und wohnen immer in demselben Hotel.",
+   "Example1_EN": "We go to the same beach every year and always stay in the same hotel.",
+   "Example2_DE": "Komisch – wir waren zur selben Zeit am selben Ort!",
+   "Example2_EN": "Funny – we were in the same place at the same time!",
+   "Notes": "Builds on A1-K11's welcher / dieser card: the der-part declines just like the article, and -selbe takes the same endings as an adjective after der (-e in the five 'singular nominative + feminine/neuter accusative' slots, -en everywhere else). Strictly, derselbe = the very same one (one single thing), while der gleiche = an identical one of the same kind (Sie trägt das gleiche Kleid wie ich = a dress like mine). In everyday speech many Germans use them interchangeably, so you won't be misunderstood either way. Note der gleiche is two words; derselbe is one.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-1",
+   "Question": "How do you say 'such hotels', 'people like that' — solche, and so ein?",
+   "Rule": "Plural: <b>solche</b> + noun, with the same endings as diese: <b>solche</b> Hotels, mit <b>solchen</b> Leuten.<br>Singular: everyday German uses <b>so ein / so eine</b> (ein-endings): <b>so ein</b> Hotel, in <b>so einem</b> Zimmer.<br><b>solch ein</b> / <b>ein solcher</b> exist too, but sound formal.",
+   "Example1_DE": "Solche Ferienwohnungen sind im Sommer schnell ausgebucht.",
+   "Example1_EN": "Holiday flats like these get booked up quickly in summer.",
+   "Example2_DE": "In so einem schönen Zimmer habe ich noch nie gewohnt!",
+   "Example2_EN": "I've never stayed in such a beautiful room!",
+   "Notes": "solche is a der-word like dieser / welcher (A1-K11 card): Nom/Akk solche, Dat solchen, Gen solcher. An adjective after it usually takes -en: solche schönen Strände (solche schöne Strände is also heard). so ein declines exactly like ein (and like the possessives, A1-K5): so ein Strand, so eine Aussicht, mit so einem Boot. Very common in speech: So was! / so etwas = something like that (So etwas habe ich noch nie gesehen!).",
+   "Image": ""
+  }
+ ]
+}

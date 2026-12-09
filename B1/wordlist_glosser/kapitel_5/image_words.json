@@ -1,0 +1,271 @@
+{
+ "policy": "vetted, up to 3 candidates per word, thumbnails ≤256px (2026-12-08); Pexels/Pixabay first when keys exist, then Openverse, then Wikimedia Commons",
+ "words": {
+  "der Abfall, \"-e": {
+   "query": "overflowing household waste rubbish bags",
+   "score": 34,
+   "file": "B1K5_Abfall.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Rosa_M%C3%BClls%C3%A4cke_Hamburg_im_Univiertel.jpg/960px-Rosa_M%C3%BClls%C3%A4cke_Hamburg_im_Univiertel.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY-SA 3.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "GeoTrinity",
+   "query_used": "Müllsäcke"
+  },
+  "das Huhn, \"-er": {
+   "query": "hen chicken farmyard",
+   "score": 34,
+   "status": "no-result"
+  },
+  "der Mülleimer, -": {
+   "query": "kitchen waste bin pedal bin",
+   "score": 34,
+   "file": "B1K5_Mülleimer.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/11/Mast-alu.jpg/960px-Mast-alu.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY-SA 3.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "ChristosV",
+   "query_used": "Treteimer"
+  },
+  "die Steckdose, -n": {
+   "query": "wall power socket outlet european",
+   "score": 34,
+   "file": "B1K5_Steckdose.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/de/BTicino_CEE_7-3_Schuko_socket.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "wikimedia",
+   "creator": "Carnby",
+   "query_used": "Schuko socket"
+  },
+  "der Blitz, -e": {
+   "query": "lightning bolt night sky",
+   "score": 34,
+   "file": "B1K5_Blitz.jpg",
+   "url": "https://live.staticflickr.com/57/165943428_f458e4445e_b.jpg",
+   "license": "CC BY-NC-ND 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Rui Moura"
+  },
+  "der Sturm, \"-e": {
+   "query": "storm wind trees bending",
+   "score": 34,
+   "file": "B1K5_Sturm.jpg",
+   "url": "https://live.staticflickr.com/7422/27771948960_b8cac83675_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "enneafive",
+   "query_used": "storm trees wind"
+  },
+  "neblig": {
+   "query": "foggy morning field landscape",
+   "score": 34,
+   "file": "B1K5_neblig.jpg",
+   "url": "https://live.staticflickr.com/65535/52435433241_bef6d0c688_b.jpg",
+   "license": "CC BY-NC-ND 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Nikola Ostrun"
+  },
+  "das Rind, -er": {
+   "query": "cattle cows grazing pasture",
+   "score": 32,
+   "file": "B1K5_Rind.jpg",
+   "url": "https://live.staticflickr.com/205/489745286_b79e53fad8_b.jpg",
+   "license": "CC BY-SA 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "JelleS"
+  },
+  "die Erde (Sg.)": {
+   "query": "planet earth from space",
+   "score": 32,
+   "file": "B1K5_Erde.jpg",
+   "url": "https://live.staticflickr.com/6179/6183908353_a10bb002d7_b.jpg",
+   "license": "CC BY-NC-SA 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Lights In The Dark"
+  },
+  "hageln": {
+   "query": "hailstones falling on ground",
+   "score": 32,
+   "file": "B1K5_hageln.jpg",
+   "url": "https://live.staticflickr.com/3276/2653294898_a9e59be171_b.jpg",
+   "license": "CC BY-NC-SA 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "®DS"
+  },
+  "pflanzen": {
+   "query": "hands planting tree sapling in soil",
+   "score": 32,
+   "status": "no-result"
+  },
+  "die Umweltverschmutzung (Sg.)": {
+   "query": "factory chimney smoke air pollution",
+   "score": 24,
+   "file": "B1K5_Umweltverschmutzung.jpg",
+   "url": "https://live.staticflickr.com/8108/8464430910_3089286af7_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "why 137"
+  },
+  "die Wettervorhersage, -n": {
+   "query": "weather forecast map symbols",
+   "score": 24,
+   "file": "B1K5_Wettervorhersage.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/65/Wetterkarte_genau.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "license": "Public domain",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "Deutscher Wetterdienst (DWD)",
+   "query_used": "Wetterkarte"
+  },
+  "die Geschwindigkeit, -en": {
+   "query": "car speedometer dashboard",
+   "score": 24,
+   "file": "B1K5_Geschwindigkeit.jpg",
+   "url": "https://live.staticflickr.com/7110/7002030055_f224736b6a_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Public Domain Photos"
+  },
+  "auf|heben": {
+   "query": "person picking up litter from ground",
+   "score": 24,
+   "file": "B1K5_auf_heben.jpg",
+   "url": "https://live.staticflickr.com/3702/9614050141_cf385e1d71_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "Gareth1953 All Right Now",
+   "query_used": "picking up litter"
+  },
+  "die Ernte, -n": {
+   "query": "combine harvester wheat field harvest",
+   "score": 22,
+   "file": "B1K5_Ernte.jpg",
+   "url": "https://live.staticflickr.com/3283/2776467094_3f447bb9f7_b.jpg",
+   "license": "CC BY-NC-ND 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "SnoShuu"
+  },
+  "das Abgas, -e": {
+   "query": "car exhaust pipe fumes",
+   "score": 22,
+   "status": "no-result"
+  },
+  "der Kunststoff, -e": {
+   "query": "plastic pellets granules",
+   "score": 22,
+   "file": "B1K5_Kunststoff.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/f3/Plastic_pellets.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "wikimedia",
+   "creator": "SuSanA Secretariat"
+  },
+  "der Vorort, -e": {
+   "query": "suburban houses street",
+   "score": 22,
+   "file": "B1K5_Vorort.jpg",
+   "url": "https://live.staticflickr.com/3173/2912708983_5b597d4261_b.jpg",
+   "license": "CC BY-NC-SA 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Scorpions and Centaurs"
+  },
+  "verteilen": {
+   "query": "volunteer handing out flyers street",
+   "score": 22,
+   "status": "no-result"
+  },
+  "messen": {
+   "query": "measuring tape measuring wood",
+   "score": 22,
+   "file": "B1K5_messen.jpg",
+   "url": "https://live.staticflickr.com/6006/5983796116_8ed8b30b5f_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "pat00139"
+  },
+  "beobachten": {
+   "query": "birdwatching binoculars",
+   "score": 22,
+   "file": "B1K5_beobachten.jpg",
+   "url": "https://live.staticflickr.com/2133/2458385721_721e1c5681_b.jpg",
+   "license": "CC BY-NC-ND 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "miss*cee"
+  },
+  "zählen (bis zehn zählen)": {
+   "query": "child counting on fingers",
+   "score": 22,
+   "file": "B1K5_zählen.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e6/Finger_counting_Russia_12.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "license": "CC0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "Рыцарь поля",
+   "query_used": "counting fingers"
+  },
+  "retten": {
+   "query": "lifeguard rescue swimmer",
+   "score": 22,
+   "file": "B1K5_retten.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0e/Lifeguard_August_2010-1.jpg/960px-Lifeguard_August_2010-1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY-SA 3.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "Alvesgaspar",
+   "query_used": "Rettungsschwimmer"
+  },
+  "liefern": {
+   "query": "courier delivering parcel doorstep",
+   "score": 22,
+   "file": "B1K5_liefern.jpg",
+   "url": "https://live.staticflickr.com/65535/36856010823_05e04ca7b4_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "aldenjewell",
+   "query_used": "parcel delivery"
+  },
+  "zerstören": {
+   "query": "house destroyed by storm rubble",
+   "score": 22,
+   "file": "B1K5_zerstören.jpg",
+   "url": "https://live.staticflickr.com/2820/12364942504_bcb88bd70a_b.jpg",
+   "license": "CC BY-NC 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Claudio Accheri"
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "deck": "Learning German B1::Kapitel_11 - Grammar",
+ "model": "LG-Grammar",
+ "tags": [
+  "B1_Kapitel_11",
+  "Netzwerk_B1",
+  "grammar"
+ ],
+ "notes": [
+  {
+   "Chapter": "B1-11",
+   "Question": "How do you say \"some tourist or other\", \"any questions?\" or \"just take any one\" — irgendein, irgendwelche, irgendeins?",
+   "Rule": "<b>irgend-</b> = some … or other / any … (it doesn't matter, or you don't know which)<br>With a noun: <b>irgendein</b> Mann, <b>irgendeine</b> Frau, <b>irgendein</b> Kind (ein-endings) · plural: <b>irgendwelche</b> Leute<br>Without a noun: <b>irgendeiner</b> / <b>irgendeine</b> / <b>irgendeins</b> · plural: <b>irgendwelche</b><br>Also: irgend<b>wo</b> (somewhere), irgend<b>wann</b> (sometime), irgend<b>wie</b> (somehow), irgend<b>was</b> (something), irgend<b>jemand</b> (somebody)",
+   "Example1_DE": "Irgendein Tourist hat mich nach dem Weg zum Bahnhof gefragt.",
+   "Example1_EN": "Some tourist or other asked me the way to the station.",
+   "Example2_DE": "Ich brauche einen Stift. – Da liegen ein paar, nimm einfach irgendeinen.",
+   "Example2_EN": "I need a pen. – There are a few over there, just take any one.",
+   "Notes": "Builds on A2-K6 (einer / eins / keiner as pronouns: Ich nehme einen. Ich habe keins mehr). irgend- just goes in front and the endings stay the same: masc. Akk <b>irgendeinen</b>, Dat <b>irgendeinem</b>, neuter Nom/Akk pronoun <b>irgendeins</b>. ein has no plural, so the plural is <b>irgendwelche</b> (endings like diese): Hast du irgendwelche Fragen? Negative partners: irgendein → <b>kein</b>, irgendwo → <b>nirgendwo / nirgends</b> (A2-K4), irgendwann → <b>nie</b>, irgendjemand → <b>niemand</b>, irgendwas → <b>nichts</b>. Tone: irgend- can sound dismissive — Das ist doch nur irgendein Film = just some film, nothing special. irgendwann was taught in B1-K6.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-11",
+   "Question": "How do you describe a route through town — \"around the lake\", \"along the river\", \"past the cathedral\"?",
+   "Rule": "Some place prepositions come in two parts, with the noun in the middle:<br><b>um</b> + Akk. + <b>herum</b> = (all the way) around: <b>um den See herum</b><br><b>an</b> + Dat. + <b>vorbei</b> = past: <b>am Dom vorbei</b><br><b>an</b> + Dat. + <b>entlang</b> = along: <b>am Fluss entlang</b> (or Akk. + entlang: <b>den Fluss entlang</b>)<br>One part: <b>durch</b> + Akk. = through · <b>über</b> + Akk. = across · <b>gegenüber</b> + Dat. = opposite",
+   "Example1_DE": "Am Sonntag sind wir mit dem Velo einmal um den ganzen See herumgefahren.",
+   "Example1_EN": "On Sunday we cycled all the way round the lake.",
+   "Example2_DE": "Gehen Sie am Rathaus vorbei und dann immer am Fluss entlang bis zur Brücke.",
+   "Example2_EN": "Walk past the town hall and then keep going along the river as far as the bridge.",
+   "Notes": "Builds on A2-K7 (an … vorbei, bis zu, gegenüber for directions). New here: <b>um … herum</b> (+ Akk.) and <b>entlang</b>. With a verb of motion the second part often joins the verb: um das Haus herum<b>gehen</b>, am Museum vorbei<b>fahren</b> — Wir sind um den See herumgefahren. um … herum also means 'roughly' with times and amounts: <b>um 6 Uhr herum</b> (≈ gegen 6 Uhr), <b>um die 100 Euro herum</b>. Spoken German shortens herum to <b>rum</b>: gleich um die Ecke rum. entlang after the noun takes the Akkusativ (die Straße entlang); in front of it, mostly in writing, the Genitiv (entlang der Straße).",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-11",
+   "Question": "Why do Germans say \"Komm rein!\", \"Wir fahren rauf\" or \"Ich fahr ein bisschen rum\" — what are rein, rauf, runter and rum?",
+   "Rule": "<b>her-</b> = towards the speaker · <b>hin-</b> = away from the speaker<br>Komm <b>herein</b>! (in here, to me) · Geh <b>hinein</b>! (in there, away from me)<br>In speech both shrink to <b>r-</b>, and the difference disappears:<br>herein/hinein → <b>rein</b> · heraus/hinaus → <b>raus</b> · herauf/hinauf → <b>rauf</b><br>herunter/hinunter → <b>runter</b> · herüber/hinüber → <b>rüber</b> · herum → <b>rum</b>",
+   "Example1_DE": "Wir fahren mit der Bahn auf den Uetliberg rauf und laufen dann zu Fuß runter.",
+   "Example1_EN": "We'll take the train up the Uetliberg and then walk down.",
+   "Example2_DE": "Am Sonntag fahre ich gern ein bisschen mit dem Velo in der Stadt rum.",
+   "Example2_EN": "On Sundays I like riding around town a bit on my bike.",
+   "Notes": "Builds on A2-K7 (dort / dorthin, hinten / nach hinten), where hin marked direction. Written and careful German keeps hin-/her-: Bitte kommen Sie herein. Der Computer wird heruntergefahren. The r-forms are informal but extremely common — this chapter has rauf|fahren, rum|fahren (to drive around) and herunter|fahren (spoken: runterfahren). In separable verbs the whole direction word splits off: Ich fahre den Berg <b>rauf</b> — Er ist <b>raufgefahren</b>. rum often adds 'aimlessly, with no real goal': rumfahren, rumsitzen, rumstehen. Don't mix up <b>runter</b> (down) and <b>rum</b> (around).",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-11",
+   "Question": "In a discussion, how do you get a word in politely, keep the floor, pick up on what others said — and let others speak?",
+   "Rule": "Get a word in: <b>Darf ich dazu auch etwas sagen?</b> · <b>Darf ich Sie kurz unterbrechen?</b> · <b>Entschuldigung, dass ich Sie unterbreche, aber …</b><br>Keep the floor: <b>Lassen Sie mich bitte ausreden.</b> · <b>Einen Moment, ich bin gleich fertig.</b><br>Pick up / agree: <b>Da muss ich Ihnen recht geben.</b> · <b>Ich möchte noch auf … eingehen.</b> (+ Akk.)<br>Add a point: <b>Dazu möchte ich noch etwas ergänzen.</b> · <b>Wir dürfen nicht außer Acht lassen, dass …</b><br>Let others speak: <b>Jetzt sollen auch mal die anderen zu Wort kommen.</b> · <b>Was meinen Sie dazu?</b>",
+   "Example1_DE": "Entschuldigung, dass ich Sie unterbreche, aber das stimmt so nicht ganz.",
+   "Example1_EN": "Sorry to interrupt, but that's not quite right.",
+   "Example2_DE": "Ich möchte noch kurz auf Ihren Vorschlag eingehen: Eine neue Sporthalle wäre schön, aber wir dürfen das Budget nicht außer Acht lassen.",
+   "Example2_EN": "I'd just like to come back to your suggestion: a new sports hall would be nice, but we mustn't lose sight of the budget.",
+   "Notes": "Builds on B1-K5 (stating your position, contradicting) and B1-K4 (Dürfte ich kurz stören? — interrupting politely at work). <b>auf etwas (Akk.) eingehen</b> = to respond to, to address — the book prints '+ D.', but the object is accusative: auf <b>einen</b> Punkt, auf <b>Ihre</b> Frage eingehen. <b>jemandem recht geben</b> takes the Dativ (Da gebe ich <b>dir</b> recht): recht haben (A2) is about yourself, recht geben admits someone else is right. <b>aus|reden</b> = to finish speaking (separable: Lass mich doch ausreden! · Moment, ich rede noch aus). <b>außer Acht lassen</b> = to disregard.<br>Set phrases with Wort: <b>zu Wort kommen</b> = to get a chance to speak · <b>das Wort ergreifen</b> = to take the floor · <b>jdm. ins Wort fallen</b> = to cut sb off (Fall mir nicht ins Wort!).<br>As the moderator: <b>Lassen wir Frau Meier auch zu Wort kommen.</b> · <b>Wir sollten beim Thema bleiben.</b> · <b>Kommen wir zum nächsten Punkt.</b><br>Without words: in German discussions it's fine to come in right at the end of someone's sentence, but talking over them again and again counts as rude — Blickkontakt suchen (catch their eye), sich räuspern (clear your throat) or die Hand heben is the polite signal that you want to speak. (Merged 2026-12-09 from a near-identical B1-K12 card.)",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-11",
+   "Question": "You're visiting Zurich — which everyday words are different in Switzerland, and why can't you follow people chatting on the tram?",
+   "Rule": "Spoken everyday language = <b>Schweizerdeutsch</b> (dialect); writing, news and school = <b>Schweizer Hochdeutsch</b> (standard German with Swiss words)<br>Greetings: <b>Grüezi</b> (hello, formal) · <b>Hoi / Salü</b> (hi) · <b>Merci</b> (thanks) · <b>Uf Wiederluege</b> (goodbye)<br>Words: das <b>Billett</b> (Fahrkarte) · das <b>Velo</b> (Fahrrad) · <b>parkieren</b> (parken) · das <b>Tram</b> (Straßenbahn) · das <b>Trottoir</b> (Bürgersteig)",
+   "Example1_DE": "Grüezi! Ein Billett nach Luzern, bitte. – Einfach oder retour?",
+   "Example1_EN": "Hello! A ticket to Lucerne, please. – Single or return?",
+   "Example2_DE": "In der Altstadt kann man kaum parkieren, deshalb fahren viele mit dem Velo oder mit dem Tram.",
+   "Example2_EN": "You can hardly park in the old town, so lots of people go by bike or by tram.",
+   "Notes": "Builds on this chapter's vocab (der Dialekt, das Billett, das Velo). Swiss written German has <b>no ß</b>: Strasse, gross, Fussgänger. Many Swiss words come from French: Merci, Velo, Billett, Trottoir, retour (= hin und zurück), der Coiffeur (= Friseur), die Glace (= Eis). Others: das Spital (= Krankenhaus). Most Swiss people switch to Hochdeutsch as soon as they notice you don't understand the dialect — you don't need to speak Schweizerdeutsch, but recognising these words helps a lot.",
+   "Image": ""
+  }
+ ]
+}

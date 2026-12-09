@@ -1,0 +1,237 @@
+{
+ "policy": "vetted, up to 3 candidates per word, thumbnails ≤256px (2026-12-08); Pexels/Pixabay first when keys exist, then Openverse, then Wikimedia Commons",
+ "words": {
+  "der Himmel, -": {
+   "query": "blue sky with white clouds",
+   "score": 34,
+   "file": "B1K1_Himmel.jpg",
+   "url": "https://live.staticflickr.com/2901/14034253099_6360153d7f_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Matthew Paul Argall"
+  },
+  "die Küste, -n": {
+   "query": "rocky sea coastline",
+   "score": 34,
+   "file": "B1K1_Küste.jpg",
+   "url": "https://live.staticflickr.com/6029/6005478216_0793d34be3.jpg",
+   "license": "CC BY-NC-ND 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "WisDoc"
+  },
+  "das Boot, -e": {
+   "query": "small rowing boat on a lake",
+   "score": 34,
+   "file": "B1K1_Boot.jpg",
+   "url": "https://live.staticflickr.com/3722/9428957008_401c59ce4b_b.jpg",
+   "license": "CC BY-NC-ND 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "Himbeerdoni",
+   "query_used": "rowboat on lake"
+  },
+  "das Gebirge, -": {
+   "query": "alpine mountain range panorama",
+   "score": 34,
+   "file": "B1K1_Gebirge.jpg",
+   "url": "https://live.staticflickr.com/4105/4963731276_a10e1bd520_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Antiquarks"
+  },
+  "der Hauptbahnhof, \"-e": {
+   "query": "central railway station hall Germany",
+   "score": 34,
+   "file": "B1K1_Hauptbahnhof.jpg",
+   "url": "https://live.staticflickr.com/3757/13480089683_42d19468d9_b.jpg",
+   "license": "CC BY-ND 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Mike Bonitz",
+   "query_used": "Hauptbahnhof station hall"
+  },
+  "das Insekt, -en": {
+   "query": "insect beetle macro",
+   "score": 32,
+   "file": "B1K1_Insekt.jpg",
+   "url": "https://live.staticflickr.com/3866/14902480549_8cc0359c10_b.jpg",
+   "license": "CC BY-NC 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Tibor Nagy"
+  },
+  "der Pilz, -e": {
+   "query": "mushroom growing in forest",
+   "score": 32,
+   "file": "B1K1_Pilz.jpg",
+   "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYyMTEyMDA1LXdpa2ltZWRpYS1pbWFnZS1rb3dqMGpjMy5qcGc.jpg",
+   "license": "CC0 1.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "rawpixel"
+  },
+  "der Sand (Sg.)": {
+   "query": "sand dunes close up",
+   "score": 32,
+   "file": "B1K1_Sand.jpg",
+   "url": "https://live.staticflickr.com/8318/7894486516_051d70d335_b.jpg",
+   "license": "CC BY-NC-SA 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Woutt",
+   "query_used": "beach sand close up"
+  },
+  "die Badewanne, -n": {
+   "query": "bathtub in bathroom",
+   "score": 32,
+   "file": "B1K1_Badewanne.jpg",
+   "url": "https://live.staticflickr.com/7857/46650330604_6c00e3189e_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "PickComfort",
+   "query_used": "freestanding bathtub"
+  },
+  "der Kofferraum, \"-e": {
+   "query": "open car trunk with luggage",
+   "score": 32,
+   "file": "B1K1_Kofferraum.jpg",
+   "url": "https://live.staticflickr.com/65535/51902189837_9e016f631f_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "Familydestinationsguide.com Images",
+   "query_used": "car boot open suitcases"
+  },
+  "die Wiese, -n": {
+   "query": "green meadow with wildflowers",
+   "score": 32,
+   "file": "B1K1_Wiese.jpg",
+   "url": "https://pd.w.org/2026/11/4676aebf8a3cf1427.59354209-1536x2048.jpeg",
+   "license": "CC0 1.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "wordpress",
+   "creator": "madelinecorderoruiz"
+  },
+  "die Hütte, -n": {
+   "query": "alpine mountain hut",
+   "score": 32,
+   "file": "B1K1_Hütte.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/a0/Dortmunder_H%C3%BCtte_a.jpg/960px-Dortmunder_H%C3%BCtte_a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY-SA 3.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "Vince51",
+   "query_used": "Berghütte"
+  },
+  "der ICE, -s": {
+   "query": "ICE high speed train Deutsche Bahn",
+   "score": 32,
+   "file": "B1K1_ICE.jpg",
+   "url": "https://live.staticflickr.com/7908/46267021175_ff86a00181_b.jpg",
+   "license": "CC BY-NC-SA 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "UweBKK (α 77 on )"
+  },
+  "der Terminkalender, -": {
+   "query": "paper appointment diary planner open",
+   "score": 32,
+   "file": "B1K1_Terminkalender.jpg",
+   "url": "https://live.staticflickr.com/6010/6005169270_862c9e7464.jpg",
+   "license": "CC BY-NC-SA 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "pttgogofish"
+  },
+  "die Aussicht, -en": {
+   "query": "scenic view from hotel balcony over the sea",
+   "score": 24,
+   "file": "B1K1_Aussicht.jpg",
+   "url": "https://live.staticflickr.com/3864/15158027062_47fa839867_b.jpg",
+   "license": "CC BY-NC-SA 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "Katrinitsa",
+   "query_used": "balcony sea view"
+  },
+  "erkälten (sich)": {
+   "query": "person with a cold sneezing into tissue",
+   "score": 24,
+   "file": "B1K1_erkälten.jpg",
+   "url": "https://live.staticflickr.com/4051/4283452924_2c9f3120af.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "krossbow"
+  },
+  "zelten": {
+   "query": "people camping with tent",
+   "score": 22,
+   "file": "B1K1_zelten.jpg",
+   "url": "https://live.staticflickr.com/2916/33704228575_fe46fbe630_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "vastateparksstaff",
+   "query_used": "tent camping lake"
+  },
+  "brennen": {
+   "query": "campfire burning flames",
+   "score": 22,
+   "file": "B1K1_brennen.jpg",
+   "url": "https://live.staticflickr.com/3033/3552727170_a1923597f5_b.jpg",
+   "license": "CC BY-NC 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Mourner"
+  },
+  "faulenzen": {
+   "query": "person lazing in a hammock",
+   "score": 22,
+   "file": "B1K1_faulenzen.jpg",
+   "url": "https://live.staticflickr.com/118/269943997_b2520999d2.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "Wonderlane",
+   "query_used": "man relaxing in hammock"
+  },
+  "im Freien": {
+   "query": "family picnic outdoors in a park",
+   "score": 22,
+   "file": "B1K1_im_Freien.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Family_picnic%2C_Himeji_Castle_grounds%2C_Himeji%2C_2016.jpg/960px-Family_picnic%2C_Himeji_Castle_grounds%2C_Himeji%2C_2016.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "DimiTalen",
+   "query_used": "picnic"
+  },
+  "tragen (Gepäck tragen)": {
+   "query": "man carrying heavy suitcases",
+   "score": 22,
+   "status": "no-result"
+  }
+ }
+}

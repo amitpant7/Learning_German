@@ -1,0 +1,294 @@
+{
+ "policy": "vetted, up to 3 candidates per word, thumbnails ≤256px (2026-12-08); Pexels/Pixabay first when keys exist, then Openverse, then Wikimedia Commons",
+ "words": {
+  "die Karotte, -n": {
+   "query": "fresh carrots vegetable",
+   "score": 34,
+   "file": "B1K3_Karotte.jpg",
+   "url": "https://live.staticflickr.com/3034/2336528175_4087c9a948.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "Nisha A",
+   "query_used": "carrots"
+  },
+  "auf|wachen": {
+   "query": "woman waking up in bed morning",
+   "score": 34,
+   "status": "no-result"
+  },
+  "der Nachtisch, -e": {
+   "query": "dessert bowl pudding",
+   "score": 34,
+   "file": "B1K3_Nachtisch.jpg",
+   "url": "https://live.staticflickr.com/2579/3705717858_40e6d33ed2_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "vidalia_11"
+  },
+  "umarmen": {
+   "query": "two friends hugging",
+   "score": 34,
+   "file": "B1K3_umarmen.jpg",
+   "url": "https://live.staticflickr.com/1442/24234992853_774c7c85a5_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "simpleinsomnia"
+  },
+  "der Arbeiter, - / die Arbeiterin, -nen": {
+   "query": "factory worker at machine",
+   "score": 32,
+   "file": "B1K3_Arbeiter.jpg",
+   "url": "https://collections.museumsvictoria.com.au/content/media/29/781379-large.jpg",
+   "license": "Public Domain Mark 1.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "museumsvictoria"
+  },
+  "die Frucht, \"-e": {
+   "query": "exotic fruits mango papaya",
+   "score": 32,
+   "file": "B1K3_Frucht.jpg",
+   "url": "https://live.staticflickr.com/2706/4101671231_2601db6d7c_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "Conny Sandland",
+   "query_used": "exotic fruit"
+  },
+  "das Camping (Sg.)": {
+   "query": "camping tent campsite",
+   "score": 32,
+   "file": "B1K3_Camping.jpg",
+   "url": "https://live.staticflickr.com/5762/20217195834_8c5cf1405a_b.jpg",
+   "license": "CC BY-SA 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "Milan Nykodym",
+   "query_used": "campsite"
+  },
+  "der Kuss, \"-e": {
+   "query": "couple kiss",
+   "score": 32,
+   "file": "B1K3_Kuss.jpg",
+   "url": "https://live.staticflickr.com/7353/12074716593_d3549058f0_b.jpg",
+   "license": "CC BY-ND 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Aimee Custis Photography"
+  },
+  "der Lift, -e": {
+   "query": "elevator doors lift building",
+   "score": 32,
+   "file": "B1K3_Lift.jpg",
+   "url": "https://live.staticflickr.com/2138/2311260401_fc894e7e7f_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "ricardodiaz11",
+   "query_used": "elevator doors"
+  },
+  "das Fach, \"-er (in der Tasche)": {
+   "query": "backpack compartment open pocket",
+   "score": 30,
+   "file": "B1K3_Fach.jpg",
+   "url": "https://live.staticflickr.com/2053/2415817009_74b844187c_b.jpg",
+   "license": "CC BY-SA 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Miia Sample"
+  },
+  "die Ernährung (Sg.)": {
+   "query": "healthy food nutrition plate",
+   "score": 24,
+   "file": "B1K3_Ernährung.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/Healthy_Food_-_Colourful_Fruit_and_Veg_-_50191699151.jpg/960px-Healthy_Food_-_Colourful_Fruit_and_Veg_-_50191699151.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY 2.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "formulatehealth",
+   "query_used": "healthy food"
+  },
+  "vegetarisch": {
+   "query": "vegetarian dish vegetables plate",
+   "score": 24,
+   "file": "B1K3_vegetarisch.jpg",
+   "url": "https://live.staticflickr.com/8499/8304614394_2bdcb3bcba_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Stacy Spensley"
+  },
+  "die Wahl, -en": {
+   "query": "ballot box election vote",
+   "score": 24,
+   "status": "no-result"
+  },
+  "verlieben (sich) (in + A.)": {
+   "query": "couple in love holding hands",
+   "score": 24,
+   "file": "B1K3_verlieben.jpg",
+   "url": "https://live.staticflickr.com/3845/14486944447_f85b30ae8b_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Scott 97006"
+  },
+  "begrüßen": {
+   "query": "handshake greeting welcome",
+   "score": 24,
+   "file": "B1K3_begrüßen.jpg",
+   "url": "https://live.staticflickr.com/2035/5761588879_dff16f6cc6.jpg",
+   "license": "CC BY-NC 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Defence Images"
+  },
+  "operieren": {
+   "query": "surgeons operating room surgery",
+   "score": 22,
+   "file": "B1K3_operieren.jpg",
+   "url": "https://live.staticflickr.com/8426/7559803292_e13a60ef7d_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Zdenko Zivkovic"
+  },
+  "die Diät, -en": {
+   "query": "diet salad measuring tape",
+   "score": 22,
+   "file": "B1K3_Diät.jpg",
+   "url": "https://live.staticflickr.com/7809/32196578627_975f134399_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "homegets.com"
+  },
+  "die Fitness (Sg.)": {
+   "query": "gym fitness workout",
+   "score": 22,
+   "file": "B1K3_Fitness.jpg",
+   "url": "https://live.staticflickr.com/5493/9130097284_eaceccb732_b.jpg",
+   "license": "CC BY-ND 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "reginarodriguez",
+   "query_used": "fitness training"
+  },
+  "das Nahrungsmittel, -": {
+   "query": "food products supermarket shelf groceries",
+   "score": 22,
+   "file": "B1K3_Nahrungsmittel.jpg",
+   "url": "https://live.staticflickr.com/4015/5080593765_faa85c1168_m.jpg",
+   "license": "CC BY-ND 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "greggavedon.com"
+  },
+  "das Vitamin, -e": {
+   "query": "vitamin pills tablets",
+   "score": 22,
+   "status": "no-result"
+  },
+  "der Held, -en / die Heldin, -nen": {
+   "query": "superhero costume cape",
+   "score": 22,
+   "file": "B1K3_Held.jpg",
+   "url": "https://live.staticflickr.com/4144/4965599865_7ff7c12636_b.jpg",
+   "license": "CC BY-SA 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "levork",
+   "query_used": "child superhero"
+  },
+  "stürzen": {
+   "query": "cyclist crash fall bike",
+   "score": 22,
+   "file": "B1K3_stürzen.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f0/Uetersen_Verkehrsunfall_Tornescher_Weg_04.jpg/960px-Uetersen_Verkehrsunfall_Tornescher_Weg_04.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY 3.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "Huhu Uet",
+   "query_used": "bicycle crash"
+  },
+  "der Weltmeister, - / die Weltmeisterin, -nen": {
+   "query": "world champion trophy podium",
+   "score": 22,
+   "status": "no-result"
+  },
+  "das Konsulat, -e": {
+   "query": "consulate building flag entrance",
+   "score": 22,
+   "file": "B1K3_Konsulat.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8d/Schild_Generalkonsulat_Russische_Foederation_Bonn_20091020a.jpg/960px-Schild_Generalkonsulat_Russische_Foederation_Bonn_20091020a.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY-SA 3.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "Sir James",
+   "query_used": "Generalkonsulat Schild"
+  },
+  "überqueren": {
+   "query": "pedestrians crossing street zebra crossing",
+   "score": 22,
+   "status": "no-result"
+  },
+  "auf|halten": {
+   "query": "man holding door open",
+   "score": 22,
+   "status": "no-result"
+  },
+  "die Handarbeit, -en": {
+   "query": "hands knitting handicraft",
+   "score": 20,
+   "file": "B1K3_Handarbeit.jpg",
+   "url": "https://live.staticflickr.com/3027/2816298884_464a847c87_b.jpg",
+   "license": "CC BY-ND 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "Mr.TinDC",
+   "query_used": "knitting hands"
+  },
+  "die Botschaft, -en": {
+   "query": "embassy building flag",
+   "score": 20,
+   "status": "no-result"
+  },
+  "der Zoll, \"-e": {
+   "query": "customs checkpoint airport",
+   "score": 20,
+   "file": "B1K3_Zoll.jpg",
+   "url": "https://live.staticflickr.com/7127/7468959146_c81b441f14_b.jpg",
+   "license": "CC BY-NC-ND 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "World Bank Photo Collection",
+   "query_used": "customs control"
+  },
+  "der Lehrling, -e": {
+   "query": "apprentice carpenter workshop",
+   "score": 20,
+   "status": "no-result"
+  }
+ }
+}

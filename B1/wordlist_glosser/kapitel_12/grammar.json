@@ -1,0 +1,55 @@
+{
+ "deck": "Learning German B1::Kapitel_12 - Grammar",
+ "model": "LG-Grammar",
+ "tags": [
+  "B1_Kapitel_12",
+  "Netzwerk_B1",
+  "grammar"
+ ],
+ "notes": [
+  {
+   "Chapter": "B1-12",
+   "Question": "How do you say \"The longer you save, the more interest you get\" — the …, the … with je and desto / umso?",
+   "Rule": "<b>Je</b> + comparative …, verb at the <b>end</b> → <b>desto / umso</b> + comparative + verb + subject …<br><b>Je</b> länger man <b>spart</b>, <b>desto</b> mehr Zinsen <b>bekommt</b> man.<br>desto and umso mean exactly the same.<br>Both halves need a comparative (mehr, weniger, länger, besser, billiger …).",
+   "Example1_DE": "Je weniger Bargeld ich dabeihabe, desto weniger gebe ich aus.",
+   "Example1_EN": "The less cash I have on me, the less I spend.",
+   "Example2_DE": "Je älter das Auto ist, umso teurer wird die Reparatur.",
+   "Example2_EN": "The older the car is, the more expensive the repair gets.",
+   "Notes": "Builds on A2-K3 (schneller als, am schnellsten) and B1-K5 (comparatives in front of a noun). The je-part is a subordinate clause, so its verb goes last (like weil / dass); the desto / umso-part is the main clause, so its verb follows straight after desto + comparative — and a noun that belongs to the comparative stays with it: desto <b>mehr Zinsen</b> bekommt man (not *desto mehr bekommt man Zinsen*).<br>The je-part can also come second; then the main clause usually takes umso: Man bekommt <b>umso</b> mehr Zinsen, <b>je</b> länger man spart.<br>Short fixed answer: <b>Je früher, desto besser!</b> = The sooner the better.<br>Don't confuse it with A2's je on its own = each, per (drei Euro je Stück).",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-12",
+   "Question": "How do you say \"somewhere\", \"sometime\", \"somehow\", \"someone\" or \"something or other\" — all the irgend- words?",
+   "Rule": "<b>irgend-</b> + question word = some… / any… (no matter which, or I don't know which):<br>irgend<b>wo</b> (somewhere) · irgend<b>wohin</b> (to somewhere) · irgend<b>wann</b> (sometime) · irgend<b>wie</b> (somehow)<br>irgend<b>wer</b> / irgend<b>jemand</b> (someone) · irgend<b>was</b> / irgend<b>etwas</b> (something)<br>irgend<b>ein</b> + noun (some … or other) — takes the endings of ein; plural: irgend<b>welche</b>.",
+   "Example1_DE": "Ich habe meine Brille irgendwo im Büro liegen lassen.",
+   "Example1_EN": "I left my glasses somewhere in the office.",
+   "Example2_DE": "Irgendwie schaffen wir das – irgendwann sind die Schulden bezahlt.",
+   "Example2_EN": "We'll manage somehow – at some point the debts will be paid off.",
+   "Notes": "Consolidates the irgend- words met one at a time: irgendwann (B1-K6), irgendein (B1-K11) and irgendwo (this chapter) — the rest follow the same pattern.<br>In questions irgend- means 'any…': Hast du <b>irgendwo</b> meinen Schlüssel gesehen? (anywhere?) · Hast du noch <b>irgendwelche</b> Fragen?<br>Negative partners: irgendwo → <b>nirgends / nirgendwo</b> (A2) · irgendwer → <b>niemand</b> · irgendwas → <b>nichts</b> · irgendein → <b>kein</b>.<br>Register: irgendwer and irgendwas are everyday speech; in writing use irgendjemand and irgendetwas.<br>Tone: irgend- often sounds vague or a bit dismissive — Er hat irgendeinen Job in Berlin = some job or other in Berlin.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-12",
+   "Question": "At the bank or in online banking — how do you say \"pay in\", \"take out a loan\", \"set up a standing order\" or \"the payment is due\"?",
+   "Rule": "Money verbs go with fixed nouns — learn them as pairs:<br>Geld <b>einzahlen</b> / <b>abheben</b> / <b>überweisen</b> · ein Konto <b>eröffnen</b> / <b>überziehen</b><br>einen Kredit <b>aufnehmen</b> · Zinsen <b>zahlen</b> / <b>bekommen</b> · einen Dauerauftrag <b>einrichten</b><br>Die Rate <b>ist</b> am Ersten <b>fällig</b>. · eine Zahlung <b>versäumen</b>",
+   "Example1_DE": "Ich möchte ein Konto eröffnen und gleich 200 Euro einzahlen.",
+   "Example1_EN": "I'd like to open an account and pay in 200 euros straight away.",
+   "Example2_DE": "Für die Miete richte ich einen Dauerauftrag ein – dann versäume ich keine Zahlung mehr.",
+   "Example2_EN": "I'll set up a standing order for the rent – then I won't miss a payment any more.",
+   "Notes": "Builds on A2-K5's fixed noun + verb pairs (Geld abheben, ein Konto eröffnen) and A1-K7 (überweisen).<br>False friends: die <b>Rate</b> = instalment, not 'rate' (the interest rate is der Zinssatz); das Konto <b>überziehen</b> = to overdraw (also: im Minus sein = to be in the red).<br>einrichten is separable: Ich richte den Dauerauftrag ein. überziehen is not: Ich habe das Konto überzogen.<br>Letters from the bank: Der Betrag wird Ihrem Konto <b>gutgeschrieben</b> (credited) · Ihr Konto wird mit 5 Euro <b>belastet</b> (debited) · der <b>Kontoauszug</b> = bank statement.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-12",
+   "Question": "Where does the stress go in versprechen, das Versprechen, aussprechen and die Aussprache?",
+   "Rule": "Stress normally sits on the <b>stem</b> of the word: <b>SPRE</b>chen, <b>ZAH</b>len.<br>Inseparable prefixes (be-, ge-, er-, ver-, zer-, ent-, emp-, miss-) are <b>never</b> stressed: ver<b>SPRE</b>chen, das Ver<b>SPRE</b>chen, be<b>TRÜ</b>gen.<br>Separable prefixes (an-, auf-, aus-, ein-, mit-, vor- …) are <b>always</b> stressed: <b>AUS</b>sprechen, <b>EIN</b>zahlen.<br>Nouns keep the stress of their verb: die <b>AUS</b>sprache, die <b>EIN</b>zahlung, der Be<b>TRUG</b>.",
+   "Example1_DE": "Ich verspreche dir, dass ich das Geld nächste Woche zurückzahle.",
+   "Example1_EN": "I promise you that I'll pay the money back next week.",
+   "Example2_DE": "Seine Aussprache ist sehr gut – er spricht jedes Wort deutlich aus.",
+   "Example2_EN": "His pronunciation is very good – he pronounces every word clearly.",
+   "Notes": "Builds on A1-K9 (which prefixes split off): the stress gives you the answer — stressed prefix → it splits off (ich zahle das Geld <b>ein</b>); unstressed prefix → it stays (ich <b>verspreche</b>).<br>Prefixes that can be both (über-, um-, unter-, wieder-): stressed = separable, unstressed = inseparable — <b>UM</b>ziehen (to move house) vs. über<b>ZIE</b>hen (to overdraw an account).<br>Compound nouns stress the FIRST part: das <b>BAR</b>geld, der <b>KON</b>toauszug.<br>Exceptions to stem stress: verbs in -ieren stress -<b>IE</b>- (re<b>GIE</b>ren, ko<b>PIE</b>ren), and many foreign words stress the end (das Me<b>NÜ</b>, die Ko<b>PIE</b>, glo<b>BAL</b>).",
+   "Image": ""
+  }
+ ]
+}

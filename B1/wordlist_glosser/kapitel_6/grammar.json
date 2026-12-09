@@ -1,0 +1,55 @@
+{
+ "deck": "Learning German B1::Kapitel 6 - Grammar",
+ "model": "LG-Grammar",
+ "tags": [
+  "B1_Kapitel_6",
+  "Netzwerk_B1",
+  "grammar"
+ ],
+ "notes": [
+  {
+   "Chapter": "B1-6",
+   "Question": "How do you make a promise or a prediction — \"I'll do more sport from now on\", \"Cities will keep growing\"? And what does \"Sie wird wohl noch im Büro sein\" mean?",
+   "Rule": "<b>werden</b> + <b>infinitive at the end</b> (Futur I) is used for:<br>① <b>promises & resolutions</b>: Ich <b>werde</b> ab jetzt mehr Sport <b>machen</b>.<br>② <b>predictions</b>: In 20 Jahren <b>werden</b> Autos allein <b>fahren</b>.<br>③ <b>guesses about NOW</b> with wohl / sicher / wahrscheinlich: Sie <b>wird</b> wohl noch im Büro <b>sein</b>.<br>In a dass / weil clause, werden goes last: …, dass die Städte <b>wachsen werden</b>.",
+   "Example1_DE": "Ich verspreche dir: Ab Januar werde ich jeden Tag mit dem Rad zur Arbeit fahren.",
+   "Example1_EN": "I promise you: from January I'll cycle to work every day.",
+   "Example2_DE": "Er geht nicht ans Telefon. – Er wird wohl noch schlafen.",
+   "Example2_EN": "He isn't answering the phone. – He's probably still asleep.",
+   "Notes": "Builds on A2-K11 (the forms ich werde / du wirst / er wird, and werde vs. würde) and A2-K6 (plans = Präsens + time word: Morgen fahre ich nach Berlin — still the normal choice when the time is clear, so don't turn every plan into Futur). New at B1: use ③ — Futur about the <b>present</b> as a guess: Das <b>wird</b> der Briefträger <b>sein</b> (= that'll be the postman); and the word order in subordinate clauses: Experten gehen davon aus, dass mehr Menschen in Städten leben <b>werden</b>. With a modal verb you get two infinitives at the end: Ich <b>werde</b> morgen nicht <b>kommen können</b>. Forecast words from this chapter fit naturally: Die Stadt wird <b>voraussichtlich</b> weiter wachsen.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-6",
+   "Question": "Why is it \"Hast du den neuen Praktikanten schon kennengelernt?\" and \"Wir haben dem Löwen zugeschaut\" — which nouns get that extra -(e)n?",
+   "Rule": "<b>n-nouns</b> (all masculine) add <b>-(e)n</b> in every form except the nominative singular:<br>der Praktikant → den / dem / des Praktikant<b>en</b>, Pl. die Praktikant<b>en</b><br>① masculine <b>people & animals in -e</b>: der Kollege, der Junge, der Affe, der Löwe<br>② foreign masculines in <b>-ant, -ent, -ist, -at, -oge, -and</b>: der Elefant, der Student, der Polizist, der Pädagoge, der Doktorand<br>③ a few to learn: der Mensch, der Herr, der Nachbar, der Bauer",
+   "Example1_DE": "Hast du den neuen Praktikanten schon kennengelernt?",
+   "Example1_EN": "Have you met the new intern yet?",
+   "Example2_DE": "Die Kinder haben dem kleinen Affen lange zugeschaut.",
+   "Example2_EN": "The children watched the little monkey for a long time.",
+   "Notes": "Completes the A1-K7 card (der Nachbar → den Nachbarn), which showed the idea with only four nouns. Good hint: masculine + plural in -(e)n + usually a person or animal. <b>Genitiv has no -s</b>: des Praktikanten, des Kollegen (not 'des Praktikantens'). der Herr takes just -n in the singular (Herrn) but -en in the plural (Herren). A few abstract nouns add -n AND -s in the Genitiv: der Name → des Namens, der Gedanke → des Gedankens. Look-alikes that are <b>not</b> n-nouns: der Passagier (den Passagier, des Passagiers), der Bürgermeister, der Leser. In casual speech you'll hear 'mit dem Praktikant' — in writing always add the ending.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-6",
+   "Question": "How do you say how sure you are about the future — \"definitely\", \"probably\", \"possibly\"?",
+   "Rule": "Add a certainty word (position 1 or after the verb):<br><b>sicher / bestimmt</b> (definitely) → <b>wahrscheinlich / voraussichtlich</b> (probably / expected to) → <b>vielleicht / möglicherweise / eventuell</b> (maybe, possibly) → <b>sicher nicht</b><br>Or open with a frame + dass-clause: Ich bin (mir) sicher, dass … · Ich glaube, dass … · Experten gehen davon aus, dass … · Es kann sein, dass …",
+   "Example1_DE": "Die neue Brücke ist voraussichtlich im Sommer fertig – möglicherweise sogar schon früher.",
+   "Example1_EN": "The new bridge is expected to be finished in the summer — possibly even sooner.",
+   "Example2_DE": "Ich bin mir sicher, dass sich unsere Stadt in den nächsten Jahren stark verändern wird.",
+   "Example2_EN": "I'm sure our town is going to change a lot over the next few years.",
+   "Notes": "This chapter's three new words differ in tone: <b>voraussichtlich</b> sounds like an official forecast or announcement (Der Zug kommt voraussichtlich 10 Minuten später), <b>möglicherweise</b> is a more careful, written vielleicht, and <b>eventuell</b> adds 'if need be' — and is a false friend: it never means 'eventually' (= schließlich, irgendwann). Builds on A2-K2 wahrscheinlich and A2-K8 wohl (probably, I suppose). Word order: a certainty word in position 1 is followed directly by the verb — Vielleicht <b>komme</b> ich später (not 'Vielleicht ich komme'). Pair them with Futur for predictions (see this chapter's Futur card): In zehn Jahren werden wir wahrscheinlich weniger Auto fahren.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-6",
+   "Question": "How do you talk about New Year's resolutions — \"I've resolved to …\", \"Did you manage to stick to it?\"",
+   "Rule": "<b>sich</b> (Dativ!) <b>etwas vornehmen</b> + zu-infinitive: Ich habe <b>mir</b> vorgenommen, mehr <b>zu</b> lesen.<br><b>einen Vorsatz fassen / haben / halten</b> (make / have / keep a resolution)<br><b>es gelingt mir</b> (Dativ!) + zu-infinitive = I succeed in …: Es ist <b>mir</b> gelungen, nicht mehr <b>zu</b> rauchen.<br>gelingen: Perfekt with <b>sein</b>, and the person is always dative — never 'ich gelinge'.",
+   "Example1_DE": "An Silvester hat sich meine Schwester vorgenommen, jeden Tag eine Stunde spazieren zu gehen.",
+   "Example1_EN": "On New Year's Eve my sister resolved to go for an hour's walk every day.",
+   "Example2_DE": "Hast du deine guten Vorsätze gehalten? – Leider ist es mir nur zwei Wochen lang gelungen.",
+   "Example2_EN": "Did you keep your good resolutions? – Sadly I only managed it for two weeks.",
+   "Notes": "The reflexive pronoun with vornehmen is dative, so it only looks different with ich and du: ich nehme <b>mir</b> etwas vor, du nimmst <b>dir</b> etwas vor, er nimmt <b>sich</b> etwas vor. A2 vor|haben (Ich habe vor, … zu …) means much the same, without sich. gelingen works like other 'dative-person' expressions you know: es tut <b>mir</b> leid, es geht <b>mir</b> gut, es fällt <b>mir</b> schwer. Negative: Es ist mir nicht gelungen = I didn't manage to. To break a resolution = einen Vorsatz brechen. If the resolution is a promise, Futur fits too: Ich werde mehr Sport machen.",
+   "Image": ""
+  }
+ ]
+}

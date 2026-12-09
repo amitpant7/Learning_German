@@ -1,5 +1,5 @@
 {
- "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band. Work-world chapter: the business-travel and telephone sections are concrete, but the whole 'Traumberuf?' / 'moderne Arbeitswelt' half is abstract (Chance, Risiko, Freiheit, Wissen, Zusammenarbeit, beruflich, befristet), so the shortlist is 19 of 73 = 26%.",
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band. Work-world chapter: the business-travel and telephone sections are concrete, but the whole 'Traumberuf?' / 'moderne Arbeitswelt' half is abstract (Chance, Risiko, Freiheit, Wissen, Zusammenarbeit, beruflich, befristet), so the shortlist is 19 of 73 = 26%.; round 2 (2026-12-08): vetted, up to 3 candidates per word, thumbnails <=256px",
  "words": {
   "das Bier, -e": {
    "query": "glass of beer",
@@ -156,6 +156,60 @@
    "url": "https://live.staticflickr.com/8063/8176058257_0dd10eacd4_b.jpg",
    "license": "by-nc-sa",
    "source": "flickr"
+  },
+  "beeilen (sich)": {
+   "query": "person running late hurry",
+   "file": "A2K6_beeilen.jpg",
+   "url": "https://live.staticflickr.com/6055/6305482857_bdab0d87a0_b.jpg",
+   "license": "by-nd",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "der Betrieb, -e": {
+   "query": "small business factory workers",
+   "file": "A2K6_Betrieb.jpg",
+   "url": "https://live.staticflickr.com/459/18634847082_f11c24e37c_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "der Gang, \"-e": {
+   "query": "airplane aisle seats",
+   "file": "A2K6_Gang.jpg",
+   "url": "https://live.staticflickr.com/6212/6327493213_2db19a6023_b.jpg",
+   "license": "by-sa",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "der Lkw, -s": {
+   "query": "truck lorry on highway",
+   "file": "A2K6_Lkw.jpg",
+   "url": "https://live.staticflickr.com/2435/3970874160_037b75e40a_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "der Schritt, -e": {
+   "query": "footprints in sand",
+   "file": "A2K6_Schritt.jpg",
+   "url": "https://live.staticflickr.com/3171/2827765910_516eb9c27f_b.jpg",
+   "license": "by-sa",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
+  },
+  "konzentrieren (sich) (auf + A.)": {
+   "query": "focused student desk",
+   "file": "A2K6_konzentrieren.jpg",
+   "url": "https://live.staticflickr.com/5052/5510558786_1f0f93b14b_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
   }
  },
  "skipped_c1_band": [

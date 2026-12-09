@@ -1,0 +1,245 @@
+{
+ "policy": "vetted, up to 3 candidates per word, thumbnails ≤256px (2026-12-08); Pexels/Pixabay first when keys exist, then Openverse, then Wikimedia Commons",
+ "words": {
+  "die Schere, -n": {
+   "query": "scissors",
+   "score": 34,
+   "file": "B1K4_Schere.jpg",
+   "url": "https://live.staticflickr.com/6020/5930039474_7a5af71e59_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "Images_of_Money",
+   "query_used": "scissors isolated"
+  },
+  "das Besteck, -e": {
+   "query": "cutlery knife fork spoon",
+   "score": 34,
+   "file": "B1K4_Besteck.jpg",
+   "url": "https://live.staticflickr.com/3282/5728471653_9036a8a43f_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "espensorvik"
+  },
+  "der Imbiss, -e": {
+   "query": "street food snack stand",
+   "score": 34,
+   "file": "B1K4_Imbiss.jpg",
+   "url": "https://live.staticflickr.com/7555/16045026059_fd6089e29f_b.jpg",
+   "license": "CC BY-SA 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "kohlmann.sascha",
+   "query_used": "Imbiss"
+  },
+  "der Wecker, -": {
+   "query": "alarm clock bedside",
+   "score": 34,
+   "file": "B1K4_Wecker.jpg",
+   "url": "https://live.staticflickr.com/5203/5324798663_88c799a5a5_b.jpg",
+   "license": "CC BY-ND 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Photo Extremist"
+  },
+  "der Briefträger, - / die Briefträgerin, -nen": {
+   "query": "postman delivering mail",
+   "score": 32,
+   "status": "no-result"
+  },
+  "der Richter, - / die Richterin, -nen": {
+   "query": "judge gavel robe",
+   "score": 32,
+   "file": "B1K4_Richter.jpg",
+   "url": "https://live.staticflickr.com/8062/8213432552_fd1a8cc461_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "ccPixs.com",
+   "query_used": "judge gavel"
+  },
+  "der Hammer, \"-": {
+   "query": "claw hammer tool",
+   "score": 32,
+   "file": "B1K4_Hammer.jpg",
+   "url": "https://live.staticflickr.com/1172/623222075_09a7014229_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "erix!",
+   "query_used": "claw hammer"
+  },
+  "die Bürste, -n": {
+   "query": "scrubbing brush bristles",
+   "score": 32,
+   "file": "B1K4_Bürste.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/aa/Shoe_brush_construction_site.jpg/960px-Shoe_brush_construction_site.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "Downtowngal",
+   "query_used": "Schuhbürste"
+  },
+  "der Rechner, -": {
+   "query": "pocket calculator",
+   "score": 30,
+   "file": "B1K4_Rechner.jpg",
+   "url": "https://live.staticflickr.com/33/40890499_629164fa72_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "psd"
+  },
+  "der Lebenslauf, \"-e": {
+   "query": "curriculum vitae resume paper",
+   "score": 24,
+   "status": "no-result"
+  },
+  "die Fortbildung, -en": {
+   "query": "adult training seminar workshop",
+   "score": 24,
+   "file": "B1K4_Fortbildung.jpg",
+   "url": "https://live.staticflickr.com/4009/4704038485_524d2f3508_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "ResoluteSupportMedia",
+   "query_used": "training seminar"
+  },
+  "stellen (den Wecker stellen)": {
+   "query": "hand setting alarm clock",
+   "score": 24,
+   "status": "no-result"
+  },
+  "das Metall, -e": {
+   "query": "metal sheets steel",
+   "score": 22,
+   "status": "no-result"
+  },
+  "der Elektroingenieur, -e / die Elektroingenieurin, -nen": {
+   "query": "electrical engineer control panel",
+   "score": 22,
+   "file": "B1K4_Elektroingenieur.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d0/Kitty_Joyner_-_Electrical_Engineer_-_GPN-2000-001933.jpg/960px-Kitty_Joyner_-_Electrical_Engineer_-_GPN-2000-001933.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "Public domain",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "NACA",
+   "query_used": "electrical engineer"
+  },
+  "die Gerichtsverhandlung, -en": {
+   "query": "court trial in session",
+   "score": 22,
+   "status": "no-result"
+  },
+  "die Industrie, -n": {
+   "query": "industrial factory plant",
+   "score": 22,
+   "status": "no-result"
+  },
+  "die Landwirtschaft (Sg.)": {
+   "query": "agriculture tractor field",
+   "score": 22,
+   "file": "B1K4_Landwirtschaft.jpg",
+   "url": "https://live.staticflickr.com/3189/3029590229_a183cd0ae2.jpg",
+   "license": "CC BY-NC-ND 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "World Bank Photo Collection"
+  },
+  "der Rechtsanwalt, \"-e / die Rechtsanwältin, -nen": {
+   "query": "lawyer attorney with client",
+   "score": 22,
+   "file": "B1K4_Rechtsanwalt.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/55/Abdul_Aziz_Meslat_in_lawyer%27s_robe.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY-SA 4.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "wikimedia",
+   "creator": "AbdulAzizMeslat",
+   "query_used": "lawyer robe"
+  },
+  "der Reporter, - / die Reporterin, -nen": {
+   "query": "reporter microphone interview",
+   "score": 22,
+   "file": "B1K4_Reporter.jpg",
+   "url": "https://live.staticflickr.com/7148/6840840935_b774642864_b.jpg",
+   "license": "CC BY-NC-ND 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Mr.TinDC"
+  },
+  "die Gaststätte, -n": {
+   "query": "traditional german gasthaus restaurant",
+   "score": 22,
+   "file": "B1K4_Gaststätte.jpg",
+   "url": "https://live.staticflickr.com/3338/3407074715_5405bf2612_b.jpg",
+   "license": "CC BY-SA 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "sludgegulper",
+   "query_used": "Gasthaus"
+  },
+  "die Bescheinigung, -en": {
+   "query": "official certificate document stamp",
+   "score": 22,
+   "file": "B1K4_Bescheinigung.jpg",
+   "url": "https://live.staticflickr.com/5531/11356499024_4bc64c760c_b.jpg",
+   "license": "CC BY-NC-ND 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "sarahgb(theoriginal)"
+  },
+  "das Inserat, -e": {
+   "query": "newspaper classified ads",
+   "score": 22,
+   "file": "B1K4_Inserat.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c8/Hannoverscher_Kurier_No._03621%2C_Seite_4_unten%2C_1866-07-03._Ausschnitt_Friedrich_Wunder.jpg/960px-Hannoverscher_Kurier_No._03621%2C_Seite_4_unten%2C_1866-07-03._Ausschnitt_Friedrich_Wunder.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "Public domain",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "Friedrich Karl Wunder",
+   "query_used": "classified advertisements newspaper"
+  },
+  "zornig": {
+   "query": "furious angry face",
+   "score": 22,
+   "file": "B1K4_zornig.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8b/An_angry_man_with_an_empty_plate%2C_hungry.jpg/960px-An_angry_man_with_an_empty_plate%2C_hungry.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "Public domain",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "DALL·E 3",
+   "query_used": "angry man"
+  },
+  "ab|schreiben": {
+   "query": "student copying from neighbour exam",
+   "score": 22,
+   "file": "B1K4_ab_schreiben.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/75/School_exam_cheating_no_background.png/960px-School_exam_cheating_no_background.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "Original photo by Santeri Viinamäki, background removed by Mateus S. Figueiredo",
+   "query_used": "cheating exam"
+  },
+  "das Gericht, -e (Justiz)": {
+   "query": "courtroom interior",
+   "score": 20,
+   "status": "no-result"
+  }
+ }
+}

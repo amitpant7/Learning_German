@@ -1,5 +1,5 @@
 {
- "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; 22 of 72 notes (~31%)",
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; 22 of 72 notes (~31%); round 2 (2026-12-08): vetted, up to 3 candidates per word, thumbnails <=256px",
  "words": {
   "der Laptop, -s": {
    "query": "laptop computer",
@@ -176,6 +176,42 @@
    "url": "https://live.staticflickr.com/3220/2950342775_be3261ddbe_b.jpg",
    "license": "by-nc",
    "source": "flickr"
+  },
+  "an|klicken": {
+   "query": "computer mouse click hand",
+   "file": "A2K3_anklicken.jpg",
+   "url": "https://live.staticflickr.com/5282/5297464066_5164869e8e.jpg",
+   "license": "by-sa",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "die Freundschaft, -en": {
+   "query": "group of friends laughing",
+   "file": "A2K3_Freundschaft.jpg",
+   "url": "https://live.staticflickr.com/7725/17569715766_e63bcabe43_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "die Kindheit (Sg.)": {
+   "query": "children playing outside",
+   "file": "A2K3_Kindheit.jpg",
+   "url": "https://live.staticflickr.com/2471/3786077432_1b9a39be4a.jpg",
+   "license": "by-nc",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "kopieren": {
+   "query": "photocopy machine",
+   "file": "A2K3_kopieren.jpg",
+   "url": "https://live.staticflickr.com/42/98423379_e0c7bbfc0b_b.jpg",
+   "license": "by-nc",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
   }
  },
  "skipped_c1_band": [

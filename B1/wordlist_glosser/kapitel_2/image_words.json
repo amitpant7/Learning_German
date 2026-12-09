@@ -1,0 +1,240 @@
+{
+ "policy": "vetted, up to 3 candidates per word, thumbnails ≤256px (2026-12-08); Pexels/Pixabay first when keys exist, then Openverse, then Wikimedia Commons",
+ "words": {
+  "das Portemonnaie, -s": {
+   "query": "leather wallet with coins and cards",
+   "score": 34,
+   "status": "no-result"
+  },
+  "der Geldautomat, -en": {
+   "query": "ATM cash machine street",
+   "score": 34,
+   "file": "B1K2_Geldautomat.jpg",
+   "url": "https://live.staticflickr.com/4043/4331015200_3d2da86b21_b.jpg",
+   "license": "CC BY-NC-SA 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "PETERSHAGEN",
+   "query_used": "Geldautomat"
+  },
+  "die EC-Karte, -n": {
+   "query": "bank debit card payment terminal",
+   "score": 34,
+   "file": "B1K2_EC_Karte.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/2f/Comdirect_girocard.jpg",
+   "license": "CC BY-SA 4.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "wikimedia",
+   "creator": "Cedrick Braun",
+   "query_used": "girocard"
+  },
+  "die Taste, -n": {
+   "query": "computer keyboard keys close-up",
+   "score": 32,
+   "file": "B1K2_Taste.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Cherry_MX_Keycap_-_R2_%28Translucent_Black%29_%2840799371503%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "license": "CC BY 2.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "SparkFun Electronics from Boulder, USA",
+   "query_used": "keycap"
+  },
+  "der Knopf, \"-e": {
+   "query": "shirt buttons close-up",
+   "score": 32,
+   "file": "B1K2_Knopf.jpg",
+   "url": "https://live.staticflickr.com/2720/4110365406_2d25635174.jpg",
+   "license": "CC BY-NC-ND 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "heatherknitz",
+   "query_used": "sewing buttons"
+  },
+  "der Monitor, -en": {
+   "query": "computer monitor on desk",
+   "score": 32,
+   "file": "B1K2_Monitor.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6a/Workspace_setup_with_a_computer_monitor_and_desk_lamp_in_an_office_environment.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "wikimedia",
+   "creator": "Shixart1985"
+  },
+  "das Taschentuch, \"-er": {
+   "query": "paper tissue handkerchief",
+   "score": 32,
+   "file": "B1K2_Taschentuch.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Handkerchief_%28drawing%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "license": "CC0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "\nDavid Ring",
+   "query_used": "Papiertaschentuch"
+  },
+  "die Quittung, -en": {
+   "query": "paper shop receipt",
+   "score": 32,
+   "file": "B1K2_Quittung.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/3/35/Kassenbon_Intershop_Transit_Michendorf_DDR_1988.jpg",
+   "license": "CC BY-SA 4.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "wikimedia",
+   "creator": "Cyzen",
+   "query_used": "Kassenbon"
+  },
+  "nähen": {
+   "query": "sewing by hand needle and thread",
+   "score": 32,
+   "file": "B1K2_nähen.jpg",
+   "url": "https://live.staticflickr.com/8107/8541977337_e4e76dcf92_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Markus Grossalber"
+  },
+  "streichen": {
+   "query": "painting a wall with a paint roller",
+   "score": 32,
+   "file": "B1K2_streichen.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/57/Paint-roller_%2823956075297%29.jpg/960px-Paint-roller_%2823956075297%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY 2.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "r. nial bradshaw",
+   "query_used": "paint roller"
+  },
+  "das Magazin, -e": {
+   "query": "stack of glossy magazines",
+   "score": 30,
+   "file": "B1K2_Magazin.jpg",
+   "url": "https://live.staticflickr.com/2372/2278115499_a29bc03aa6_m.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "bravenewtraveler"
+  },
+  "die Wand, \"-e": {
+   "query": "empty painted wall in a room",
+   "score": 24,
+   "file": "B1K2_Wand.jpg",
+   "url": "https://live.staticflickr.com/52/120869477_9dcd44080e_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Qole Pejorian"
+  },
+  "auf|laden": {
+   "query": "smartphone charging with cable",
+   "score": 24,
+   "file": "B1K2_auf_laden.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5c/Inductive_charging_of_LG_smartphone_%282%29.jpg/960px-Inductive_charging_of_LG_smartphone_%282%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY 2.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "LG전자",
+   "query_used": "smartphone charging"
+  },
+  "ein|schalten": {
+   "query": "finger pressing power on switch",
+   "score": 24,
+   "file": "B1K2_ein_schalten.jpg",
+   "url": "https://live.staticflickr.com/5011/5495742853_a08e0827f6_b.jpg",
+   "license": "CC BY-SA 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "joelogon",
+   "query_used": "power button"
+  },
+  "kaputt|gehen": {
+   "query": "broken smartphone cracked screen",
+   "score": 24,
+   "file": "B1K2_kaputt_gehen.jpg",
+   "url": "https://live.staticflickr.com/8189/8353106918_10b0ba42bf_b.jpg",
+   "license": "CC BY-NC-SA 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "Daniel Kulinski"
+  },
+  "der Einbruch, \"-e": {
+   "query": "burglar breaking into house window",
+   "score": 22,
+   "file": "B1K2_Einbruch.jpg",
+   "url": "https://live.staticflickr.com/1205/861321715_bf69d39359.jpg",
+   "license": "CC BY-NC-ND 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "John Graham X",
+   "query_used": "burglar"
+  },
+  "der Rabatt, -e": {
+   "query": "percent discount price tag",
+   "score": 22,
+   "file": "B1K2_Rabatt.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/27/Black_Weekend_20_percent_discount_poster_at_the_Sterenborg%2C_Winschoten_%282019%29_02.jpg/960px-Black_Weekend_20_percent_discount_poster_at_the_Sterenborg%2C_Winschoten_%282019%29_02.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Origina",
+   "query_used": "Rabatt"
+  },
+  "die Gefahr, -en": {
+   "query": "danger warning sign",
+   "score": 22,
+   "file": "B1K2_Gefahr.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/29/Verkehrsschild_1956_Nordhessen.jpeg/960px-Verkehrsschild_1956_Nordhessen.jpeg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY 3.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "GFHund",
+   "query_used": "Gefahrstelle Schild"
+  },
+  "die Gebrauchsanweisung, -en": {
+   "query": "user manual booklet for appliance",
+   "score": 22,
+   "status": "no-result"
+  },
+  "ein|setzen": {
+   "query": "inserting batteries into device",
+   "score": 22,
+   "file": "B1K2_ein_setzen.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/0/09/Eveready_rechargeable_battery_charger_with_AA_rechargeable_NiMH_inserted_in_charger.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "license": "CC BY-SA 3.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "Superusergeneric",
+   "query_used": "inserting battery"
+  },
+  "an|schließen": {
+   "query": "plugging cable into laptop port",
+   "score": 22,
+   "status": "no-result"
+  },
+  "reinigen": {
+   "query": "cleaning a computer keyboard",
+   "score": 22,
+   "status": "no-result"
+  },
+  "frech": {
+   "query": "cheeky child sticking out tongue",
+   "score": 22,
+   "file": "B1K2_frech.jpg",
+   "url": "https://live.staticflickr.com/89/277673745_3e01ba81c9_b.jpg",
+   "license": "CC BY-NC-SA 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "BluegrassAnnie"
+  }
+ }
+}

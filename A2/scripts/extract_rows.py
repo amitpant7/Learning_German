@@ -39,7 +39,7 @@ DEFAULT_PDF = os.path.join(os.path.dirname(__file__), "..", "NWn_A2_Glossar_Engl
 MARKER_MAX_X = 110    # left margin: subsection markers like "1b"
 GERMAN_MAX_X = 315    # German column ends / English column starts
 LINE_Y_TOL = 4.0      # placements within this y-distance belong to one visual line
-BOLD_THRESHOLD_PT = 1.30   # stroke width above this (in pt at 11pt font) = bold
+BOLD_THRESHOLD_PT = 1.45   # stroke width above this (in pt at 11pt font) = bold. Was 1.30; raised 2026-12-08 — B1 has a 1.38pt regular glyph signature (Süßes, Salsa). Bold is 1.9–2.4pt, the bold-verb | bar 1.57pt; no A2 line changes.
 MIN_RUN_W_PT = 6.0    # ignore tiny placements (punctuation fragments, underline ticks)
 BAR_RUN_PX = 40       # a "stroke" run longer than this (px) is an underline bar, not a glyph stem
 
@@ -155,6 +155,7 @@ def main():
     ap.add_argument("--dpi", type=int, default=150)
     ap.add_argument("--out", required=True, help="render: output dir; lines: output JSON path")
     ap.add_argument("--debug", action="store_true")
+    ap.add_argument("--prefix", default="a2", help="render filename prefix, e.g. b1 -> b1_p01.png")
     args = ap.parse_args()
 
     doc = fitz.open(args.pdf)
@@ -164,7 +165,7 @@ def main():
         os.makedirs(args.out, exist_ok=True)
         for pn in pages:
             pix = doc[pn - 1].get_pixmap(dpi=args.dpi)
-            path = os.path.join(args.out, f"a2_p{pn:02d}.png")
+            path = os.path.join(args.out, f"{args.prefix}_p{pn:02d}.png")
             pix.save(path)
             print(f"rendered {path} ({pix.width}x{pix.height})")
     else:

@@ -1,5 +1,5 @@
 {
- "policy": "Top Openverse result taken directly, no vision QA (2026-07-13 policy). Queries built from the German sense in English, 2-3 strong nouns so Openverse's AND-ing still returns hits. Shortlist = 16 of 56 authored notes (~29%): scored C*10 + F*2 + pair - homonym_penalty, cut where concreteness drops from 2 to 1.",
+ "policy": "Top Openverse result taken directly, no vision QA (2026-07-13 policy). Queries built from the German sense in English, 2-3 strong nouns so Openverse's AND-ing still returns hits. Shortlist = 16 of 56 authored notes (~29%): scored C*10 + F*2 + pair - homonym_penalty, cut where concreteness drops from 2 to 1.; round 2 (2026-12-08): vetted, up to 3 candidates per word, thumbnails <=256px",
  "words": {
   "das Mountainbike, -s": {
    "query": "mountain bike",
@@ -130,6 +130,51 @@
    "url": "https://live.staticflickr.com/5082/5354041739_36d1cb0cb9_b.jpg",
    "license": "by-nc-sa",
    "source": "flickr"
+  },
+  "der Erfolg, -e": {
+   "query": "trophy winner celebrating",
+   "file": "A2K9_Erfolg.jpg",
+   "url": "https://live.staticflickr.com/5586/14030142958_41a32d14b5.jpg",
+   "license": "by-nd",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "der Wettbewerb, -e": {
+   "query": "running race competition",
+   "file": "A2K9_Wettbewerb.jpg",
+   "url": "https://live.staticflickr.com/3310/3309233075_3be9b89b9b_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "die Katastrophe, -n": {
+   "query": "earthquake destruction",
+   "file": "A2K9_Katastrophe.jpg",
+   "url": "https://live.staticflickr.com/2686/4275883583_131b46aeb4.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
+  },
+  "stark": {
+   "query": "strong man lifting weights",
+   "file": "A2K9_stark.jpg",
+   "url": "https://live.staticflickr.com/8013/7117216079_848877abeb_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "trocken": {
+   "query": "dry cracked earth drought",
+   "file": "A2K9_trocken.jpg",
+   "url": "https://live.staticflickr.com/3345/3487433937_0b800a7d17_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
   }
  },
  "skipped_c1_band": [

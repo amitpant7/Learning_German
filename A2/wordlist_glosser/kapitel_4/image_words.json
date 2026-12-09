@@ -1,5 +1,5 @@
 {
- "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band. Abstract emotions chapter — most headwords are feelings/function words that a photo cannot show unambiguously, so the shortlist is deliberately small (17 of 63 = 27%).",
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band. Abstract emotions chapter — most headwords are feelings/function words that a photo cannot show unambiguously, so the shortlist is deliberately small (17 of 63 = 27%).; round 2 (2026-12-08): vetted, up to 3 candidates per word, thumbnails <=256px",
  "words": {
   "der Führerschein, -e": {
    "query": "Führerschein",
@@ -145,6 +145,69 @@
    "url": "https://live.staticflickr.com/3069/3095396223_fd7c80c5dd_b.jpg",
    "license": "by-nc",
    "source": "flickr"
+  },
+  "die Freude, -n": {
+   "query": "joyful people jumping",
+   "file": "A2K4_Freude.jpg",
+   "url": "https://live.staticflickr.com/5566/14967475145_d89afa388b_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "die Liebe (Sg.)": {
+   "query": "couple in love",
+   "file": "A2K4_Liebe.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c1/Senior_couple_in_love_on_a_farm.jpg/1280px-Senior_couple_in_love_on_a_farm.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY 2.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "round": 2
+  },
+  "gratulieren": {
+   "query": "congratulating handshake",
+   "file": "A2K4_gratulieren.jpg",
+   "url": "https://live.staticflickr.com/8080/8276804348_799837f735_b.jpg",
+   "license": "by-nc",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "riesig": {
+   "query": "huge giant tree",
+   "file": "A2K4_riesig.jpg",
+   "url": "https://live.staticflickr.com/7314/16504840436_047ac06d82.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "stolz": {
+   "query": "proud parent graduation",
+   "file": "A2K4_stolz.jpg",
+   "url": "https://live.staticflickr.com/5110/5725228924_82f4562334_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "unglücklich": {
+   "query": "unhappy sad person",
+   "file": "A2K4_unglücklich.jpg",
+   "url": "https://live.staticflickr.com/7152/6697132255_c03c97f1a4_m.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "unterhalten (sich) (mit + D.)": {
+   "query": "two people talking conversation cafe",
+   "file": "A2K4_unterhalten.jpg",
+   "url": "https://live.staticflickr.com/8180/29215058274_e7cab6cb63_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
   }
  },
  "skipped_c1_band": [

@@ -1,0 +1,187 @@
+{
+ "policy": "vetted, up to 3 candidates per word, thumbnails ≤256px (2026-12-08); Pexels/Pixabay first when keys exist, then Openverse, then Wikimedia Commons",
+ "words": {
+  "der Krankenwagen, -": {
+   "query": "ambulance vehicle street",
+   "score": 34,
+   "file": "B1K8_Krankenwagen.jpg",
+   "url": "https://live.staticflickr.com/71/199419794_13ef0882e4.jpg",
+   "license": "by-nc-nd 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Zahnbürste, -n": {
+   "query": "toothbrush",
+   "score": 34,
+   "file": "B1K8_Zahnbürste.jpg",
+   "url": "https://live.staticflickr.com/65535/11693757123_3dae068266_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Zahnpasta, -pasten": {
+   "query": "toothpaste tube",
+   "score": 34,
+   "file": "B1K8_Zahnpasta.jpg",
+   "url": "https://live.staticflickr.com/6017/5999580885_194f2a7538_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 2
+  },
+  "die Fernbedienung, -en": {
+   "query": "TV remote control",
+   "score": 34,
+   "file": "B1K8_Fernbedienung.jpg",
+   "url": "https://live.staticflickr.com/2554/4120234538_befa13c902_b.jpg",
+   "license": "by-nc-sa 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Schulter, -n": {
+   "query": "human shoulder close-up",
+   "score": 34,
+   "file": "B1K8_Schulter.jpg",
+   "url": "https://live.staticflickr.com/2407/2152016411_03c5cdba25.jpg",
+   "license": "by-nc-sa 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "das Schmerzmittel, -": {
+   "query": "painkiller tablets blister pack",
+   "score": 34,
+   "file": "B1K8_Schmerzmittel.jpg",
+   "url": "https://live.staticflickr.com/1155/3174608146_5c94790aab_b.jpg",
+   "license": "by-nc-sa 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "der Pfleger, - / die Pflegerin, -nen": {
+   "query": "nurse caring for patient in hospital bed",
+   "score": 34,
+   "file": "B1K8_Pfleger.jpg",
+   "url": "https://live.staticflickr.com/2418/2220257496_4c55f45737_b.jpg",
+   "license": "by-nc 2.0",
+   "source": "flickr",
+   "attempt": 2
+  },
+  "der Knödel, -": {
+   "query": "bavarian bread dumplings on plate",
+   "score": 32,
+   "file": "B1K8_Knödel.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/26/Tiroler_speckknoedelsuppe.jpg",
+   "license": "by-sa 3.0",
+   "source": "wikimedia",
+   "attempt": 1
+  },
+  "der Pfannkuchen, -": {
+   "query": "stack of pancakes",
+   "score": 32,
+   "file": "B1K8_Pfannkuchen.jpg",
+   "url": "https://live.staticflickr.com/2403/1942835785_b05bab5e6c_b.jpg",
+   "license": "by-sa 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "der Schweinebraten, -": {
+   "query": "roast pork with dumplings and gravy",
+   "score": 32,
+   "file": "B1K8_Schweinebraten.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/03/Schweinebraten_Goldener_Adler_M%C3%BCrsbach.jpg/960px-Schweinebraten_Goldener_Adler_M%C3%BCrsbach.jpg",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 2
+  },
+  "das Steak, -s": {
+   "query": "grilled beef steak on plate",
+   "score": 32,
+   "file": "B1K8_Steak.jpg",
+   "url": "https://live.staticflickr.com/3284/2885879361_7b2c0e64a8.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Brust, \"-e": {
+   "query": "man holding his chest in pain",
+   "score": 32,
+   "status": "no-result"
+  },
+  "der Notausgang, \"-e": {
+   "query": "green emergency exit sign running man pictogram",
+   "score": 32,
+   "file": "B1K8_Notausgang.jpg",
+   "url": "https://live.staticflickr.com/65535/49207491736_158aa9cdb5_b.jpg",
+   "license": "by-nc-sa 2.0",
+   "source": "flickr",
+   "attempt": 2
+  },
+  "die Notaufnahme, -n": {
+   "query": "hospital emergency department entrance ambulance bay",
+   "score": 24,
+   "file": "B1K8_Notaufnahme.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/41/Accident_%5E_Emergency_forecourt%2C_University_Hospital%2C_Walsgrave%2C_Coventry_-_geograph.org.uk_-_4719507.jpg",
+   "license": "CC BY-SA 2.0",
+   "source": "wikimedia",
+   "attempt": 2
+  },
+  "ein|nehmen (Medikamente einnehmen)": {
+   "query": "person taking a pill with glass of water",
+   "score": 24,
+   "file": "B1K8_ein_nehmen.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/0f/Woman_taking_Hemp_CBD_Pills.jpg/960px-Woman_taking_Hemp_CBD_Pills.jpg",
+   "license": "CC BY 2.0",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "die Gymnastik (Sg.)": {
+   "query": "group doing stretching exercises in gym class",
+   "score": 22,
+   "file": "B1K8_Gymnastik.jpg",
+   "url": "https://live.staticflickr.com/216/479923241_7d01985d16_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "das Rätsel, -": {
+   "query": "crossword puzzle with pencil",
+   "score": 22,
+   "status": "no-result"
+  },
+  "der Schatten, -": {
+   "query": "people sitting in the shade of a tree",
+   "score": 22,
+   "status": "no-result"
+  },
+  "der Jazz (Sg.)": {
+   "query": "jazz band saxophone double bass live",
+   "score": 22,
+   "file": "B1K8_Jazz.jpg",
+   "url": "https://live.staticflickr.com/8353/8419824637_654b2abf5b_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "das Festnetz (Sg.)": {
+   "query": "landline telephone corded handset",
+   "score": 22,
+   "file": "B1K8_Festnetz.jpg",
+   "url": "https://live.staticflickr.com/6089/6127853053_e593e6e4f6_b.jpg",
+   "license": "by-nd 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Drogerie, -n": {
+   "query": "drugstore aisle toiletries shelves",
+   "score": 22,
+   "file": "B1K8_Drogerie.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2022-03-29_DM_Drogeriemarkt_Tauberbischofsheim_9.jpg/960px-2022-03-29_DM_Drogeriemarkt_Tauberbischofsheim_9.jpg",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 2
+  },
+  "der Moderator, -en / die Moderatorin, -nen": {
+   "query": "television presenter in studio",
+   "score": 22,
+   "status": "no-result"
+  }
+ }
+}

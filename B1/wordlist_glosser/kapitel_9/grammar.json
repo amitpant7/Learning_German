@@ -1,0 +1,55 @@
+{
+ "deck": "Learning German B1::Kapitel 9 - Grammar",
+ "model": "LG-Grammar",
+ "tags": [
+  "B1_Kapitel_9",
+  "Netzwerk_B1",
+  "grammar"
+ ],
+ "notes": [
+  {
+   "Chapter": "B1-9",
+   "Question": "Where does nicht go in a sentence — \"I don't know the artist\", \"I didn't see the original\", \"I'm not interested in modern art\"?",
+   "Rule": "To negate the <b>whole sentence</b>, nicht goes as far back as possible — after the object and most time words:<br>Ich kenne den Künstler <b>nicht</b>. · Ich komme heute <b>nicht</b>.<br>But it stays <b>in front of</b> the 'end parts': the second verb part, a preposition phrase the verb needs, a place or direction, and an adjective or noun after sein:<br>Ich habe das Original <b>nicht gesehen</b>. · Ich interessiere mich <b>nicht für</b> Kunst. · Er geht <b>nicht nach Hause</b>. · Das ist <b>nicht teuer</b>.",
+   "Example1_DE": "Wir haben das Original leider nicht gesehen – das Museum war geschlossen.",
+   "Example1_EN": "Unfortunately we didn't see the original – the museum was closed.",
+   "Example2_DE": "Ich interessiere mich eigentlich nicht für moderne Kunst.",
+   "Example2_EN": "Actually, I'm not interested in modern art.",
+   "Notes": "The book calls this <b>Satzverneinung</b> (sentence negation) and names the slots it can't jump: the <b>Verbteil</b> (Partizip II, infinitive, separable prefix — Er ruft <b>nicht an</b>, Ich kann <b>nicht kommen</b>) and the <b>Präpositionalergänzung</b> (sich interessieren für, warten auf, denken an — Sie wartet <b>nicht auf</b> den Bus). Builds on kein (A1: kein + noun) and A2-K6 (nicht mehr / kein … mehr): use <b>kein</b> for nouns with ein or no article (Ich habe <b>keine</b> Zeit), <b>nicht</b> for everything else — including nouns with der/die/das or a possessive (Ich finde <b>meinen</b> Schlüssel <b>nicht</b>). Time words usually come before nicht (Ich arbeite morgen nicht), manner words after it (Sie singt nicht gut). If you only want to negate ONE part of the sentence, nicht moves in front of that part — see the nicht …, sondern … card.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-9",
+   "Question": "How do you correct a wrong detail — \"It's NOT a copy, it's the original\", \"not on Monday but on Friday\"?",
+   "Rule": "To negate just <b>one part</b>, put <b>nicht</b> (or <b>kein</b>) directly in front of it and give the right version with <b>sondern</b>:<br>Ich komme <b>nicht am Montag</b>, <b>sondern</b> am Freitag.<br>Das ist <b>keine</b> Kopie, <b>sondern</b> das Original.<br><b>sondern</b> = 'but instead' — only after a negation; otherwise 'but' is <b>aber</b>. Comma before both.",
+   "Example1_DE": "Nicht die Putzfrau hat das Kunstwerk beschädigt, sondern ein Besucher.",
+   "Example1_EN": "It wasn't the cleaner who damaged the artwork, it was a visitor.",
+   "Example2_DE": "Er ist nicht mein Bruder, sondern mein Cousin – aber er ist wie ein Bruder für mich.",
+   "Example2_EN": "He isn't my brother but my cousin – but he's like a brother to me.",
+   "Notes": "The book calls this <b>Teilnegation</b> (partial negation), as opposed to the whole-sentence nicht on the 'Where does nicht go?' card. Compare: Ich komme heute <b>nicht</b> (I'm not coming at all) ↔ Ich komme <b>nicht heute</b>, sondern morgen (I am coming, just not today). In speech you stress the corrected word: nicht HEUte, sondern MORgen. sondern doesn't change the word order, and repeated words are usually dropped after it. <b>sondern vs aber</b>: after a negation, aber <b>adds</b> something (Das Bild ist nicht teuer, <b>aber</b> schön), sondern <b>replaces</b> the wrong thing (nicht mein Bruder, <b>sondern</b> mein Cousin). Don't confuse it with <b>nicht nur …, sondern auch</b> (B1-K8), which adds rather than corrects. English speakers' typical slip: *nicht …, aber …* where German needs sondern.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-9",
+   "Question": "What are forms like \"singend\", \"die schreienden Kinder\" or \"die Teilnehmenden\" — how do you make and use them?",
+   "Rule": "<b>Partizip I</b> = infinitive + <b>d</b>: singen → singen<b>d</b>, schreien → schreien<b>d</b>, teil|nehmen → teilnehmen<b>d</b>.<br>It means something is happening <b>at the same time</b> — like English '-ing'.<br>Before a noun it takes normal adjective endings: die schreiend<b>en</b> Kinder, ein lachend<b>er</b> Zuschauer.<br>As a noun: der/die Teilnehmend<b>e</b>, die Teilnehmend<b>en</b> — endings like der Angestellte.",
+   "Example1_DE": "Die Schauspieler rennen schreiend über die Bühne.",
+   "Example1_EN": "The actors run screaming across the stage.",
+   "Example2_DE": "Alle Teilnehmenden bekommen am Ende des Kurses eine Bescheinigung.",
+   "Example2_EN": "All participants get a certificate at the end of the course.",
+   "Notes": "Builds on A2-K8 (Partizip II as an adjective: eine gebrauchte Gitarre) and A2-K5 (der Angestellte / ein Angestellter — adjectives used as nouns). The difference: <b>Partizip I</b> is active and still going on (die <b>singenden</b> Kinder = the children who are singing), <b>Partizip II</b> is passive or finished (das <b>gesungene</b> Lied = the song that was sung). Without a noun it works like an adverb and has no ending: Sie kam <b>lachend</b> ins Zimmer. The noun form is now common as a gender-neutral plural: die <b>Studierenden</b>, die <b>Teilnehmenden</b>, die <b>Lehrenden</b> (instead of Studenten und Studentinnen). Some you already know as ordinary adjectives: spannend, anstrengend, dringend, kommende Woche, am folgenden Tag. Watch the stress — it stays where the verb has it: TEILnehmend, AUFregend.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-9",
+   "Question": "Someone took what you said the wrong way — how do you clear up a misunderstanding, or tone down what you said?",
+   "Rule": "Clear it up: <b>Das habe ich nicht so gemeint.</b> · <b>Da haben Sie mich falsch verstanden.</b> · <b>Ich glaube, das ist ein Missverständnis.</b><br>Say what you meant: <b>Ich wollte (damit) nur sagen, dass …</b> · <b>Ich meinte nicht …, sondern …</b><br>Tone it down: <b>Das war nicht böse gemeint.</b> · <b>So schlimm ist es auch wieder nicht.</b> · <b>nicht unbedingt</b> · <b>nicht ganz</b> · <b>eher</b>",
+   "Example1_DE": "Da haben Sie mich falsch verstanden: Ich wollte das Bild nicht kaufen, sondern nur fotografieren.",
+   "Example1_EN": "You misunderstood me there: I didn't want to buy the painting, just take a photo of it.",
+   "Example2_DE": "Dein Bild ist doch nicht schlecht! Ich wollte nur sagen, dass es nicht unbedingt mein Geschmack ist.",
+   "Example2_EN": "Your picture isn't bad at all! I only meant that it's not necessarily my taste.",
+   "Notes": "The chapter's improv-theatre scenes run on misunderstandings, and its k&k summary lists <b>relativieren</b> — taking the edge off something you've said. Negation does most of the softening: <b>nicht unbedingt</b> (not necessarily), <b>nicht ganz</b> (not quite), <b>nicht besonders</b> (not particularly), <b>gar nicht so schlecht</b> (actually not bad at all), <b>eher</b> (rather, B1-K1). The particle <b>doch</b> (B1-K7) makes a correction sound friendly: Das war <b>doch</b> nur ein Witz! Check before it goes wrong: <b>Wie meinen Sie das?</b> · <b>Habe ich Sie richtig verstanden, dass …?</b> If someone is hurt, apologise first (B1-K4 card: Das war keine Absicht), then explain. Note the past: ich habe es nicht so <b>gemeint</b> (meinen is regular).",
+   "Image": ""
+  }
+ ]
+}

@@ -1,5 +1,5 @@
 {
- "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band, cut at the 24-point cliff (17 of 53 notes = 32%)",
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band, cut at the 24-point cliff (17 of 53 notes = 32%); round 2 (2026-12-08): vetted, up to 3 candidates per word, thumbnails <=256px",
  "words": {
   "das Feuer, -": {
    "query": "campfire flames",
@@ -136,6 +136,69 @@
    "url": "https://live.staticflickr.com/51/108349477_b23747fde6_b.jpg",
    "license": "by-nc-nd",
    "source": "flickr"
+  },
+  "betrunken": {
+   "query": "drunk person bar",
+   "file": "A2K11_betrunken.jpg",
+   "url": "https://live.staticflickr.com/7175/6669061515_c57c23518e_b.jpg",
+   "license": "by-sa",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
+  },
+  "der Alkohol (Sg.)": {
+   "query": "bottles of wine and beer",
+   "file": "A2K11_Alkohol.jpg",
+   "url": "https://live.staticflickr.com/4047/4433318139_69f48ef1e6_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
+  },
+  "heizen": {
+   "query": "radiator heating home",
+   "file": "A2K11_heizen.jpg",
+   "url": "https://live.staticflickr.com/2148/2393901018_1978a6d852_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "produzieren": {
+   "query": "factory production line",
+   "file": "A2K11_produzieren.jpg",
+   "url": "https://live.staticflickr.com/6059/6390254961_f53019aaa4_b.jpg",
+   "license": "by-nc-sa",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "reich": {
+   "query": "rich man money",
+   "file": "A2K11_reich.jpg",
+   "url": "https://live.staticflickr.com/2752/4345641826_1cd877205b_b.jpg",
+   "license": "by-sa",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "schimpfen": {
+   "query": "parent scolding child",
+   "file": "A2K11_schimpfen.jpg",
+   "url": "https://live.staticflickr.com/4042/4369650053_53b50b51d2.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "verletzen": {
+   "query": "injured person bandage",
+   "file": "A2K11_verletzen.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d6/Improvised_bandage_for_injured_eye.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "license": "CC BY 2.0",
+   "source": "wikimedia",
+   "attempt": 2,
+   "round": 2
   }
  },
  "skipped_c1_band": [

@@ -1,0 +1,120 @@
+{
+ "policy": "vetted, up to 3 candidates per word, thumbnails ≤256px (2026-12-08); Pexels/Pixabay first when keys exist, then Openverse, then Wikimedia Commons",
+ "words": {
+  "der Fußgänger, - / die Fußgängerin, -nen": {
+   "query": "pedestrians crossing street at zebra crossing",
+   "score": 34,
+   "file": "B1K11_Fußgänger.jpg",
+   "url": "https://live.staticflickr.com/7172/26822316402_f653b417b6.jpg",
+   "license": "by-nc-nd 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "das Denkmal, \"-er": {
+   "query": "statue monument on city square",
+   "score": 34,
+   "file": "B1K11_Denkmal.jpg",
+   "url": "https://live.staticflickr.com/2032/3593055702_46003367df_b.jpg",
+   "license": "by-nc-sa 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "springen": {
+   "query": "person jumping high in the air outdoors",
+   "score": 34,
+   "status": "no-result"
+  },
+  "das Schaufenster, -": {
+   "query": "shop window display street",
+   "score": 32,
+   "file": "B1K11_Schaufenster.jpg",
+   "url": "https://live.staticflickr.com/4047/4643164936_fa10ef14c3_b.jpg",
+   "license": "by-nc-sa 2.0",
+   "source": "flickr",
+   "attempt": 2
+  },
+  "das Velo, -s (Schweizerdeutsch)": {
+   "query": "bicycle parked on city street",
+   "score": 32,
+   "file": "B1K11_Velo.jpg",
+   "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvaXMxMzQ4Ny1pbWFnZS1rd3Z5ZjVsei5qcGc.jpg",
+   "license": "cc0 1.0",
+   "source": "rawpixel",
+   "attempt": 1
+  },
+  "die Hochschule, -n": {
+   "query": "university campus main building",
+   "score": 24,
+   "file": "B1K11_Hochschule.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/b/bb/University_Main_Building.jpg",
+   "license": "by-sa 2.0",
+   "source": "wikimedia",
+   "attempt": 2
+  },
+  "die Diskussion, -en": {
+   "query": "group of people discussing around a meeting table",
+   "score": 24,
+   "file": "B1K11_Diskussion.jpg",
+   "url": "https://live.staticflickr.com/8366/8533907800_41b78c5bb6_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 2
+  },
+  "steigen": {
+   "query": "person climbing stairs up a tower",
+   "score": 24,
+   "file": "B1K11_steigen.jpg",
+   "url": "https://live.staticflickr.com/2070/2745775552_cedf15d488_b.jpg",
+   "license": "by-nc-nd 2.0",
+   "source": "flickr",
+   "attempt": 2
+  },
+  "schmal": {
+   "query": "narrow alley old town",
+   "score": 24,
+   "file": "B1K11_schmal.jpg",
+   "url": "https://live.staticflickr.com/3164/3089476305_e44433f4b4_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "ab|biegen": {
+   "query": "car turning at road junction with turn arrow",
+   "score": 24,
+   "status": "no-result"
+  },
+  "fließen": {
+   "query": "river flowing over stones",
+   "score": 22,
+   "file": "B1K11_fließen.jpg",
+   "url": "https://pd.w.org/2026/04/58669e3a78784e978.59439901-1536x2048.jpg",
+   "license": "cc0 1.0",
+   "source": "wordpress",
+   "attempt": 1
+  },
+  "die Rundfahrt, -en": {
+   "query": "sightseeing boat tour on lake with tourists",
+   "score": 22,
+   "file": "B1K11_Rundfahrt.jpg",
+   "url": "https://live.staticflickr.com/4100/4931802547_29ea004a83_b.jpg",
+   "license": "by-nc 2.0",
+   "source": "flickr",
+   "attempt": 2
+  },
+  "das Billett, -s (Schweizerdeutsch)": {
+   "query": "swiss train ticket",
+   "score": 22,
+   "status": "no-result"
+  },
+  "der Sozialarbeiter, - / die Sozialarbeiterin, -nen": {
+   "query": "social worker talking with a young person",
+   "score": 22,
+   "status": "no-result"
+  },
+  "rollen": {
+   "query": "ball rolling across grass",
+   "score": 22,
+   "status": "no-result"
+  }
+ }
+}

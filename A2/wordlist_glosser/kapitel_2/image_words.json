@@ -1,5 +1,5 @@
 {
- "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band",
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; round 2 (2026-12-08): vetted, up to 3 candidates per word, thumbnails <=256px",
  "words": {
   "die Klasse, -n": {
    "query": "school class pupils sitting at desks classroom",
@@ -219,6 +219,15 @@
    "url": "https://live.staticflickr.com/1518/24511081326_65dc609557_b.jpg",
    "license": "by",
    "source": "flickr"
+  },
+  "der/die Auszubildende, -n": {
+   "query": "apprentice carpenter",
+   "file": "A2K2_Auszubildende.jpg",
+   "url": "https://live.staticflickr.com/1225/529284346_a99a6222a4_b.jpg",
+   "license": "by-sa",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
   }
  },
  "skipped_c1_band": [

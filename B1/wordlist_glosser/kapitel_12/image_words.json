@@ -1,0 +1,119 @@
+{
+ "policy": "vetted, up to 3 candidates per word, thumbnails ≤256px (2026-12-08); Pexels/Pixabay first when keys exist, then Openverse, then Wikimedia Commons",
+ "words": {
+  "die Münze, -n": {
+   "query": "euro coins close-up",
+   "score": 34,
+   "file": "B1K12_Münze.jpg",
+   "url": "https://live.staticflickr.com/6005/5929574223_f3c14cea73_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 2
+  },
+  "das Bargeld (Sg.)": {
+   "query": "cash euro banknotes and coins",
+   "score": 34,
+   "file": "B1K12_Bargeld.jpg",
+   "url": "https://live.staticflickr.com/1121/1435739708_5cb0ad5c44.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "der Schein, -e": {
+   "query": "euro banknote",
+   "score": 32,
+   "file": "B1K12_Schein.jpg",
+   "url": "https://live.staticflickr.com/3287/2979032807_d97716e9c4_b.jpg",
+   "license": "by-nd 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "der Kasten, \"-": {
+   "query": "crate of water bottles",
+   "score": 32,
+   "file": "B1K12_Kasten.jpg",
+   "url": "https://live.staticflickr.com/437/19414107703_d39a3ea301_b.jpg",
+   "license": "by-nc 2.0",
+   "source": "flickr",
+   "attempt": 2
+  },
+  "die Kopie, -n": {
+   "query": "photocopier copying a document",
+   "score": 24,
+   "file": "B1K12_Kopie.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/6/6d/Xerox_photocopier_in_GlenOak_High_School_library_2004.jpg",
+   "license": "CC BY-SA 3.0",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "die Forschung, -en": {
+   "query": "scientist doing research in laboratory",
+   "score": 24,
+   "file": "B1K12_Forschung.jpg",
+   "url": "https://live.staticflickr.com/7217/7336892606_4310213cf9_b.jpg",
+   "license": "by-sa 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "der Verbraucher, - / die Verbraucherin, -nen": {
+   "query": "consumer shopping in supermarket",
+   "score": 24,
+   "file": "B1K12_Verbraucher.jpg",
+   "url": "https://live.staticflickr.com/3760/9472350901_0cf00651ee_b.jpg",
+   "license": "by-nc-nd 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "aus|ziehen (aus der Wohnung)": {
+   "query": "moving out boxes empty apartment",
+   "score": 24,
+   "file": "B1K12_aus_ziehen.jpg",
+   "url": "https://live.staticflickr.com/5163/5346367887_c23f0ed8b7_b.jpg",
+   "license": "by-sa 2.0",
+   "source": "flickr",
+   "attempt": 2
+  },
+  "der Staub (Sg.)": {
+   "query": "dust on wooden furniture surface",
+   "score": 22,
+   "status": "no-result"
+  },
+  "der Beleg, -e": {
+   "query": "paper payment slip receipt",
+   "score": 22,
+   "file": "B1K12_Beleg.jpg",
+   "url": "https://live.staticflickr.com/51/143561503_980a81f813_b.jpg",
+   "license": "by-nc 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "ein|zahlen": {
+   "query": "depositing cash at bank machine",
+   "score": 22,
+   "status": "no-result"
+  },
+  "die Zahlung, -en": {
+   "query": "card payment terminal paying",
+   "score": 22,
+   "file": "B1K12_Zahlung.jpg",
+   "url": "https://live.staticflickr.com/3756/9607998259_592769dc09_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "beten": {
+   "query": "person praying hands folded",
+   "score": 22,
+   "status": "no-result"
+  },
+  "das Menü, -s": {
+   "query": "website navigation menu on screen",
+   "score": 22,
+   "file": "B1K12_Menü.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/14/Parcela_auto_-_menu_In%C3%ADcio_no_iPhone_14_%282026%29.png/960px-Parcela_auto_-_menu_In%C3%ADcio_no_iPhone_14_%282026%29.png",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 3
+  }
+ }
+}

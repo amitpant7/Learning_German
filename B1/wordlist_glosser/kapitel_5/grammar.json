@@ -1,0 +1,66 @@
+{
+ "deck": "Learning German B1::Kapitel 5 - Grammar",
+ "model": "LG-Grammar",
+ "tags": [
+  "B1_Kapitel_5",
+  "Netzwerk_B1",
+  "grammar"
+ ],
+ "notes": [
+  {
+   "Chapter": "B1-5",
+   "Question": "How do you say WHY you do something — \"I cycle to protect the environment\" or \"…so that less rubbish is produced\"?",
+   "Rule": "Purpose (Wozu?) = <b>um … zu</b> or <b>damit</b> — both send the verb to the end.<br>Same subject in both parts → <b>um … zu</b> + infinitive: Ich fahre Rad, <b>um</b> die Umwelt <b>zu schützen</b>.<br>Different subjects → only <b>damit</b>: Ich erkläre es dir, <b>damit</b> du es <b>verstehst</b>.<br>In the um … zu clause the subject drops out completely.",
+   "Example1_DE": "Ich nehme immer eine Stofftasche mit, um keine Plastiktüte kaufen zu müssen.",
+   "Example1_EN": "I always take a cloth bag with me so I don't have to buy a plastic bag.",
+   "Example2_DE": "Viele Cafés verlangen Pfand, damit die Becher nicht im Müll landen.",
+   "Example2_EN": "Many cafés charge a deposit so that the cups don't end up in the bin.",
+   "Notes": "Builds on B1-K2's sodass card (sodass = the RESULT, never the purpose) and the weil cards (A1-K12, A2-K1: the REASON). Ask with <b>Wozu?</b> (what for?) → um … zu / damit; Warum? (why?) → weil.<br>Separable verbs take zu in the middle: um den Müll <b>wegzubringen</b>. With a modal verb, zu goes before the modal: um keine Tüte kaufen <b>zu müssen</b>.<br>No wollen / sollen / möchten in a damit clause — the purpose is already in damit. können is fine: damit wir Strom sparen (können).<br>Same subject: damit is possible but um … zu sounds more natural (Ich spare, um ein Rad zu kaufen).<br>Either clause can go first; then the main clause starts with its verb: <b>Um</b> Wasser <b>zu sparen</b>, <b>dusche</b> ich kürzer.<br>Don't confuse it with the da-word damit = with it (Was machst du damit?).",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-5",
+   "Question": "How do you say \"the more eco-friendly choice\", \"a bigger problem\" or \"the biggest rubbish heap\" — comparatives and superlatives in front of a noun?",
+   "Rule": "Make the comparative (-er) or superlative (-st) form first, then add the normal adjective ending:<br>die <b>umweltfreundlichere</b> Alternative · ein <b>größeres</b> Problem · mit dem <b>schnelleren</b> Zug<br>der <b>größte</b> Müllberg · die <b>beste</b> Lösung · in den <b>meisten</b> Städten<br>Exception: <b>mehr</b> and <b>weniger</b> never take an ending: mehr Müll, weniger Plastik.",
+   "Example1_DE": "Die Mehrwegflasche ist die umweltfreundlichere Alternative zur Einwegflasche.",
+   "Example1_EN": "The reusable bottle is the more eco-friendly alternative to the disposable one.",
+   "Example2_DE": "Für längere Reisen nehme ich den Zug – das ist die beste Lösung.",
+   "Example2_EN": "For longer journeys I take the train – that's the best solution.",
+   "Notes": "Builds on A2-K3 (schneller als / am schnellsten — mostly after a verb) and A1-K9's adjective endings. Nothing new to learn about the endings: the comparative or superlative is just a longer stem — der neue → der neu<b>ere</b> → der neu<b>este</b>.<br>Watch the double -er: ein größ<b>er</b><b>er</b> Bedarf = comparative -er + masculine ending -er.<br>Irregulars keep their special stems: gut → besser- → best- · hoch → höher- → höchst- (the c disappears) · nah → näher- → nächst- · viel → mehr (no ending!) → meist- (die meisten Leute).<br>A superlative before a noun always has an article: <b>der</b> kürzeste Weg. am …-sten stays for after a verb: Dieser Weg ist <b>am kürzesten</b>.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-5",
+   "Question": "In a discussion, how do you state your position firmly — and politely contradict someone?",
+   "Rule": "Your position: <b>Ich bin der Ansicht, dass</b> … · <b>Ich stehe auf dem Standpunkt, dass</b> … · <b>Meiner Ansicht nach</b> + verb …<br>Contradict: <b>Da muss ich Ihnen widersprechen.</b> · <b>Das sehe ich völlig anders.</b><br>Admit a point first: <b>Da haben Sie allerdings recht, aber</b> … · <b>Das stimmt zwar, aber</b> …",
+   "Example1_DE": "Ich stehe auf dem Standpunkt, dass Plastiktüten im Supermarkt verboten sein sollten.",
+   "Example1_EN": "I take the view that plastic bags should be banned in supermarkets.",
+   "Example2_DE": "Da muss ich Ihnen widersprechen – Bio-Obst, das um die halbe Welt fliegt, ist nicht automatisch umweltfreundlich.",
+   "Example2_EN": "I have to disagree with you there – organic fruit that's flown halfway round the world isn't automatically eco-friendly.",
+   "Notes": "Builds on A2-K2 (Meiner Meinung nach / Ich finde / Das sehe ich anders / zustimmen); B1 adds the more formal, debate-style frames.<br>Case traps: <b>der</b> Ansicht sein is genitive — Ich bin <b>der</b> Ansicht (never 'die Ansicht'). widersprechen takes the Dativ, just like zustimmen: Ich widerspreche <b>dir</b> / <b>Ihnen</b>.<br>Word order: after Meiner Ansicht nach the verb comes next (Meiner Ansicht nach <b>ist</b> das falsch); the dass frames send the verb to the end.<br>allerdings concedes a point: Da hast du allerdings recht = Admittedly, you're right there. zwar … aber does the same inside one sentence: Das ist zwar teurer, aber es hält länger.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-5",
+   "Question": "How do you talk about figures — \"Meat consumption is about 52 kilos per person\", \"below average\", \"a new record\"?",
+   "Rule": "A figure 'is' a value → <b>liegen bei</b> + D.: Der Anteil <b>liegt bei</b> zwei Prozent.<br>Compared with the average: <b>über / unter dem Durchschnitt</b> liegen · <b>im Durchschnitt</b> = on average<br>Per …: <b>pro</b> Kopf / Person / Jahr (no article)<br>Highest ever: <b>einen Rekord erreichen</b> · so hoch wie <b>noch nie</b>",
+   "Example1_DE": "Der Fleischkonsum in Deutschland liegt bei etwa 52 Kilo pro Kopf und Jahr.",
+   "Example1_EN": "Meat consumption in Germany is about 52 kilos per person per year.",
+   "Example2_DE": "Unser Stromverbrauch liegt deutlich unter dem Durchschnitt.",
+   "Example2_EN": "Our electricity consumption is well below average.",
+   "Notes": "Builds on A2-K12 (etwa / knapp / gut + number). liegen bei is the neutral verb for any measured value — prices, temperatures, percentages: Die Temperatur liegt bei 30 Grad.<br>Changes: steigen / sinken <b>auf</b> = to (the new value) vs. <b>um</b> = by (the difference): Der Preis ist <b>um</b> 10 Cent <b>auf</b> 1,50 Euro gestiegen.<br>Writing numbers: 2,5 Prozent (decimal comma), 18 Millionen Tonnen (Millionen is a noun, so capitalised), 1 Tonne = 1.000 Kilo.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-5",
+   "Question": "How do you describe stormy or changeable weather — \"It's thundering\", \"It's foggy\", \"It's going to be stormy\"?",
+   "Rule": "Weather verbs only work with <b>es</b>: es blitzt · es donnert · es hagelt · es nieselt (like A1's es regnet, es schneit)<br>Many weather adjectives are noun + <b>-ig</b>: der Nebel → <b>neblig</b>, die Wolke → <b>wolkig</b>, die Sonne → <b>sonnig</b>, der Wind → <b>windig</b><br>A few take <b>-isch</b>: der Sturm → <b>stürmisch</b>, der Regen → <b>regnerisch</b>",
+   "Example1_DE": "Gestern Abend hat es stundenlang geblitzt und gedonnert.",
+   "Example1_EN": "Yesterday evening there was thunder and lightning for hours.",
+   "Example2_DE": "Morgen früh wird es neblig, am Nachmittag sogar stürmisch.",
+   "Example2_EN": "Tomorrow morning it'll be foggy, and in the afternoon even stormy.",
+   "Notes": "Builds on A1-K12 (es regnet / es ist sonnig / es wird windig). The weather verbs form the Perfekt with haben: es hat gehagelt, es hat gedonnert.<br>-ig is pronounced like 'ich': neblig = NEHB-lich (the second e of Nebel drops).<br>Temperature and air: es ist mild / feucht / schwül (muggy).<br>Nouns: der Blitz (lightning), der Donner (thunder), der Hagel (hail), der Sturm (strong wind, gale) — das Gewitter (A2) is the whole thunderstorm.",
+   "Image": ""
+  }
+ ]
+}

@@ -30,7 +30,7 @@ from pathlib import Path
 OPENVERSE = "https://api.openverse.org/v1/images/?q={q}&page_size=5"
 COMMONS = ("https://commons.wikimedia.org/w/api.php?action=query&generator=search"
            "&gsrsearch={q}&gsrnamespace=6&gsrlimit=5&prop=imageinfo"
-           "&iiprop=url|extmetadata&iiurlwidth=1000&format=json")
+           "&iiprop=url|extmetadata&iiurlwidth=960&format=json")
 # Wikimedia asks API clients for contact info in the User-Agent. Supply yours via the
 # WIKIMEDIA_CONTACT env var (e.g. an email) so it stays out of the published repo.
 _CONTACT = os.environ.get("WIKIMEDIA_CONTACT", "personal Anki vocab deck")

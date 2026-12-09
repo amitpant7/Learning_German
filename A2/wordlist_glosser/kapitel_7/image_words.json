@@ -1,5 +1,5 @@
 {
- "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band",
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; round 2 (2026-12-08): vetted, up to 3 candidates per word, thumbnails <=256px",
  "words": {
   "landen": {
    "query": "airplane landing runway",
@@ -196,6 +196,132 @@
    "url": "https://live.staticflickr.com/2582/3694082478_d788eb9e41_b.jpg",
    "license": "by",
    "source": "flickr"
+  },
+  "das Fahrzeug, -e": {
+   "query": "vehicles on road traffic",
+   "file": "A2K7_Fahrzeug.jpg",
+   "url": "https://live.staticflickr.com/3373/3492674400_a45a462e1e_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "das Kraftfahrzeug, -e (= das Kfz)": {
+   "query": "motor vehicle car side view",
+   "file": "A2K7_Kraftfahrzeug.jpg",
+   "url": "https://live.staticflickr.com/5814/21954222146_7014abd30e_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "der Artikel, -": {
+   "query": "newspaper article",
+   "file": "A2K7_Artikel.jpg",
+   "url": "https://live.staticflickr.com/2749/4278112899_1e53c6b2ef_b.jpg",
+   "license": "by-nc",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "der Diesel, -": {
+   "query": "diesel fuel pump nozzle",
+   "file": "A2K7_Diesel.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c0/SPBU_Pertamina_2022.jpg/1280px-SPBU_Pertamina_2022.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "round": 2
+  },
+  "der Pkw, -s": {
+   "query": "family car sedan",
+   "file": "A2K7_Pkw.jpg",
+   "url": "https://live.staticflickr.com/8021/7643178332_527ffabe4a_b.jpg",
+   "license": "by-sa",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
+  },
+  "die Linie, -n": {
+   "query": "city bus route number",
+   "file": "A2K7_Linie.jpg",
+   "url": "https://live.staticflickr.com/4107/5218842435_0744faeabb_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
+  },
+  "die Mama, -s": {
+   "query": "mother hugging child",
+   "file": "A2K7_Mama.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/68/Mary_Cassatt_-_Mother_and_Child_%28The_Goodnight_Hug%29.jpg/1280px-Mary_Cassatt_-_Mother_and_Child_%28The_Goodnight_Hug%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "Public domain",
+   "source": "wikimedia",
+   "attempt": 3,
+   "round": 2
+  },
+  "die Monatskarte, -n": {
+   "query": "monthly transit pass ticket",
+   "file": "A2K7_Monatskarte.jpg",
+   "url": "https://live.staticflickr.com/3137/2549579098_c3fdc42fa7_b.jpg",
+   "license": "by-sa",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "elektrisch": {
+   "query": "electric car charging",
+   "file": "A2K7_elektrisch.jpg",
+   "url": "https://live.staticflickr.com/3285/2492684025_7d3e73e682_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "halten": {
+   "query": "bus stopping at bus stop",
+   "file": "A2K7_halten.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/55/Suroboyo_Bus_R5_bus_stopping_at_Pangsud_Bus_Stop.jpg/1280px-Suroboyo_Bus_R5_bus_stopping_at_Pangsud_Bus_Stop.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY 4.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "round": 2
+  },
+  "lösen": {
+   "query": "jigsaw puzzle solving",
+   "file": "A2K7_lösen.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/c/c4/Jigsaw_puzzle_solving_2.jpg",
+   "license": "by-sa",
+   "source": "wikimedia",
+   "attempt": 2,
+   "round": 2
+  },
+  "parken": {
+   "query": "parked cars parking lot",
+   "file": "A2K7_parken.jpg",
+   "url": "https://live.staticflickr.com/4663/24760952367_ce06f31e74_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "tanken": {
+   "query": "refueling car at gas station pump",
+   "file": "A2K7_tanken.jpg",
+   "url": "https://live.staticflickr.com/5265/5569380818_e21e124caf_b.jpg",
+   "license": "by-sa",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "versprechen": {
+   "query": "pinky promise hands",
+   "file": "A2K7_versprechen.jpg",
+   "url": "https://live.staticflickr.com/2237/2462794723_b5132f840f_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
   }
  },
  "skipped_c1_band": [

@@ -1,8 +1,8 @@
-# German A1 & A2 Vocab — *Netzwerk neu* Anki Decks
+# German A1, A2 & B1 Vocab — *Netzwerk neu* Anki Decks
 
-From-scratch Anki decks for **Netzwerk neu A1** and **Netzwerk neu A2** (Klett Verlag), built chapter by chapter with vocabulary, grammar, real conversational phrases, and verb drills — enriched with audio, IPA, and images. Built with the help of [Claude](https://claude.com/claude-code) — checked and manually verified as I learned along.
+From-scratch Anki decks for **Netzwerk neu A1**, **Netzwerk neu A2** and **Netzwerk neu B1** (Klett Verlag), built chapter by chapter with vocabulary, grammar, real conversational phrases, and verb drills — enriched with audio, IPA, and images. Built with the help of [Claude](https://claude.com/claude-code) — checked and manually verified as I learned along.
 
-This repo contains the exported deck (`Anki_Decks/`) and, since I wanted this to be genuinely reusable rather than just a data dump, the entire pipeline that built them (`A1/` and `A2/`, each with `scripts/` + `wordlist_glosser/`) — the scripts, per-chapter data, and decisions behind every card.
+This repo contains the exported decks (`Anki_Decks/`) and, since I wanted this to be genuinely reusable rather than just a data dump, the entire pipeline that built them (`A1/` and `A2/`, each with `scripts/` + `wordlist_glosser/`; `B1/` holds only its `wordlist_glosser/`, since it was built with the A2 scripts) — the scripts, per-chapter data, and decisions behind every card.
 
 > **Why chapter-by-chapter?** Most German Anki decks out there are just a flat 500–1,000 word A1 list, disconnected from any textbook. I built this one because I wanted to review vocabulary *alongside* my actual lessons — finish Kapitel 5 in class, study the Kapitel 5 deck that same week, not some unrelated frequency list. Each Kapitel here is its own subdeck, matching the textbook's own progression, so you always know exactly which cards correspond to what you just learned.
 
@@ -16,6 +16,7 @@ Download the level you're studying — each file is self-contained:
 |---|---|---|
 | A1 | **[`Anki_Decks/German_A1_Vocab.apkg`](Anki_Decks/German_A1_Vocab.apkg)** | **German A1 Vocab** — `Kapitel N - Vocabulary` / `- Grammar` subdecks, plus `Phrases` and `Verbformen` |
 | A2 | **[`Anki_Decks/German_A2_Vocab.apkg`](Anki_Decks/German_A2_Vocab.apkg)** | **German A2 Vocab** — `Kapitel N - Vocabulary` / `- Grammar` subdecks |
+| B1 | **[`Anki_Decks/German_B1_Vocab.apkg`](Anki_Decks/German_B1_Vocab.apkg)** | **German B1 Vocab** — `Kapitel N - Vocabulary` / `- Grammar` subdecks |
 
 1. Open Anki → **File → Import…** → select the `.apkg`.
 2. Audio and images are bundled inside the package — nothing else to download or configure.
@@ -80,10 +81,10 @@ Counts below are **words (vocabulary notes)**, not cards — every word generate
 | Vocabulary notes | **827** (1,654 cards, German→English + English→German) |
 | Grammar notes | **55** |
 | **Total in this release** | **882 notes / 1,709 cards** |
-| Vocabulary cards with an image | **256** (31%) |
-| Vocabulary with real human audio | **811 of 827** (98.1%, Wikimedia Commons native-speaker recordings) |
+| Vocabulary cards with an image | **337** (41%) |
+| Vocabulary with real human audio | **811 of 827** (98.1%, Wikimedia Commons native-speaker recordings; the other 16 are Gemini TTS) |
 
-A2 uses a **bold-only** scope throughout: only the words the glossary marks as must-know (bold) were carded, so there's no reserve deck. Every A2 word was checked against the whole A1 deck first — a word already taught in A1 with the same meaning is skipped; a genuinely new sense of a known word gets its own card with a qualifier in the German field (e.g. `der Platz (Sitzplatz)` "seat" vs. A1's "square"), so no two cards ever share a front with different answers. A handful of errors in the printed glossary (swapped genders, wrong glosses) are corrected on the cards.
+A2 uses a **bold-only** scope throughout: only the words the glossary marks as must-know (bold) were carded, so there's no reserve deck. Every A2 word was checked against the whole A1 deck first — a word already taught in A1 with the same meaning is skipped; a genuinely new sense of a known word gets its own card with a qualifier in the German field (e.g. `der Platz (Sitzplatz)` "seat" vs. A1's "square"), so no two cards ever share a front with different answers. A handful of errors in the printed glossary (swapped genders, wrong glosses) are corrected on the cards. A second, hand-vetted image round (December 2026) took A2 from 256 to 337 illustrated words.
 
 ![Bar chart of vocabulary words per Kapitel, A1 vs A2](assets/a2_kapitel_word_counts.png)
 
@@ -103,12 +104,43 @@ A2 uses a **bold-only** scope throughout: only the words the glossary marks as m
 | 12 | Gute Unterhaltung! | 47 | 4 |
 | **Total** | | **827** | **55** |
 
+### B1
+
+| | |
+|---|---|
+| Chapters covered | **12 of 12** — full *Netzwerk neu B1* (Kapitel 1–12) |
+| Vocabulary notes | **872** (1,744 cards, German→English + English→German) |
+| Grammar notes | **55** (4–5 per chapter) |
+| **Total in this release** | **927 notes / 1,799 cards** |
+| Vocabulary cards with an image | **208** (24%) |
+| Vocabulary with real human audio | **860 of 872** (98.6%, Wikimedia Commons native-speaker recordings; the other 12 are Gemini TTS) |
+
+B1 follows the same **bold-only** scope as A2, so again there's no reserve deck. Every B1 word was checked against both A1 and A2 before it was carded — a word already taught earlier with the same meaning is skipped, a genuinely new sense gets a qualifier in the German field — and a final duplicate audit found no two cards sharing a front, and no two sharing the same English answer (so every English→German card has exactly one right answer). English glosses never contain the German word, so the English→German front can't give the answer away. The 12 Gemini TTS clips are mostly two-part conjunctions such as *entweder … oder*, which Commons has no recording for. Every image was vetted from up to three candidates.
+
+![Bar chart of vocabulary words per Kapitel, A1 vs A2 vs B1](assets/b1_kapitel_word_counts.png)
+
+| Kapitel | Theme | Words | Grammar cards |
+|---|---|---|---|
+| 1 | Gute Reise! | 68 | 4 |
+| 2 | Das ist ja praktisch! | 79 | 4 |
+| 3 | Veränderungen | 99 | 5 |
+| 4 | Arbeitswelt | 91 | 5 |
+| 5 | Umweltfreundlich? | 95 | 5 |
+| 6 | Blick nach vorn | 52 | 4 |
+| 7 | Zwischenmenschliches | 83 | 5 |
+| 8 | Rund um Körper und Geist | 73 | 5 |
+| 9 | Kunststücke | 64 | 4 |
+| 10 | Miteinander | 73 | 5 |
+| 11 | Stadt, Land, Fluss | 46 | 5 |
+| 12 | Geld regiert die Welt? | 49 | 4 |
+| **Total** | | **872** | **55** |
+
 ---
 
 ## 3. Features
 
 **Content**
-- Full coverage of all 12 chapters of *Netzwerk neu A1* — vocabulary, grammar, a cross-chapter Phrases deck, and a verb-conjugation drill deck — and all 12 chapters of *Netzwerk neu A2* (vocabulary + grammar)
+- Full coverage of all 12 chapters of *Netzwerk neu A1* — vocabulary, grammar, a cross-chapter Phrases deck, and a verb-conjugation drill deck — and all 12 chapters each of *Netzwerk neu A2* and *Netzwerk neu B1* (vocabulary + grammar)
 - Nouns are always learned with their article and plural (`die Flasche, -n`), never a bare noun
 - 2–3 original example sentences per vocabulary word — the first is always visible, extras sit behind a collapsible tap so the card back doesn't get cluttered
 - IPA transcription on essentially every vocabulary card
@@ -122,16 +154,17 @@ A2 uses a **bold-only** scope throughout: only the words the glossary marks as m
 - Grammar topics that are naturally taught piecemeal across chapters (personal pronouns across three cases, possessive articles) were consolidated into single full-table overview cards once the last piece was introduced, instead of leaving review scattered across chapters
 
 **Visual memory**
-- 341 vocabulary cards carry an image (85 in A1, 256 in A2), chosen through a deliberate concreteness/frequency scoring pass per chapter rather than illustrating everything — leans on the picture-superiority effect without turning every card into a picture book
+- 630 vocabulary cards carry an image (85 in A1, 337 in A2, 208 in B1), chosen through a deliberate concreteness/frequency scoring pass per chapter rather than illustrating everything — leans on the picture-superiority effect without turning every card into a picture book
+- B1's images and A2's second image round were vetted: up to three candidates per word, judged from thumbnails, rejecting wrong-sense pictures, readable English text that would give the answer away, and heavy watermarks
 - Contrast pairs (*kalt/warm*, *früh/spät*) are imaged together or not at all, so the visual contrast stays meaningful
 
 **Audio** — real human speech prioritized over synthetic, through a four-source waterfall:
 1. German 360 – A1 (iLL)
 2. Languages on Fire – German
 3. Wiktionary / Wikimedia Commons recordings
-4. `edge-tts` neural voice (`de-DE-KatjaNeural`) — only as a last resort
+4. Synthetic speech — only as a last resort: `edge-tts` neural voice (`de-DE-KatjaNeural`) in the A1 release; Google Gemini TTS (voice Kore) for A2 and B1
 
-From A2 onward (and backfilled into A1), Wikimedia Commons is queried in batches for native-speaker `De-<Wort>.ogg` recordings, which lifted real-human coverage to 898/907 words in A1 and 811/827 in A2.
+From A2 onward (and backfilled into A1), Wikimedia Commons is queried in batches for native-speaker `De-<Wort>.ogg` recordings, which lifted real-human coverage to 898/907 words in A1, 811/827 in A2, and 860/872 in B1. (Sources 1–2 were only used for A1; A2 and B1 go straight from Commons to the TTS fallback.)
 
 (The Goethe-Institut A1 wordlist was deliberately skipped as a source — it's Google TTS, not real speech.)
 
@@ -154,6 +187,7 @@ From A2 onward (and backfilled into A1), Wikimedia Commons is queried in batches
 **Built with an auditable pipeline, not hand-typed**
 - Every chapter went through a reproducible process: PDF glossary → word list → audio/IPA lookup → authored JSON → Anki notes → generated audio → sourced images (see `A1/scripts/` + `A1/wordlist_glosser/`)
 - A duplicate-checker cross-references every new chapter's words against everything already in the deck before any card is created
+- A2 and B1 were built level-at-a-time with `A2/scripts/` (B1 reuses them, pointed at the new level with `--level B1`): programmatic bold detection for the copy-protected glossary PDFs, batched Commons audio, image fetch, and a cross-level duplicate audit (`dupe_audit.py` + `dupe_triage.py`) run before anything is written to Anki
 
 ---
 
@@ -161,7 +195,7 @@ From A2 onward (and backfilled into A1), Wikimedia Commons is queried in batches
 
 ```
 German/
-├── Anki_Decks/                # The release: German_A1_Vocab.apkg, German_A2_Vocab.apkg, NOTES.md, AnkiWeb listing text
+├── Anki_Decks/                # The release: German_A1/A2/B1_Vocab.apkg, NOTES.md, AnkiWeb listing texts
 ├── A1/
 │   ├── scripts/                # ALL shared/reusable pipeline scripts: check_duplicates, lookup_audio,
 │   │                            # create_notes, generate_audio, extract_bold, create_verb_notes, ...
@@ -173,8 +207,11 @@ German/
 │   └── (the Klett Verlag glossary PDF and photographed textbook reference pages also live here,
 │        but are gitignored — not published, see §6 Credits & license)
 ├── A2/
-│   ├── scripts/                # A2 pipeline: stroke-width bold detection for the copy-protected PDF,
+│   ├── scripts/                # A2 + B1 pipeline: stroke-width bold detection for the copy-protected PDFs,
 │   │                            # batched Commons audio, image fetch, offline + cross-level dedup, verify
+│   └── wordlist_glosser/
+│       └── kapitel_1/ … kapitel_12/   # vocab.json / grammar.json / image_words.json / audio_words.txt
+├── B1/                        # No scripts of its own — built with A2/scripts/ (`--level B1`)
 │   └── wordlist_glosser/
 │       └── kapitel_1/ … kapitel_12/   # vocab.json / grammar.json / image_words.json / audio_words.txt
 ├── assets/                    # README charts (+ their HTML sources)
@@ -191,23 +228,26 @@ You only need this section if you want to regenerate the deck or add a new chapt
 1. `cd A1` — every relative path in `CLAUDE.md`'s workflow and the pipeline scripts (`scripts/...`, `wordlist_glosser/kapitel_N/...`) is relative to this folder.
 2. Requires [Anki](https://apps.ankiweb.net/) + the [AnkiConnect](https://ankiweb.net/shared/info/2055492159) add-on running locally (`localhost:8765`).
 3. Requires the source glossary PDF at `A1/A1_Glossar_Englisch.pdf` (not included — see §6); everything else needed is already in this repo.
-4. Follow the phase-by-phase workflow in `CLAUDE.md` ("Workflow for Each New Chapter") or invoke the `process-new-kapitel` Claude Code skill. For a whole course level (how A2 was built), use the `process-new-level` skill.
+4. Follow the phase-by-phase workflow in `CLAUDE.md` ("Workflow for Each New Chapter") or invoke the `process-new-kapitel` Claude Code skill. For a whole course level (how A2 and B1 were built), use the `process-new-level` skill — it reuses `A2/scripts/` (the dedup, audit and verify scripts take `--level B1`, the PDF reader `--pdf`), so a new level needs only its own `wordlist_glosser/` and its glossary PDF.
 
 ---
 
 ## 6. Credits & license
 
-Built from **Netzwerk neu A1** (Klett Verlag, 2020) and **Netzwerk neu A2** (Klett Verlag) — the textbooks and their glossary PDFs are **not** included or redistributed in this repository; only the resulting flashcards (original example sentences, translations, IPA, and audio/image sourcing) are shared.
+Built from **Netzwerk neu A1** (Klett Verlag, 2020), **Netzwerk neu A2** and **Netzwerk neu B1** (Klett Verlag) — the textbooks and their glossary PDFs are **not** included or redistributed in this repository; only the resulting flashcards (original example sentences, translations, IPA, and audio/image sourcing) are shared.
 
 | Source | Used for |
 |---|---|
 | [German 360 – A1 (iLL)](https://ankiweb.net/) / Languages on Fire – German | Real human audio |
 | Wiktionary / Wikimedia Commons | Real human audio recordings + some images |
-| [edge-tts](https://github.com/rany2/edge-tts) (`de-DE-KatjaNeural`) | Neural TTS audio, fallback only |
+| [edge-tts](https://github.com/rany2/edge-tts) (`de-DE-KatjaNeural`) | Neural TTS audio, A1 fallback only |
+| [Google Gemini TTS](https://ai.google.dev/gemini-api/docs/speech-generation) (`gemini-3.8-flash-tts`, voice Kore, de-DE) | TTS fallback for A2 and B1 (16 + 12 clips) |
 | [Openverse](https://openverse.org/) | Vocabulary card images |
 | [FSRS](https://github.com/open-spaced-repetition/fsrs4anki) | Spaced-repetition scheduler (via Anki 23.10+) |
 | [Anki](https://apps.ankiweb.net/) / [AnkiConnect](https://ankiweb.net/shared/info/2055492159) | Platform and the API this pipeline is built on |
 | [Claude](https://claude.com/claude-code) (Anthropic) | Built with the help of Claude — checked and manually verified as I learned along |
+
+Credits for A2 and B1 media are recorded per chapter: `wordlist_glosser/kapitel_N/image_words.json` gives the pictures' source URLs and licenses, and `kapitel_N/audio/attribution.json` gives each Commons recording's URL, license and (where Commons lists one) creator.
 
 **License: [Personal use only](LICENSE)** — free to download and study from, not for redistribution, resale, or commercial use. See [`LICENSE`](LICENSE) for the full terms.
 

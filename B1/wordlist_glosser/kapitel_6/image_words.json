@@ -1,0 +1,165 @@
+{
+ "policy": "vetted, up to 3 candidates per word, thumbnails ≤256px (2026-12-08); Pexels/Pixabay first when keys exist, then Openverse, then Wikimedia Commons",
+ "words": {
+  "staubsaugen": {
+   "query": "person vacuuming carpet with vacuum cleaner",
+   "score": 34,
+   "status": "no-result"
+  },
+  "die Fußgängerzone, -n": {
+   "query": "german pedestrian shopping street crowd",
+   "score": 34,
+   "file": "B1K6_Fußgängerzone.jpg",
+   "url": "https://live.staticflickr.com/3213/2933365099_96e8521573_b.jpg",
+   "license": "CC BY-SA 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "sludgegulper",
+   "query_used": "Fußgängerzone"
+  },
+  "der Stern, -e": {
+   "query": "starry night sky stars",
+   "score": 34,
+   "file": "B1K6_Stern.jpg",
+   "url": "https://live.staticflickr.com/5632/23334535734_a620b6d216_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "skyseeker"
+  },
+  "der Chip, -s": {
+   "query": "computer microchip close-up",
+   "score": 32,
+   "file": "B1K6_Chip.jpg",
+   "url": "https://live.staticflickr.com/6020/5997789111_59e051efab_b.jpg",
+   "license": "CC BY-SA 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "Dilshan R Jayakody",
+   "query_used": "microchip"
+  },
+  "der Affe, -n": {
+   "query": "monkey sitting in tree",
+   "score": 32,
+   "file": "B1K6_Affe.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/9/94/Red_howler_monkey_sitting_in_tree_-_DPLA_-_619d7f12e66436f97f1615ecc5bdd361.jpg",
+   "license": "CC BY-SA 4.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "wikimedia"
+  },
+  "der Elefant, -en": {
+   "query": "african elephant",
+   "score": 32,
+   "file": "B1K6_Elefant.jpg",
+   "url": "https://live.staticflickr.com/3338/3580809173_426e76eedf_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "flickr",
+   "creator": "flickrfavorites"
+  },
+  "der Löwe, -n": {
+   "query": "male lion with mane",
+   "score": 32,
+   "file": "B1K6_Löwe.jpg",
+   "url": "https://images.rawpixel.com/editor_1024/czNmcy1wcml2YXRlL3Jhd3BpeGVsX2ltYWdlcy93ZWJzaXRlX2NvbnRlbnQvbHIvdXB3azYyMTc3NzA2LXdpa2ltZWRpYS1pbWFnZS1rb3duZWxxay5qcGc.jpg",
+   "license": "CC0 1.0",
+   "source": "openverse",
+   "attempt": 1,
+   "provider": "rawpixel"
+  },
+  "das Hallenbad, \"-er": {
+   "query": "indoor swimming pool hall lanes",
+   "score": 32,
+   "status": "no-result"
+  },
+  "der Kiosk, -e": {
+   "query": "german street kiosk newsstand",
+   "score": 32,
+   "file": "B1K6_Kiosk.jpg",
+   "url": "https://live.staticflickr.com/23/28650034_912ec31fcc_b.jpg",
+   "license": "CC BY-NC-SA 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "benben",
+   "query_used": "newsstand kiosk"
+  },
+  "der Zirkus, -se": {
+   "query": "circus big top tent",
+   "score": 32,
+   "file": "B1K6_Zirkus.jpg",
+   "url": "https://live.staticflickr.com/1017/769733695_51189ba953_b.jpg",
+   "license": "CC BY 2.0",
+   "source": "openverse",
+   "attempt": 2,
+   "provider": "flickr",
+   "creator": "nathanking",
+   "query_used": "circus tent"
+  },
+  "die Flöte, -n": {
+   "query": "transverse flute musical instrument",
+   "score": 32,
+   "file": "B1K6_Flöte.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d2/Flute_with_musicial_notes.jpg/960px-Flute_with_musicial_notes.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "Petar Milošević",
+   "query_used": "Querflöte"
+  },
+  "die Haut, \"-e": {
+   "query": "close-up of human skin on hand",
+   "score": 24,
+   "status": "no-result"
+  },
+  "Silvester, - (ohne Artikel)": {
+   "query": "new year's eve fireworks over city at midnight",
+   "score": 24,
+   "file": "B1K6_Silvester.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/4/48/Silvesterfeuerwerk_Hamburg_Willkommen_2026_Blick_von_Elbbr%C3%BCcken_%28cropped%29.jpg/960px-Silvesterfeuerwerk_Hamburg_Willkommen_2026_Blick_von_Elbbr%C3%BCcken_%28cropped%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "New York-air",
+   "query_used": "Silvesterfeuerwerk"
+  },
+  "der Passagier, -e / die Passagierin, -nen": {
+   "query": "airplane passengers seated in cabin",
+   "score": 24,
+   "file": "B1K6_Passagier.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5d/Interior_View_of_Allegiant_Airplane_Cabin.jpg/960px-Interior_View_of_Allegiant_Airplane_Cabin.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY 2.0",
+   "source": "wikimedia",
+   "attempt": 2,
+   "creator": "User:YourUsername",
+   "query_used": "airplane passengers cabin"
+  },
+  "die Kindertagesstätte, -n (Kita)": {
+   "query": "daycare toddlers playing with teacher",
+   "score": 24,
+   "file": "B1K6_Kindertagesstätte.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d9/KitaLeiferde0_2017.jpg/960px-KitaLeiferde0_2017.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "Okernick",
+   "query_used": "Kindertagesstätte"
+  },
+  "wachsen": {
+   "query": "seedling growing sprout stages",
+   "score": 24,
+   "file": "B1K6_wachsen.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e5/Sihlwald_Ramson_seedling_20200204.jpg/960px-Sihlwald_Ramson_seedling_20200204.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY-SA 3.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "creator": "Daniel Kraft",
+   "query_used": "seedling"
+  }
+ }
+}

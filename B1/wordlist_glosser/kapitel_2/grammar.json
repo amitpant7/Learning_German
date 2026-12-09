@@ -1,0 +1,55 @@
+{
+ "deck": "Learning German B1::Kapitel 2 - Grammar",
+ "model": "LG-Grammar",
+ "tags": [
+  "B1_Kapitel_2",
+  "Netzwerk_B1",
+  "grammar"
+ ],
+ "notes": [
+  {
+   "Chapter": "B1-2",
+   "Question": "Your phone fell into the water — how do you add what happened as a result: \"…, so it doesn't work anymore\"?",
+   "Rule": "Two ways to add the result (die Folge):<br><b>sodass</b> = conjunction → verb at the END:<br>…, <b>sodass</b> es nicht mehr <b>funktioniert</b>.<br><b>daher / darum / deswegen</b> (like deshalb) → verb right AFTER them:<br>…, <b>deswegen funktioniert</b> es nicht mehr.",
+   "Example1_DE": "Der Akku war leer, sodass ich dich nicht anrufen konnte.",
+   "Example1_EN": "The battery was dead, so I couldn't call you.",
+   "Example2_DE": "Der Akku war leer, daher konnte ich dich nicht anrufen.",
+   "Example2_EN": "The battery was dead; that's why I couldn't call you.",
+   "Notes": "Builds on the A2-K9 deshalb card: daher, darum and deswegen work exactly like deshalb — the consequence, verb second. daher sounds a little more formal, darum is the most conversational ('Warum?' – 'Darum!'). All three can also sit after the verb: Ich konnte dich deswegen nicht anrufen.<br>sodass never starts the sentence — the cause always comes first. With an adjective it splits: <b>so</b> teuer, <b>dass</b> … (Das Handy war so teuer, dass ich es nicht gekauft habe.)<br>Mirror image: weil (A1-K12) gives the REASON; sodass/deswegen give the RESULT. And sodass is never a purpose ('so that I can …') — that needs damit or um … zu.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-2",
+   "Question": "How do you say \"because of the rain\" or \"despite the warranty\" — and what happens to the article after trotz and wegen?",
+   "Rule": "<b>wegen</b> (because of) and <b>trotz</b> (despite) take the <b>Genitiv</b>:<br>der/das → <b>des</b> + noun-<b>(e)s</b>: wegen <b>des</b> Regen<b>s</b>, trotz <b>des</b> Preis<b>es</b><br>die / plural → <b>der</b>: trotz <b>der</b> Garantie, wegen <b>der</b> Kosten<br>ein/eine → <b>eines</b> … -(e)s / <b>einer</b>",
+   "Example1_DE": "Wegen des Regens bleiben wir heute zu Hause.",
+   "Example1_EN": "Because of the rain we're staying at home today.",
+   "Example2_DE": "Trotz des hohen Preises habe ich das Handy gekauft.",
+   "Example2_EN": "Despite the high price I bought the phone.",
+   "Notes": "The genitive articles were only a preview on the A1-K7 article table, and A2-K1 used the Genitiv just for names (Lisas Bruder) — here it becomes active. Short masculine/neuter nouns usually add -es (des Preises, des Geldes), longer ones just -s (des Wetters, des Computers). Adjectives after des/der end in -en: wegen des schlechten Wetters.<br>In speech wegen + Dativ is very common (wegen dem Regen) — fine when talking, but write the Genitiv.<br>Same idea, three structures: <b>wegen</b> + noun / <b>weil</b> + verb at the end (A1-K12) / <b>deswegen</b> + verb (A2-K9). And: <b>trotz</b> + noun / <b>obwohl</b> + verb at the end (B1-K1) / <b>trotzdem</b> + verb (A2-K9).",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-2",
+   "Question": "How do you say you're getting something done by someone else — \"I'm having my phone repaired\"?",
+   "Rule": "<b>lassen</b> + infinitive at the end = someone else does it for you:<br>Ich <b>lasse</b> mein Handy <b>reparieren</b>. (the shop repairs it)<br>Compare: Ich repariere mein Handy. (I do it myself)<br>Perfekt — two infinitives, no 'gelassen': Ich habe es <b>reparieren lassen</b>.",
+   "Example1_DE": "Wir lassen nächste Woche die Wohnung streichen.",
+   "Example1_EN": "We're having the flat painted next week.",
+   "Example2_DE": "Ich habe meinen Laptop letzten Monat reparieren lassen.",
+   "Example2_EN": "I had my laptop repaired last month.",
+   "Notes": "Builds on lassen (A2-K8) = to leave / to let. Forms: ich lasse, du lässt, er lässt; Präteritum ließ. With a modal verb: Ich muss das Auto reparieren lassen.<br>For something done to yourself, add a dative pronoun: Ich lasse <b>mir</b> die Haare schneiden (I'm getting my hair cut).<br>The same pattern also means 'let / allow': Meine Eltern lassen mich allein in den Urlaub fahren. Context tells you which.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-2",
+   "Question": "Your new headphones stopped working after a week — what do you say in the shop to exchange or return them?",
+   "Rule": "What you want: Ich möchte das <b>umtauschen</b>. / Ich möchte das <b>zurückgeben</b>.<br>What's wrong: Es ist nach einer Woche <b>kaputtgegangen</b>. / Es <b>funktioniert</b> nicht mehr.<br>Your proof: Hier ist die <b>Quittung</b>. Das Gerät hat noch <b>Garantie</b>.<br>Ask: Bekomme ich mein Geld zurück? / Können Sie es reparieren?",
+   "Example1_DE": "Guten Tag, ich möchte diese Kopfhörer umtauschen. Sie funktionieren nicht richtig.",
+   "Example1_EN": "Hello, I'd like to exchange these headphones. They don't work properly.",
+   "Example2_DE": "Haben Sie die Quittung noch? – Ja, hier bitte. Das Gerät hat doch zwei Jahre Garantie.",
+   "Example2_EN": "Do you still have the receipt? – Yes, here you are. The device does have a two-year warranty.",
+   "Notes": "um|tauschen = swap the item for another one (or for a voucher, einen Gutschein); zurück|geben (A2) = hand it back and get your money back; reklamieren = to make a formal complaint about a faulty product. Without a Quittung many shops say no.<br>The polite forms from earlier cards help here: Könnten Sie …? / Ich hätte gern … . Chapter heading: 'Ich möchte das umtauschen'.",
+   "Image": ""
+  }
+ ]
+}

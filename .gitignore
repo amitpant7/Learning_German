@@ -30,10 +30,12 @@ img_candidates/
 */wordlist_glosser/renders/
 */wordlist_glosser/*snapshot.json
 */wordlist_glosser/dedup_report.md
+*/wordlist_glosser/dupe_candidates.json
 */wordlist_glosser/kapitel_*/transcription.json
 */wordlist_glosser/kapitel_*/lines.json
 */wordlist_glosser/kapitel_*/worklist.json
-*/wordlist_glosser/kapitel_*/bold_spotcheck/
+*/wordlist_glosser/spotcheck/
+*/wordlist_glosser/kapitel_*/lines_pages.json
 */wordlist_glosser/kapitel_*/audio/*
 !*/wordlist_glosser/kapitel_*/audio/attribution.json
 
@@ -44,3 +46,8 @@ Anki_Decks/share/
 samples/
 A1/audio_backfill/
 *.ipynb
+
+# Work queued for the next session with Anki open (audio swaps, image merges)
+pending_anki/
+*/wordlist_glosser/dedup_verdicts.json
+*/wordlist_glosser/image_round2.json

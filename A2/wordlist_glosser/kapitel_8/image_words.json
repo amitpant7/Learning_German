@@ -1,5 +1,5 @@
 {
- "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; 33 of 107 notes (~31%)",
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; 33 of 107 notes (~31%); round 2 (2026-12-08): vetted, up to 3 candidates per word, thumbnails <=256px",
  "words": {
   "die Gitarre, -n": {
    "query": "acoustic guitar",
@@ -267,6 +267,33 @@
    "url": "https://live.staticflickr.com/3253/3020277904_f84596f96c_b.jpg",
    "license": "by-nc-nd",
    "source": "flickr"
+  },
+  "das Sekretariat, -e": {
+   "query": "school office reception",
+   "file": "A2K8_Sekretariat.jpg",
+   "url": "https://live.staticflickr.com/3743/9662362151_50caae1ddd_b.jpg",
+   "license": "by-nc",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "die Rente, -n": {
+   "query": "retired couple elderly",
+   "file": "A2K8_Rente.jpg",
+   "url": "https://live.staticflickr.com/3623/5836253352_450d541b8e_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "die Reparatur, -en": {
+   "query": "mechanic repairing car engine",
+   "file": "A2K8_Reparatur.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Mechanic_repairing_car_engine.jpg",
+   "license": "cc0",
+   "source": "wikimedia",
+   "attempt": 1,
+   "round": 2
   }
  },
  "skipped_c1_band": [

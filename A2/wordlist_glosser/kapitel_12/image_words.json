@@ -1,5 +1,5 @@
 {
- "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; 14 of 47 notes = 30%",
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; 14 of 47 notes = 30%; round 2 (2026-12-08): vetted, up to 3 candidates per word, thumbnails <=256px",
  "words": {
   "der König, -e": {
    "query": "king crown throne",
@@ -112,6 +112,60 @@
    "url": "https://live.staticflickr.com/5028/5656445995_74bba638ae_b.jpg",
    "license": "by-sa",
    "source": "flickr"
+  },
+  "das Mobiltelefon, -e": {
+   "query": "mobile phone cellphone",
+   "file": "A2K12_Mobiltelefon.jpg",
+   "url": "https://live.staticflickr.com/4084/5015261681_18c9d1771c_b.jpg",
+   "license": "by-sa",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "der Kauf, \"-e": {
+   "query": "shopping checkout purchase",
+   "file": "A2K12_Kauf.jpg",
+   "url": "https://live.staticflickr.com/8762/16687004114_b6e7b19186_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "die Gesellschaft, -en": {
+   "query": "crowd of people city street",
+   "file": "A2K12_Gesellschaft.jpg",
+   "url": "https://live.staticflickr.com/3807/11154361593_8d7bce4a87_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "die Stimmung, -en": {
+   "query": "concert crowd atmosphere",
+   "file": "A2K12_Stimmung.jpg",
+   "url": "https://live.staticflickr.com/6020/5917559189_24a988c99a_b.jpg",
+   "license": "by-nc",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
+  },
+  "die Übernachtung, -en": {
+   "query": "hotel room bed",
+   "file": "A2K12_Übernachtung.jpg",
+   "url": "https://live.staticflickr.com/2410/2450179178_efbef47a79_b.jpg",
+   "license": "by-sa",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "erhalten": {
+   "query": "receiving package delivery",
+   "file": "A2K12_erhalten.jpg",
+   "url": "https://live.staticflickr.com/3424/3990563504_c136af9eab_b.jpg",
+   "license": "by-nd",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
   }
  },
  "skipped_c1_band": [

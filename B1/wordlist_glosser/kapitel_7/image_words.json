@@ -1,0 +1,184 @@
+{
+ "policy": "vetted, up to 3 candidates per word, thumbnails ≤256px (2026-12-08); Pexels/Pixabay first when keys exist, then Openverse, then Wikimedia Commons",
+ "words": {
+  "die Ente, -n": {
+   "query": "mallard duck swimming on pond",
+   "score": 32,
+   "file": "B1K7_Ente.jpg",
+   "url": "https://live.staticflickr.com/3163/3054044507_5080b78753_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Giraffe, -n": {
+   "query": "giraffe savanna",
+   "score": 32,
+   "file": "B1K7_Giraffe.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/3f/South_African_giraffe_%28Giraffa_camelopardalis_giraffa%29_head_with_oxpecker_Kruger.jpg/960px-South_African_giraffe_%28Giraffa_camelopardalis_giraffa%29_head_with_oxpecker_Kruger.jpg",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 2
+  },
+  "das Krokodil, -e": {
+   "query": "crocodile on riverbank",
+   "score": 32,
+   "file": "B1K7_Krokodil.jpg",
+   "url": "https://live.staticflickr.com/65535/48264125792_bc8a570c9f_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Mücke, -n": {
+   "query": "mosquito on skin close up",
+   "score": 32,
+   "status": "no-result"
+  },
+  "der Pinguin, -e": {
+   "query": "penguin standing on ice",
+   "score": 32,
+   "file": "B1K7_Pinguin.jpg",
+   "url": "https://live.staticflickr.com/2791/5848608711_52b2dfdcef_b.jpg",
+   "license": "by-sa 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Schildkröte, -n": {
+   "query": "tortoise walking on grass",
+   "score": 32,
+   "file": "B1K7_Schildkröte.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8c/Hermanni_boettgeri_Pag.jpg/960px-Hermanni_boettgeri_Pag.jpg",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "der Grill, -s": {
+   "query": "barbecue grill with sausages",
+   "score": 32,
+   "file": "B1K7_Grill.jpg",
+   "url": "https://live.staticflickr.com/5201/5338164338_08a028c217_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 2
+  },
+  "die Fliege, -n": {
+   "query": "housefly insect close up",
+   "score": 30,
+   "file": "B1K7_Fliege.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/8/8f/Musca_domestica_September_2007-1.jpg/960px-Musca_domestica_September_2007-1.jpg",
+   "license": "CC BY-SA 3.0",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "der Streit, -e": {
+   "query": "couple arguing at home",
+   "score": 24,
+   "status": "no-result"
+  },
+  "erschöpft": {
+   "query": "exhausted runner after race",
+   "score": 24,
+   "status": "no-result"
+  },
+  "verspäten (sich)": {
+   "query": "man running late looking at watch",
+   "score": 24,
+   "status": "no-result"
+  },
+  "der Ehegatte, -n / die Ehegattin, -nen": {
+   "query": "married couple wedding rings hands",
+   "score": 22,
+   "file": "B1K7_Ehegatte.jpg",
+   "url": "https://live.staticflickr.com/1335/1409010762_e2aa5c5ac4_b.jpg",
+   "license": "by-sa 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Presse (Sg.)": {
+   "query": "press photographers journalists with cameras",
+   "score": 22,
+   "file": "B1K7_Presse.jpg",
+   "url": "https://live.staticflickr.com/2145/1805323291_057916c07c.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 2
+  },
+  "die Schlagzeile, -n": {
+   "query": "newspaper front page big headline",
+   "score": 22,
+   "status": "no-result"
+  },
+  "die Rede, -n": {
+   "query": "person giving speech at podium microphone",
+   "score": 22,
+   "status": "no-result"
+  },
+  "die Versammlung, -en": {
+   "query": "town hall meeting audience",
+   "score": 22,
+   "file": "B1K7_Versammlung.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b9/Delmenhorster_B%C3%BCrgerversammlung_I.JPG/960px-Delmenhorster_B%C3%BCrgerversammlung_I.JPG",
+   "license": "CC BY 2.5",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "beißen": {
+   "query": "child biting into an apple",
+   "score": 22,
+   "file": "B1K7_beißen.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/db/Bundesarchiv_Bild_183-68023-0003%2C_Apfelernte.jpg",
+   "license": "CC BY-SA 3.0 de",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "fressen": {
+   "query": "cow eating grass",
+   "score": 22,
+   "file": "B1K7_fressen.jpg",
+   "url": "https://live.staticflickr.com/27/46820021_2dd6f5718c_b.jpg",
+   "license": "by-nc-sa 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "stehlen": {
+   "query": "pickpocket stealing wallet from bag",
+   "score": 22,
+   "status": "no-result"
+  },
+  "streiken": {
+   "query": "workers on strike with placards",
+   "score": 22,
+   "file": "B1K7_streiken.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/f9/Verdi-Warnstreik_20230321_M%C3%B6nchengladbach.jpg/960px-Verdi-Warnstreik_20230321_M%C3%B6nchengladbach.jpg",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "zusammen|stoßen": {
+   "query": "two cars collision accident",
+   "score": 22,
+   "file": "B1K7_zusammen_stoßen.jpg",
+   "url": "https://live.staticflickr.com/2581/3868301165_fe39dd4bf5_b.jpg",
+   "license": "by-sa 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Kabine, -n": {
+   "query": "ship cabin interior bunk porthole",
+   "score": 20,
+   "file": "B1K7_Kabine.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/%27Silja_Festival%27_cabin_interior_-_panoramio.jpg/960px-%27Silja_Festival%27_cabin_interior_-_panoramio.jpg",
+   "license": "CC BY-SA 3.0",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "scharf (ein scharfes Messer)": {
+   "query": "sharp kitchen knife blade",
+   "score": 20,
+   "file": "B1K7_scharf.jpg",
+   "url": "https://images.rawpixel.com/editor_1024/cHJpdmF0ZS9zdGF0aWMvaW1hZ2Uvd2Vic2l0ZS8yMDIyLTA0L2xyL3B4MTMyNTMzNC1pbWFnZS1rd3Z3NDEzdy5qcGc.jpg",
+   "license": "cc0 1.0",
+   "source": "rawpixel",
+   "attempt": 1
+  }
+ }
+}

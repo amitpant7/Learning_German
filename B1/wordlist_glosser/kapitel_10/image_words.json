@@ -1,0 +1,209 @@
+{
+ "policy": "vetted, up to 3 candidates per word, thumbnails ≤256px (2026-12-08); Pexels/Pixabay first when keys exist, then Openverse, then Wikimedia Commons",
+ "words": {
+  "die Orange, -n": {
+   "query": "whole orange fruit",
+   "score": 34,
+   "file": "B1K10_Orange.jpg",
+   "url": "https://live.staticflickr.com/8813/16477263453_64c7056c32_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "das Hackfleisch (Sg.)": {
+   "query": "raw minced beef ground meat",
+   "score": 34,
+   "file": "B1K10_Hackfleisch.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d1/Hackfleisch-1.jpg/960px-Hackfleisch-1.jpg",
+   "license": "CC BY-SA 3.0",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "die Soße, -n": {
+   "query": "gravy sauce boat pouring",
+   "score": 34,
+   "file": "B1K10_Soße.jpg",
+   "url": "https://live.staticflickr.com/6115/6378244793_c05aa28b98_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Apfelsine, -n": {
+   "query": "oranges fruit in a bowl",
+   "score": 32,
+   "file": "B1K10_Apfelsine.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e3/Oranges_-_whole-halved-segment.jpg/960px-Oranges_-_whole-halved-segment.jpg",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "die Aprikose, -n": {
+   "query": "fresh apricots fruit",
+   "score": 32,
+   "file": "B1K10_Aprikose.jpg",
+   "url": "https://live.staticflickr.com/74/165113496_059246da94_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "das Gewürz, -e": {
+   "query": "colourful spices in bowls",
+   "score": 32,
+   "file": "B1K10_Gewürz.jpg",
+   "url": "https://live.staticflickr.com/22/35089898_d74e8798ee_b.jpg",
+   "license": "by-nc-nd 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "das Hörnchen, -": {
+   "query": "croissant pastry",
+   "score": 32,
+   "file": "B1K10_Hörnchen.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/Croissants_au_beurre_%2818953292873%29.jpg/960px-Croissants_au_beurre_%2818953292873%29.jpg",
+   "license": "CC0",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "das Hühnchen, -": {
+   "query": "roast chicken dish plate",
+   "score": 32,
+   "file": "B1K10_Hühnchen.jpg",
+   "url": "https://live.staticflickr.com/6049/6293027515_7de0fc290e_b.jpg",
+   "license": "by-nd 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "der/das Ketchup, -s": {
+   "query": "ketchup bottle",
+   "score": 32,
+   "file": "B1K10_Ketchup.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/7/71/French_fries_in_a_ketchup_bowl_%2849175621297%29.jpg",
+   "license": "by 2.0",
+   "source": "wikimedia",
+   "attempt": 2
+  },
+  "die Konfitüre, -n": {
+   "query": "jar of fruit jam",
+   "score": 32,
+   "file": "B1K10_Konfitüre.jpg",
+   "url": "https://live.staticflickr.com/3862/14574763558_4484e95aec_b.jpg",
+   "license": "by-nc 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "die Margarine, -n": {
+   "query": "margarine tub spread",
+   "score": 32,
+   "file": "B1K10_Margarine.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7d/Margaryn_022.jpg/960px-Margaryn_022.jpg",
+   "license": "CC BY-SA 3.0",
+   "source": "wikimedia",
+   "attempt": 2
+  },
+  "die Pflaume, -n": {
+   "query": "round red plums fruit",
+   "score": 32,
+   "file": "B1K10_Pflaume.jpg",
+   "url": "https://pd.w.org/2024/08/36366bd11384af033.11729919-1536x2048.jpeg",
+   "license": "cc0 1.0",
+   "source": "wordpress",
+   "attempt": 1
+  },
+  "der Pudding, -e/-s": {
+   "query": "chocolate pudding dessert bowl",
+   "score": 32,
+   "file": "B1K10_Pudding.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/c4/Vanillepudding_mit_frischen_Erdbeeren.JPG/960px-Vanillepudding_mit_frischen_Erdbeeren.JPG",
+   "license": "CC BY-SA 3.0",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "der Quark (Sg.)": {
+   "query": "quark fresh curd cheese bowl",
+   "score": 32,
+   "file": "B1K10_Quark.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/Skimmed_milk_quark_on_spoon.jpg/960px-Skimmed_milk_quark_on_spoon.jpg",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 2
+  },
+  "die Schlagsahne (Sg.)": {
+   "query": "whipped cream bowl",
+   "score": 32,
+   "file": "B1K10_Schlagsahne.jpg",
+   "url": "https://live.staticflickr.com/3017/3095658535_3176752aa0.jpg",
+   "license": "by-nc-nd 2.0",
+   "source": "flickr",
+   "attempt": 2
+  },
+  "die Zwetschge/Zwetschke, -n": {
+   "query": "damson plums oval purple",
+   "score": 32,
+   "status": "no-result"
+  },
+  "die Semmel, -n": {
+   "query": "kaiser roll bread",
+   "score": 32,
+   "file": "B1K10_Semmel.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/d/d0/Kaisersemmel-.jpg",
+   "license": "by-sa 2.5",
+   "source": "wikimedia",
+   "attempt": 2
+  },
+  "der Bundestag (Sg.)": {
+   "query": "Bundestag plenary chamber Berlin",
+   "score": 32,
+   "file": "B1K10_Bundestag.jpg",
+   "url": "https://live.staticflickr.com/5744/30880212172_48610784fd_b.jpg",
+   "license": "by-nc-sa 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "der Vortrag, \"-e": {
+   "query": "speaker giving lecture audience",
+   "score": 24,
+   "file": "B1K10_Vortrag.jpg",
+   "url": "https://live.staticflickr.com/5139/5450843596_c99819b06e_b.jpg",
+   "license": "by 2.0",
+   "source": "flickr",
+   "attempt": 2
+  },
+  "die Lieferung, -en": {
+   "query": "parcel delivery at front door",
+   "score": 24,
+   "file": "B1K10_Lieferung.jpg",
+   "url": "https://live.staticflickr.com/8214/8289928193_c95ab94fc6_b.jpg",
+   "license": "by-nc-nd 2.0",
+   "source": "flickr",
+   "attempt": 2
+  },
+  "die Europäische Union (EU) (Sg.)": {
+   "query": "European Union flag",
+   "score": 24,
+   "file": "B1K10_Europäische_Union.jpg",
+   "url": "https://live.staticflickr.com/2928/13922878763_74ddc3ab83_b.jpg",
+   "license": "by-sa 2.0",
+   "source": "flickr",
+   "attempt": 1
+  },
+  "ab|stimmen": {
+   "query": "show of hands vote meeting",
+   "score": 22,
+   "status": "no-result"
+  },
+  "die Nachhilfe (Sg.)": {
+   "query": "tutor helping pupil with homework",
+   "score": 22,
+   "file": "B1K10_Nachhilfe.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d5/A_tutor_and_student.jpg/960px-A_tutor_and_student.jpg",
+   "license": "CC BY-SA 4.0",
+   "source": "wikimedia",
+   "attempt": 3
+  },
+  "blind": {
+   "query": "blind person walking with white cane",
+   "score": 22,
+   "status": "no-result"
+  }
+ }
+}

@@ -1,0 +1,66 @@
+{
+ "deck": "Learning German B1::Kapitel 7 - Grammar",
+ "model": "LG-Grammar",
+ "tags": [
+  "B1_Kapitel_7",
+  "Netzwerk_B1",
+  "grammar"
+ ],
+ "notes": [
+  {
+   "Chapter": "B1-7",
+   "Question": "Telling a story in the past — how do you say what had ALREADY happened before that: \"When I got there, the film had already started\"?",
+   "Rule": "<b>Plusquamperfekt</b> = <b>hatte</b> / <b>war</b> + Partizip II at the end.<br>Same choice of haben or sein as in the Perfekt: ich <b>habe</b> gegessen → ich <b>hatte</b> gegessen · sie <b>ist</b> gegangen → sie <b>war</b> gegangen.<br>Use it for the <b>earlier</b> of two past events — the past before the past (<b>Vorvergangenheit</b>).",
+   "Example1_DE": "Als ich ins Kino kam, hatte der Film schon angefangen.",
+   "Example1_EN": "When I got to the cinema, the film had already started.",
+   "Example2_DE": "Sie war gerade nach Berlin gezogen, als sie ihren Mann kennenlernte.",
+   "Example2_EN": "She had just moved to Berlin when she met her husband.",
+   "Notes": "Builds on A1-K10 (Perfekt: haben or sein + Partizip II, plus war / hatte) and B1-K3 (Präteritum for written stories). The time line: <b>Plusquamperfekt</b> (earlier) → <b>Präteritum / Perfekt</b> (later) → <b>Präsens</b> (now = die Gegenwart). It only makes sense next to another past event; on its own, just use Perfekt or Präteritum. Typical partners: nachdem (see the nachdem / bevor card), als, schon, gerade, vorher. Separable verbs: er hatte angerufen, sie war aufgestanden. Same forms in a fable: Der Rabe <b>hatte</b> einen Käse <b>gestohlen</b>, und der Fuchs <b>war</b> hungrig <b>geworden</b>.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-7",
+   "Question": "How do you say \"after we had talked …\" and \"before you go …\" — with nachdem and bevor?",
+   "Rule": "<b>nachdem</b> (after) and <b>bevor</b> (before) start a subordinate clause → verb at the <b>end</b>.<br><b>nachdem</b> needs a <b>tense shift</b> — its clause is one step further back:<br>nachdem + <b>Plusquamperfekt</b> → main clause in Präteritum / Perfekt<br>nachdem + <b>Perfekt</b> → main clause in Präsens<br><b>bevor</b>: no shift — both halves in the same tense.",
+   "Example1_DE": "Nachdem wir lange geredet hatten, ging es uns beiden besser.",
+   "Example1_EN": "After we had talked for a long time, we both felt better.",
+   "Example2_DE": "Bevor du etwas sagst, hör mir bitte zu!",
+   "Example2_EN": "Before you say anything, please listen to me!",
+   "Notes": "Clause first → the main clause starts with its verb: Nachdem …, <b>ging</b> es uns … (same as wenn on the A2-K4 card and als on the A2-K10 card). Present example: Nachdem ich gegessen <b>habe</b>, <b>rufe</b> ich dich an. Don't confuse the conjunctions with prepositions and adverbs: <b>nach</b> dem Streit / <b>vor</b> dem Essen (+ noun); <b>danach</b> / <b>vorher</b> (adverbs, standing alone: Danach ging es uns besser). nachdem never means 'afterwards' on its own. The Plusquamperfekt itself is on the previous card.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-7",
+   "Question": "How do you say \"while I was cooking …\" and \"since we've known each other …\" — während and seit(dem) with a whole clause?",
+   "Rule": "<b>während</b> = at the same time (while) → verb at the end: Während ich koche, …<br>It can also contrast two things (= whereas): Er ist ordentlich, <b>während</b> ich chaotisch bin.<br><b>seit</b> / <b>seitdem</b> = since (from a point in the past until now) → verb at the end.<br>Still going on? German uses the <b>present tense</b> (English: have been): Seit wir uns kennen, <b>sind</b> wir glücklich.",
+   "Example1_DE": "Während die Kinder schliefen, haben wir endlich in Ruhe geredet.",
+   "Example1_EN": "While the children were asleep, we finally talked in peace.",
+   "Example2_DE": "Seitdem meine Schwester in Berlin wohnt, sehen wir uns nur noch selten.",
+   "Example2_EN": "Since my sister has been living in Berlin, we hardly ever see each other.",
+   "Notes": "As conjunctions seit and seitdem mean exactly the same — pick either. The same words also work differently: <b>seit</b> + Dativ is a preposition (seit dem Umzug, seit zwei Jahren — A2-K8), <b>seitdem</b> alone is an adverb, verb next (Seitdem wohnt er hier — B1-K3), <b>während</b> + Genitiv is a preposition (während des Essens — B1-K3). Rule of thumb: a noun follows → preposition; a whole clause with its verb at the end → conjunction. Time conjunctions so far: als / wenn (A2-K10), bevor / nachdem, während, seit(dem) (this chapter) — all send the verb to the end.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-7",
+   "Question": "Why do Germans keep adding doch, ja, mal, eben — what do these little words do to a sentence?",
+   "Rule": "<b>Modal particles</b> don't change the facts — they add <b>tone</b>. They sit in the middle of the sentence (never first) and are unstressed.<br><b>mal</b> = casual, softens a request: Komm <b>mal</b> her!<br><b>doch</b> = urging, or 'but you know that': Reg dich <b>doch</b> nicht so auf! · Das ist <b>doch</b> klar!<br><b>ja</b> = 'as we both know' or surprise: Das ist <b>ja</b> toll!<br><b>eben</b> / <b>halt</b> = 'that's just how it is': So ist das <b>eben</b>.",
+   "Example1_DE": "Hör doch mal zu, ich will dir das ja erklären!",
+   "Example1_EN": "Just listen for a moment — I do want to explain it to you!",
+   "Example2_DE": "Er kommt halt immer zu spät, so ist er eben.",
+   "Example2_EN": "He's just always late — that's simply the way he is.",
+   "Notes": "Builds on A2-K10's nämlich card — the same middle slot, never in front. Stressed DOCH is something else: the A1-K7 'yes' to a negative question. In an argument particles change how a sentence lands: Reg dich nicht auf! sounds harsh, Reg dich doch nicht so auf! more like friendly persuasion — but doch can also sound reproachful: Ich hab's dir doch gesagt! (= I told you so!). Common pairs: doch mal (Komm doch mal vorbei! = Why don't you drop by?), ja mal (Das ist ja mal eine gute Idee!). In questions denn sounds interested and friendly: Was ist denn los? eben and halt mean the same; halt is more colloquial and southern. B1-K4's ruhig (Fragen Sie ruhig! = Feel free to ask) is another modal particle.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-7",
+   "Question": "You're annoyed with your partner or flatmate — how do you say so without starting a fight?",
+   "Rule": "Talk about <b>yourself</b>, not about the other person: <b>Ich-Aussagen</b> instead of Du-Vorwürfe.<br>Not: Du räumst nie auf! → Better: <b>Ich ärgere mich</b>, wenn die Küche unordentlich ist.<br>Describe the situation → say how you feel → say what you'd like:<br><b>Mich stört es, wenn …</b> · <b>Ich fühle mich …, wenn …</b> · <b>Ich wünsche mir, dass …</b> · <b>Könntest du bitte …?</b>",
+   "Example1_DE": "Mich stört es, wenn du nicht Bescheid sagst, dass du später kommst.",
+   "Example1_EN": "It bothers me when you don't let me know that you'll be late.",
+   "Example2_DE": "Ich kann verstehen, dass du sauer bist, aber ich sehe das ein bisschen anders.",
+   "Example2_EN": "I can understand that you're cross, but I see it a bit differently.",
+   "Notes": "From the chapter's „Richtig streiten“ section. Avoid immer and nie (Du kommst immer zu spät!) — they sound like übertreiben and make the other person defend themselves. Phrases for finding a way out: Lass uns das in Ruhe klären. · Was schlägst du vor? · Können wir uns darauf einigen, dass …? · Ich bin bereit, … · Na gut, ich gebe nach. And don't take every word too literally: nicht jedes Wort auf die Goldwaage legen. Builds on A2-K2 (giving your opinion, agreeing and disagreeing) and A2-K10 (complaining politely to a neighbour); B1-K4's apology card covers the end of the conflict: Es tut mir leid, dass …",
+   "Image": ""
+  }
+ ]
+}

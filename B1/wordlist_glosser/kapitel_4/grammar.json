@@ -1,0 +1,66 @@
+{
+ "deck": "Learning German B1::Kapitel 4 - Grammar",
+ "model": "LG-Grammar",
+ "tags": [
+  "B1_Kapitel_4",
+  "Netzwerk_B1",
+  "grammar"
+ ],
+ "notes": [
+  {
+   "Chapter": "B1-4",
+   "Question": "How do you say \"Could you see to it THAT the room is free?\" or \"Remember TO bring the documents\" — what is the darum / daran doing in there?",
+   "Rule": "A verb with a fixed preposition keeps it even when its object is a whole clause.<br>The <b>da(r)-word</b> sits in the main clause as a placeholder and the clause follows:<br>sich kümmern um → Ich kümmere mich <b>darum</b>, <b>dass</b> …<br>denken an → Denk <b>daran</b>, die Unterlagen <b>mitzubringen</b>.<br>sich erkundigen nach → Ich habe mich <b>danach</b> erkundigt, <b>ob</b> …",
+   "Example1_DE": "Könnten Sie sich bitte darum kümmern, dass genug Stühle im Raum sind?",
+   "Example1_EN": "Could you please see to it that there are enough chairs in the room?",
+   "Example2_DE": "Ich habe mich schon danach erkundigt, ob die Stelle noch frei ist.",
+   "Example2_EN": "I've already asked whether the job is still available.",
+   "Notes": "Builds on the da(r)-/wo(r)- cards from A2-K2 (worüber?), A2-K7 (dafür/dagegen) and A2-K11 (wofür/dafür): there the da-word stood for a thing already mentioned — Ich kümmere mich <b>darum</b> = I'll take care of it. New at B1: the da-word points <b>forward</b> to a dass-clause, an ob-clause or a zu-infinitive. Some verbs need it (sich kümmern darum, es geht darum, es kommt darauf an, ob …), with others it is optional (Ich freue mich (darauf), dass …). This chapter's verbs — learn them with their preposition: sich beschäftigen <b>mit</b> + D. (damit), sich erkundigen <b>nach</b> + D. (danach), sich beziehen <b>auf</b> + A. (darauf), sich eignen <b>für</b> + A. (dafür), überzeugen <b>von</b> + D. (davon), an|kommen <b>auf</b> + A. (darauf). Questions about things use wo(r)-: Womit beschäftigen Sie sich? For people keep preposition + pronoun: Ich habe mich nach <b>ihr</b> erkundigt.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-4",
+   "Question": "How do you talk about something that isn't true — \"If I had more time, I'd do a training course\"?",
+   "Rule": "Both halves go into Konjunktiv II:<br><b>Wenn</b> ich mehr Zeit <b>hätte</b>, <b>würde</b> ich eine Fortbildung <b>machen</b>.<br>wenn-clause: verb at the end · main clause after it: starts with its verb.<br>haben → <b>hätte</b> · sein → <b>wäre</b> · können → <b>könnte</b> · most other verbs → <b>würde</b> + Infinitiv",
+   "Example1_DE": "Wenn ich ein höheres Einkommen hätte, könnte ich mir eine größere Wohnung leisten.",
+   "Example1_EN": "If I had a higher income, I could afford a bigger flat.",
+   "Example2_DE": "Ich würde mir morgen freinehmen, wenn mein Chef es erlauben würde.",
+   "Example2_EN": "I'd take tomorrow off if my boss allowed it.",
+   "Notes": "The book calls this an <b>irrealer Bedingungssatz</b> (unreal conditional): the situation is NOT true — Wenn ich mehr Zeit hätte … (but I don't). Compare the real condition from A2-K4: Wenn ich Zeit <b>habe</b>, <b>komme</b> ich (= maybe I will). Word order is the same as on that card: wenn-clause first → main clause starts with the verb; or main clause first, then wenn. Without wenn, the verb comes first: <b>Hätte</b> ich mehr Zeit, würde ich … Builds on A2-K11, where Konjunktiv II expressed wishes (Ich hätte gern …) and advice (Wenn ich du wäre …). In speech würde replaces most verbs, but with haben, sein and the modal verbs use the short form (hätte, wäre, könnte, müsste). Watch the umlaut: hatte = had, <b>hätte</b> = would have; war = was, <b>wäre</b> = would be.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-4",
+   "Question": "At work, how do you soften a request or a suggestion — \"Would it be possible …?\", \"May I interrupt?\", \"We ought to …\"?",
+   "Rule": "Konjunktiv II turns orders into polite requests:<br><b>Würden</b> Sie mir bitte … schicken? · <b>Hätten</b> Sie kurz Zeit?<br><b>Wäre</b> es möglich, dass … ? · <b>Dürfte</b> ich kurz stören?<br>Softened 'must/should': Wir <b>müssten</b> / <b>sollten</b> den Termin verschieben.",
+   "Example1_DE": "Wäre es möglich, dass ich am Freitag eine Stunde früher gehe?",
+   "Example1_EN": "Would it be possible for me to leave an hour early on Friday?",
+   "Example2_DE": "Wir müssten eigentlich noch über die Planung für nächste Woche sprechen.",
+   "Example2_EN": "We really ought to talk about the planning for next week.",
+   "Notes": "Builds on A2-K5 (könnte/würde/hätte/wäre for polite requests). New here: <b>dürfte</b> for asking permission very politely (Dürfte ich Sie kurz stören?), <b>müsste</b> as a softened 'must' (Sie müssten das Formular noch unterschreiben), and the frame <b>Wäre es möglich, …?</b>. Forming the modals: Präteritum + umlaut — konnte → könnte, durfte → dürfte, musste → müsste. But sollen and wollen take NO umlaut: sollte, wollte. The second verb goes to the very end as an infinitive. Add a particle to sound friendlier still: Könnten Sie mir vielleicht kurz helfen?",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-4",
+   "Question": "You've made a mistake at work — how do you apologise properly, and what do you say when someone apologises to you?",
+   "Rule": "Apologise, then say what happened:<br><b>Es tut mir (schrecklich) leid</b>, … · <b>Verzeihen Sie</b> bitte, …<br><b>Das war keine Absicht.</b> · Da habe ich mich <b>geirrt</b>. · Ich habe Sie mit … <b>verwechselt</b>.<br>Reply: <b>Kein Problem.</b> · <b>Schon gut.</b> · <b>Das kann jedem mal passieren.</b> · <b>Halb so schlimm.</b>",
+   "Example1_DE": "Verzeihen Sie bitte, ich habe Ihren Namen falsch geschrieben. Das war wirklich keine Absicht.",
+   "Example1_EN": "Please forgive me, I spelled your name wrong. It really wasn't intentional.",
+   "Example2_DE": "Ich habe Ihnen aus Versehen die falsche Datei geschickt. – Ach, das kann jedem mal passieren!",
+   "Example2_EN": "I accidentally sent you the wrong file. – Oh, that can happen to anyone!",
+   "Notes": "Builds on A1-K5's apology card (Entschuldigung / Das tut mir leid / Kein Problem). B1 adds: <b>verzeihen</b> + Dativ (Verzeihen Sie <b>mir</b>! — more formal than entschuldigen), intensifiers (Es tut mir <b>schrecklich</b> / wirklich leid), admitting the error with <b>sich irren</b> (Da habe ich mich geirrt) and <b>verwechseln</b> (A <b>mit</b> B verwechseln), and the pair <b>aus Versehen</b> (by accident) ↔ <b>mit Absicht</b> (on purpose). Mind the cases: Es tut <b>mir</b> leid (Dativ); sich <b>bei</b> jemandem (D.) <b>für</b> etwas (A.) entschuldigen — the same pattern as sich bedanken bei/für (A2-K4). Then offer a fix: Ich kümmere mich sofort darum.",
+   "Image": ""
+  },
+  {
+   "Chapter": "B1-4",
+   "Question": "How do you write a job application email in German — which set phrases open it, refer to the ad and close it?",
+   "Rule": "<b>Sehr geehrte Frau …, / Sehr geehrter Herr …,</b><br>Start: <b>mit großem Interesse</b> habe ich Ihr Inserat gelesen … / <b>Ich beziehe mich auf</b> Ihre Anzeige vom …<br>Middle: your experience and why you suit the job — <b>Ich eigne mich für</b> diese Stelle, weil …<br>End: <b>In der Anlage finden Sie</b> meinen Lebenslauf. <b>Über eine Einladung zu einem Vorstellungsgespräch würde ich mich sehr freuen.</b><br><b>Mit freundlichen Grüßen</b>",
+   "Example1_DE": "Mit großem Interesse habe ich Ihr Inserat gelesen und bewerbe mich hiermit als Elektroingenieurin.",
+   "Example1_EN": "I read your advertisement with great interest and would like to apply for the position of electrical engineer.",
+   "Example2_DE": "Über eine Einladung zu einem persönlichen Gespräch würde ich mich sehr freuen.",
+   "Example2_EN": "I would be delighted to be invited for a personal interview.",
+   "Notes": "Builds on A1-K7 (Sehr geehrte … / Mit freundlichen Grüßen) and A2-K5 (sich bewerben um/als). After the comma of the greeting the next word starts lower-case (mit großem Interesse …). <b>In der Anlage</b> = enclosed; the documents are listed at the bottom under 'Anlagen:' (Lebenslauf, Zeugnisse, Bescheinigungen). The closing line is sich freuen <b>über</b> + A. (A1-K9) in polite Konjunktiv II. Don't copy (abschreiben) a sample letter word for word — HR departments recognise them. For the interview itself the chapter's advice: be punctual, dress for the sector (konservativ at a bank, locker at a start-up), come across as offen and optimistisch — and if the interviewer says 'Fragen Sie ruhig!', do ask.",
+   "Image": ""
+  }
+ ]
+}

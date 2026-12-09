@@ -1,5 +1,5 @@
 {
- "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; 26 of 76 notes = 34%",
+ "policy": "top Openverse result used directly, no vision QA (2026-07-13 policy); scored C*10+F*2+pair-penalty, C>=2 band; 26 of 76 notes = 34%; round 2 (2026-12-08): vetted, up to 3 candidates per word, thumbnails <=256px",
  "words": {
   "die Polizei (Sg.)": {
    "query": "German police officers street",
@@ -211,6 +211,78 @@
    "url": "https://live.staticflickr.com/46/152626650_de067bc2ab.jpg",
    "license": "by-nc",
    "source": "flickr"
+  },
+  "aus|drucken": {
+   "query": "printer printing paper",
+   "file": "A2K5_ausdrucken.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/54/Twitter_receipt_printer.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "license": "CC BY 2.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "round": 2
+  },
+  "bedienen": {
+   "query": "shop assistant serving customer",
+   "file": "A2K5_bedienen.jpg",
+   "url": "https://live.staticflickr.com/7042/6919707169_897e5dbf41_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
+  },
+  "das Dokument, -e": {
+   "query": "official document paper stamp",
+   "file": "A2K5_Dokument.jpg",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e0/French_Indo-China_Revenue_Paper_Document_%281929%29_Cotevina.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail_unscaled",
+   "license": "Public domain",
+   "source": "wikimedia",
+   "attempt": 3,
+   "round": 2
+  },
+  "die Ordnung (Sg.)": {
+   "query": "neat organized shelves",
+   "file": "A2K5_Ordnung.jpg",
+   "url": "https://live.staticflickr.com/3621/3350514337_93c08d1f78_b.jpg",
+   "license": "by-nc",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
+  },
+  "die Unterlagen (Pl.)": {
+   "query": "stack of documents paperwork",
+   "file": "A2K5_Unterlagen.jpg",
+   "url": "https://live.staticflickr.com/5093/5493116929_662ed7e0bf_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "drücken": {
+   "query": "finger pressing button",
+   "file": "A2K5_drücken.jpg",
+   "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/ef/Finger_pressing_button_on_cooking_appliance_on_kitchen_counter.jpg/1280px-Finger_pressing_button_on_cooking_appliance_on_kitchen_counter.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+   "license": "CC BY 2.0",
+   "source": "wikimedia",
+   "attempt": 3,
+   "round": 2
+  },
+  "pflegen": {
+   "query": "nurse caring for elderly person",
+   "file": "A2K5_pflegen.jpg",
+   "url": "https://live.staticflickr.com/7177/6772850100_d5f94dcced_b.jpg",
+   "license": "by-nc-nd",
+   "source": "flickr",
+   "attempt": 1,
+   "round": 2
+  },
+  "transportieren": {
+   "query": "moving boxes transport",
+   "file": "A2K5_transportieren.jpg",
+   "url": "https://live.staticflickr.com/1237/1376711273_b6dd04400a_b.jpg",
+   "license": "by",
+   "source": "flickr",
+   "attempt": 2,
+   "round": 2
   }
  },
  "skipped_c1_band": [
