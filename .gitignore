@@ -51,3 +51,7 @@ A1/audio_backfill/
 pending_anki/
 */wordlist_glosser/dedup_verdicts.json
 */wordlist_glosser/image_round2.json
+/A2/goethe_a2_wortliste.json
+/A2/wordlist_glosser/goethe_matches.json
+/A1/goethe_a1_wortliste.json
+/A2/wordlist_glosser/goethe_final.json

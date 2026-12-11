@@ -125,14 +125,15 @@ Suspended - German            (flat, sibling of Learning German A1 — holding d
 
 ## Note Models
 
-### LG-Vocab (14 fields, 2 cards: German→English, English→German)
-`German`, `English`, `Part_of_Speech`, `Conjugation_Forms`, `Example_DE`, `Example_EN`, `Example2_DE`, `Example2_EN`, `Example3_DE`, `Example3_EN`, `Audio`, `IPA`, `Pronunciation_Tip`, `Chapter`, `Image`
+### LG-Vocab (16 fields, 2 cards: German→English, English→German)
+`German`, `English`, `Part_of_Speech`, `Conjugation_Forms`, `Example_DE`, `Example_EN`, `Example2_DE`, `Example2_EN`, `Example3_DE`, `Example3_EN`, `Audio`, `IPA`, `Pronunciation_Tip`, `Chapter`, `Image`, `Goethe_Examples`
 
 - Nouns: `German` includes article + plural (e.g. `die Flasche, -n`)
 - Verbs: `Conjugation_Forms` = 3rd-person present · simple past · perfect — shown on the back of **both** cards only, never on the English→German front (would leak the answer)
 - 2–3 examples; #1 always visible on the back, #2/#3 behind a collapsible ▶ tap
 - `Pronunciation_Tip`: only filled where English speakers commonly make mistakes
 - `Image`: shown on the **German→English back only**, ~340px. Filled selectively (~30–40% of words) — see Visual Memory
+- `Goethe_Examples` (added 2026-12-11, **personal use only — Goethe-Institut copyright**): German-only sentences from the Goethe-Zertifikat A1/A2 Wortlisten, in a collapsed "▶ Goethe" section after Example 3 on both backs. Filled on 274 A2 notes (tags `Goethe_A2` 263 / `Goethe_A1` 11): max 2 same-meaning sentences + 1 other-meaning sentence under a small `.goethe-note`; A2-list sentences only when the word is on the A2 list. Where a note got a same-meaning Goethe sentence its own Example 3 was removed (13 notes). Source data: `A2/goethe_a2_wortliste.json`, `A1/goethe_a1_wortliste.json` (both from `A2/scripts/parse_goethe_wortliste.py --profile a2|a1`), `A2/wordlist_glosser/goethe_final.json` — all gitignored. **Never publish it**: blank the field in any `.apkg` export, and don't re-share A2 from AnkiWeb (it uploads the live deck). Coverage: A1+A2 vocab cards cover ~85% of both Goethe lists; the user chose not to add cards for the gaps (80/20).
 
 ### LG-Grammar (9 fields, 1 card)
 `Chapter`, `Question`, `Rule`, `Example1_DE`, `Example1_EN`, `Example2_DE`, `Example2_EN`, `Notes`, `Image`
@@ -279,6 +280,7 @@ Accept the consequence: some images will be wrong-sense, cluttered, or otherwise
 | `A2/scripts/gemini_tts.py` | Gemini TTS fallback (replaced edge-tts Katja 2026-12-08) for headwords with no Commons recording. Jobs JSON `[{text, file, german}]` → mp3; skips existing files, logs token usage to `gemini_tts.json`. Key from gitignored `.env`, never printed |
 | `A2/scripts/extract_rows.py` | `render` / `lines` for the rasterized A2 PDF; stroke-width bold detection (see A2 section) |
 | `A2/scripts/dupe_audit.py` + `dupe_triage.py` | Cross-level duplicate audit. Inverted-index blocking on 4 signals (identical headword / morphological stem / shared audio file / English-gloss overlap), then triage into COLLISION (identical card front — must fix), REDUNDANT, SYNONYM, and SPLIT (deliberate sense-splits, suppressed). Run before any bulk write |
+| `A2/scripts/parse_goethe_wortliste.py` | Goethe-Institut Wortliste PDF → JSON (`--profile a2` two-column A2 list incl. topic lists; `--profile a1` one-column Start Deutsch 1 list). Outputs are gitignored (copyright) — the script contains no Goethe text |
 | `A2/scripts/verify_chapter.py` | Schema + media check for an authored chapter: all 15/9 fields present, required ones non-empty, every `[sound:]`/`<img>` resolves to a real file, verbs carry Conjugation_Forms, no images >1MB |
 | `generate_audio_elevenlabs.py` | **Not currently used** — built 2026-07-20 while evaluating ElevenLabs as a Katja replacement, then shelved (see Next Steps: research concluded Katja is already the better choice). Kept in case a paid ElevenLabs tier with real German-native voices becomes worth revisiting; only 4 premade voices (Adam, Antoni, Arnold, Bella — all English, not German-native) work on the free API tier |
 
