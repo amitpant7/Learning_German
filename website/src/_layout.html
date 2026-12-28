@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>{{title}}</title>
+<meta name="description" content="{{desc}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{desc}}">
+<meta name="theme-color" content="#2b59c3">
+<link rel="icon" href="/assets/img/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="/assets/css/site.css?v={{ver}}">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="site-header">
+  <div class="wrap">
+    <a class="brand" href="/"><span class="flag" aria-hidden="true"><i></i><i></i><i></i></span>Deutsch lernen</a>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span aria-hidden="true">☰</span> Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">{{nav}}</nav>
+  </div>
+</header>
+<main id="main">
+{{content}}
+</main>
+<footer class="site-footer">
+  <div class="wrap">
+    <div class="cols">
+      <div>
+        <h4>Deutsch lernen</h4>
+        <p>Materials I built for myself while learning German with Netzwerk neu – shared in case they help you too. Free to use.</p>
+      </div>
+      <div>
+        <h4>On this site</h4>
+        <ul><li><a href="/decks/">Anki Decks</a></li><li><a href="/hoeren/">Hören – listening practice</a></li><li><a href="/study/">Extra Materials</a></li><li><a href="/start/">How to Start</a></li></ul>
+      </div>
+      <div>
+        <h4>Elsewhere</h4>
+        <ul>
+          <li><a href="{{github}}" target="_blank" rel="noopener">Source &amp; build scripts on GitHub</a></li>
+          <li><a href="{{github}}/issues" target="_blank" rel="noopener">Found a mistake? Tell me on GitHub</a></li>
+          <li><a href="https://ankiweb.net/shared/info/709797254" target="_blank" rel="noopener">A1 on AnkiWeb</a> · <a href="https://ankiweb.net/shared/info/1932879044" target="_blank" rel="noopener">A2 on AnkiWeb</a></li>
+          <li><a href="https://amitpant.com.np/">amitpant.com.np</a></li>
+        </ul>
+      </div>
+    </div>
+    <p class="fine">Audio: native speakers on <a href="https://commons.wikimedia.org/" target="_blank" rel="noopener">Wikimedia Commons</a> (CC BY / CC BY-SA – credits in the GitHub repo). Pictures: Openverse, Flickr and Wikimedia Commons under their Creative Commons licences. Not affiliated with Ernst Klett Sprachen (Netzwerk neu) or the Goethe-Institut – you’ll want the books themselves; these decks only help you revise them.</p>
+  </div>
+</footer>
+<script src="/assets/js/site.js?v={{ver}}" defer></script>
+</body>
+</html>

@@ -1,0 +1,877 @@
+{
+ "title": "Leicht verwechselt · A1",
+ "subtitle": "The A1 words that are easiest to mix up: similar meaning but different use, almost the same spelling, and English look-alikes. Read a box, make one sentence with each word, then do the test on the last page.",
+ "out": "Verwechsler_A1",
+ "sections": [
+  {
+   "de": "Ähnliche Bedeutung – anderer Gebrauch",
+   "en": "similar meaning, different use",
+   "items": [
+    {
+     "words": [
+      "kennen",
+      "wissen"
+     ],
+     "rule": "**kennen** = know a person, place or thing (be familiar with it) · **wissen** = know a fact",
+     "ex": [
+      [
+       "Ich kenne Anna. Ich kenne Berlin.",
+       "I know Anna. I know Berlin."
+      ],
+      [
+       "Ich weiß, wo sie wohnt.",
+       "I know where she lives."
+      ]
+     ],
+     "tip": "Can “that / where / how …” follow? → wissen. Ich weiß es nicht. = I don't know."
+    },
+    {
+     "words": [
+      "Zeit",
+      "Mal",
+      "Uhr",
+      "Stunde"
+     ],
+     "rule": "**Zeit** = time in general · **Mal** = one occasion (once, twice) · **Uhr** = clock, o'clock · **Stunde** = an hour (how long)",
+     "ex": [
+      [
+       "Ich habe keine Zeit. – zum ersten Mal, dreimal",
+       "I have no time. – for the first time, three times"
+      ],
+      [
+       "Es ist drei Uhr. – Der Film dauert zwei Stunden.",
+       "It's three o'clock. – The film lasts two hours."
+      ]
+     ],
+     "tip": "Wie viel Uhr ist es? = what time is it? · Wie viele Stunden? = how many hours?"
+    },
+    {
+     "words": [
+      "mögen",
+      "möchten",
+      "gern",
+      {
+       "w": "gefallen",
+       "en": "to appeal to, like"
+      }
+     ],
+     "rule": "**mögen** = like a thing or person · **möchten** = would like (a polite wish) · verb + **gern** = like doing · **gefallen** = like how something looks or seems: the thing is the subject, you are in the dative",
+     "ex": [
+      [
+       "Ich mag Kaffee. – Ich möchte einen Kaffee, bitte.",
+       "I like coffee. – I'd like a coffee, please."
+      ],
+      [
+       "Ich schwimme gern. – Die Jacke gefällt mir.",
+       "I like swimming. – I like the jacket."
+      ]
+     ]
+    },
+    {
+     "words": [
+      "sprechen",
+      "sagen",
+      "reden",
+      "erzählen"
+     ],
+     "rule": "**sprechen** = speak (a language, with someone) · **sagen** = say (the words) · **reden** = talk, chat · **erzählen** = tell (a story, about something)",
+     "ex": [
+      [
+       "Ich spreche Deutsch. – Er sagt: „Hallo!“",
+       "I speak German. – He says “hello!”"
+      ],
+      [
+       "Wir reden über das Wetter. – Sie erzählt von der Reise.",
+       "We're talking about the weather. – She tells us about the trip."
+      ]
+     ]
+    },
+    {
+     "words": [
+      {
+       "w": "fahren",
+       "en": "to go (by vehicle)"
+      },
+      {
+       "w": "gehen",
+       "en": "to go (on foot)"
+      }
+     ],
+     "rule": "**fahren** = go by any vehicle (bus, train, car, bike), also as a passenger · **gehen** = go on foot",
+     "ex": [
+      [
+       "Ich fahre mit dem Bus. – Ich gehe zu Fuß.",
+       "I'm going by bus. – I'm walking."
+      ]
+     ],
+     "tip": "Fixed phrases use gehen however you travel: ins Kino gehen, einkaufen gehen."
+    },
+    {
+     "words": [
+      "treffen",
+      "besuchen",
+      {
+       "w": "kennenlernen",
+       "en": "to meet for the first time"
+      }
+     ],
+     "rule": "**treffen** = meet someone (arranged or by chance) · **besuchen** = visit them at their place, or visit a place · **kennenlernen** = meet someone new",
+     "ex": [
+      [
+       "Ich treffe Tom um acht vor dem Kino.",
+       "I'm meeting Tom at eight outside the cinema."
+      ],
+      [
+       "Am Sonntag besuche ich meine Oma.",
+       "On Sunday I'm visiting my grandma."
+      ],
+      [
+       "Ich habe Anna im Kurs kennengelernt.",
+       "I met Anna in the course."
+      ]
+     ]
+    },
+    {
+     "words": [
+      {
+       "w": "wann",
+       "en": "when? (question)"
+      },
+      {
+       "w": "als",
+       "en": "when (once, in the past)"
+      },
+      {
+       "t": "wenn",
+       "en": "if, whenever"
+      }
+     ],
+     "rule": "**wann** = when? (a question) · **als** = when, about one time in the past · **wenn** = if, or whenever",
+     "ex": [
+      [
+       "Wann kommst du? – Als ich Kind war, …",
+       "When are you coming? – When I was a child, …"
+      ],
+      [
+       "Wenn es regnet, bleibe ich zu Hause.",
+       "If it rains, I stay at home."
+      ]
+     ]
+    },
+    {
+     "words": [
+      "schon",
+      {
+       "w": "erst",
+       "en": "only (so far), not until"
+      },
+      {
+       "t": "noch",
+       "en": "still"
+      }
+     ],
+     "rule": "**schon** = already (earlier or more than expected) · **erst** = only, not until (later or less than expected) · **noch** = still",
+     "ex": [
+      [
+       "Es ist schon zehn Uhr! – Es ist erst sieben Uhr.",
+       "It's already ten! – It's only seven."
+      ],
+      [
+       "Er schläft noch.",
+       "He's still asleep."
+      ]
+     ]
+    },
+    {
+     "words": [
+      "lernen",
+      "studieren"
+     ],
+     "rule": "**lernen** = learn, revise (anything, anywhere) · **studieren** = study at university",
+     "ex": [
+      [
+       "Ich lerne Deutsch. – Sie studiert Medizin in Wien.",
+       "I'm learning German. – She's studying medicine in Vienna."
+      ]
+     ]
+    },
+    {
+     "words": [
+      {
+       "w": "günstig",
+       "en": "good value"
+      },
+      "billig"
+     ],
+     "rule": "**günstig** = good value, always positive · **billig** = cheap, can sound low-quality",
+     "ex": [
+      [
+       "Das Hotel ist günstig und schön.",
+       "The hotel is good value and nice."
+      ],
+      [
+       "Die Tasche war billig – jetzt ist sie kaputt.",
+       "The bag was cheap – now it's broken."
+      ]
+     ]
+    },
+    {
+     "words": [
+      {
+       "w": "groß",
+       "en": "big; tall (person)"
+      },
+      {
+       "w": "hoch",
+       "en": "high; tall (thing)"
+      },
+      "lang"
+     ],
+     "rule": "**groß** = big; tall for a person · **hoch** = high, tall for a thing (tower, mountain) · **lang** = long",
+     "ex": [
+      [
+       "Mein Bruder ist groß. – Der Turm ist hoch.",
+       "My brother is tall. – The tower is tall."
+      ]
+     ]
+    },
+    {
+     "words": [
+      "mitbringen",
+      "mitnehmen"
+     ],
+     "rule": "**mitbringen** = bring along (to where you're going, to someone) · **mitnehmen** = take along (with you, from here)",
+     "ex": [
+      [
+       "Ich bringe einen Kuchen zur Party mit.",
+       "I'll bring a cake to the party."
+      ],
+      [
+       "Nimm einen Schirm mit!",
+       "Take an umbrella with you!"
+      ]
+     ]
+    },
+    {
+     "words": [
+      "kaufen",
+      "einkaufen"
+     ],
+     "rule": "**kaufen** = buy a particular thing · **einkaufen** = do the shopping",
+     "ex": [
+      [
+       "Ich kaufe Brot. – Am Samstag kaufe ich ein.",
+       "I'm buying bread. – On Saturday I do the shopping."
+      ]
+     ]
+    },
+    {
+     "words": [
+      "Person",
+      {
+       "w": "Mensch",
+       "en": "human being"
+      },
+      "Leute"
+     ],
+     "rule": "**Person** = one individual, used for counting · **Mensch** = human being · **Leute** = people, plural only",
+     "ex": [
+      [
+       "ein Tisch für drei Personen – Viele Leute sind hier.",
+       "a table for three – Lots of people are here."
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "de": "Fast gleich geschrieben",
+   "en": "almost the same spelling",
+   "style": "diff",
+   "intro": "One letter, one dot or a capital letter makes a different word. The **yellow letters** show where they differ.",
+   "groups": [
+    {
+     "de": "Ein Vokal, ein anderes Wort",
+     "en": "one vowel changes the word – watch the dots",
+     "items": [
+      {
+       "words": [
+        "schon",
+        "schön"
+       ],
+       "ex": [
+        [
+         "Bist du schon da? – Das ist schön!",
+         "Are you here already? – That's nice!"
+        ]
+       ]
+      },
+      {
+       "words": [
+        "kennen",
+        "können"
+       ],
+       "ex": [
+        [
+         "Ich kenne ihn. – Ich kann schwimmen.",
+         "I know him. – I can swim."
+        ]
+       ]
+      },
+      {
+       "words": [
+        {
+         "w": "fahren",
+         "en": "to go, drive"
+        },
+        "führen"
+       ],
+       "ex": [
+        [
+         "Wir fahren nach Köln. – Der Weg führt zum Hafen.",
+         "We're going to Cologne. – The path leads to the harbour."
+        ]
+       ]
+      },
+      {
+       "words": [
+        "kochen",
+        "Kuchen"
+       ],
+       "ex": [
+        [
+         "Ich koche Suppe. – Der Kuchen ist lecker.",
+         "I'm cooking soup. – The cake is delicious."
+        ]
+       ]
+      },
+      {
+       "words": [
+        "groß",
+        "Gruß"
+       ],
+       "ex": [
+        [
+         "Das Haus ist groß. – Viele Grüße!",
+         "The house is big. – Best wishes!"
+        ]
+       ]
+      },
+      {
+       "words": [
+        "früh",
+        "froh"
+       ],
+       "ex": [
+        [
+         "Ich stehe früh auf. – Ich bin froh.",
+         "I get up early. – I'm glad."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "de": "ei · ie · i",
+     "en": "ei sounds like “eye”, ie like “ee”: say the second letter",
+     "items": [
+      {
+       "words": [
+        "leider",
+        {
+         "w": "Lied",
+         "show": "Lieder",
+         "en": "songs (das Lied)"
+        }
+       ],
+       "mark": "ei|ie",
+       "ex": [
+        [
+         "Leider habe ich keine Zeit. – Wir singen Lieder.",
+         "Unfortunately I have no time. – We sing songs."
+        ]
+       ]
+      },
+      {
+       "words": [
+        "schreiben",
+        {
+         "t": "geschrieben",
+         "en": "written (Perfekt)"
+        }
+       ],
+       "mark": "ei|ie",
+       "rule": "Many ei-verbs switch to ie in the Perfekt: bleiben → geblieben.",
+       "ex": [
+        [
+         "Ich schreibe eine E-Mail. – Ich habe eine E-Mail geschrieben.",
+         "I'm writing an email. – I wrote an email."
+        ]
+       ]
+      },
+      {
+       "words": [
+        "Mitte",
+        "Miete"
+       ],
+       "rule": "short **i** + double consonant vs. long **ie**",
+       "ex": [
+        [
+         "in der Mitte – Die Miete ist hoch.",
+         "in the middle – The rent is high."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "de": "Ein Buchstabe, ein anderes Wort",
+     "en": "one letter changes the word",
+     "items": [
+      {
+       "words": [
+        "dann",
+        "denn",
+        "wann"
+       ],
+       "rule": "**dann** = then · **denn** = because · **wann** = when?",
+       "ex": [
+        [
+         "Ich bleibe zu Hause, denn ich bin krank.",
+         "I'm staying at home because I'm ill."
+        ]
+       ]
+      },
+      {
+       "words": [
+        "denken",
+        "danken"
+       ],
+       "ex": [
+        [
+         "Ich denke an dich. – Ich danke dir.",
+         "I'm thinking of you. – I thank you."
+        ]
+       ]
+      },
+      {
+       "words": [
+        "heiß",
+        "weiß",
+        {
+         "t": "ich weiß",
+         "en": "I know (wissen)"
+        }
+       ],
+       "mark": "[hw](?=eiß)",
+       "ex": [
+        [
+         "Der Tee ist heiß. – Das Hemd ist weiß. – Ich weiß es nicht.",
+         "The tea is hot. – The shirt is white. – I don't know."
+        ]
+       ]
+      },
+      {
+       "words": [
+        "Uhr",
+        "Ohr"
+       ],
+       "ex": [
+        [
+         "Es ist acht Uhr. – Mein Ohr tut weh.",
+         "It's eight o'clock. – My ear hurts."
+        ]
+       ]
+      },
+      {
+       "words": [
+        "Preis",
+        "Reis",
+        "Reise"
+       ],
+       "ex": [
+        [
+         "Der Reis hat einen guten Preis. – Gute Reise!",
+         "The rice is a good price. – Have a good trip!"
+        ]
+       ]
+      },
+      {
+       "words": [
+        "nachts",
+        "nichts"
+       ],
+       "ex": [
+        [
+         "Nachts schlafe ich. – Ich habe nichts gegessen.",
+         "At night I sleep. – I haven't eaten anything."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "de": "Groß oder klein? Gleich gesprochen?",
+     "en": "capital or small letter? same sound?",
+     "items": [
+      {
+       "words": [
+        "essen",
+        "Essen"
+       ],
+       "mark": "^[Ee]",
+       "rule": "small = verb (to eat) · capital = noun (food, meal). Every German noun starts with a capital letter.",
+       "ex": [
+        [
+         "Wir essen um zwölf. – Das Essen ist fertig.",
+         "We eat at twelve. – The food is ready."
+        ]
+       ]
+      },
+      {
+       "words": [
+        "morgen",
+        "morgens",
+        {
+         "t": "der Morgen",
+         "en": "the morning"
+        }
+       ],
+       "mark": "^[Mm]|s$",
+       "rule": "**morgen** = tomorrow · **morgens** = in the morning, every morning · **der Morgen** = the morning",
+       "ex": [
+        [
+         "Bis morgen! – Ich trinke morgens Tee. – Guten Morgen!",
+         "See you tomorrow! – I drink tea in the mornings. – Good morning!"
+        ]
+       ]
+      },
+      {
+       "words": [
+        {
+         "w": "Paar",
+         "en": "a pair, exactly two"
+        },
+        "ein paar"
+       ],
+       "mark": "[Pp](?=aar)",
+       "ex": [
+        [
+         "ein Paar Schuhe – ein paar Tage",
+         "a pair of shoes – a few days"
+        ]
+       ]
+      },
+      {
+       "words": [
+        "Meer",
+        "mehr"
+       ],
+       "rule": "sound the same: **Meer** = sea · **mehr** = more",
+       "ex": [
+        [
+         "Wir fahren ans Meer. – Ich möchte mehr Kaffee.",
+         "We're going to the sea. – I'd like more coffee."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "de": "Gleich geschrieben",
+     "en": "spelt the same: the article, plural or context decides",
+     "items": [
+      {
+       "words": [
+        {
+         "w": "Bank@6",
+         "show": "die Bank, die Bänke",
+         "en": "bench"
+        },
+        {
+         "w": "Bank@7",
+         "show": "die Bank, die Banken",
+         "en": "bank (money)"
+        }
+       ],
+       "diff": false,
+       "ex": [
+        [
+         "Wir sitzen auf der Bank im Park. – Die Bank macht um vier zu.",
+         "We're sitting on the bench in the park. – The bank closes at four."
+        ]
+       ]
+      },
+      {
+       "words": [
+        {
+         "w": "See",
+         "en": "lake"
+        },
+        {
+         "t": "die See",
+         "en": "the sea (= das Meer)"
+        }
+       ],
+       "diff": false,
+       "ex": [
+        [
+         "Wir schwimmen im See.",
+         "We're swimming in the lake."
+        ]
+       ]
+      },
+      {
+       "words": [
+        {
+         "w": "Karte@5",
+         "show": "die Karte",
+         "en": "card, ticket"
+        },
+        {
+         "w": "Karte@12",
+         "show": "die Karte",
+         "en": "map"
+        }
+       ],
+       "diff": false,
+       "rule": "Compounds help: die Postkarte, die Fahrkarte, die Speisekarte (menu), die Landkarte (map)."
+      },
+      {
+       "words": [
+        {
+         "w": "bar",
+         "en": "in cash"
+        },
+        {
+         "w": "die Bar, -s",
+         "show": "die Bar",
+         "en": "bar (drinks)"
+        }
+       ],
+       "diff": false,
+       "ex": [
+        [
+         "Ich zahle bar. – Wir treffen uns in der Bar.",
+         "I'm paying cash. – We're meeting in the bar."
+        ]
+       ]
+      }
+     ]
+    },
+    {
+     "de": "ß oder ss?",
+     "en": "the vowel before it decides",
+     "items": [
+      {
+       "words": [
+        "groß",
+        "Straße",
+        "Fuß",
+        "heiß",
+        "essen",
+        "Wasser",
+        "Fluss",
+        "müssen"
+       ],
+       "mark": "ß|ss",
+       "rule": "**ß** after a long vowel or ei / au (groß, Straße, Fuß, heiß) · **ss** after a short vowel (essen, Wasser, Fluss, müssen → ich muss)"
+      }
+     ]
+    }
+   ]
+  },
+  {
+   "de": "Sieht aus wie Englisch – ist es nicht",
+   "en": "false friends",
+   "style": "table",
+   "items": [
+    {
+     "w": "also",
+     "not": "“also” = **auch**"
+    },
+    {
+     "w": "bekommen",
+     "not": "“become” = **werden**"
+    },
+    {
+     "w": "wer",
+     "not": "“where” = **wo**"
+    },
+    {
+     "w": {
+      "w": "wollen",
+      "show": "ich will",
+      "en": "I want"
+     },
+     "not": "“I will” (future) = **ich werde**"
+    },
+    {
+     "w": "bald",
+     "not": "not “bald” (no hair)"
+    },
+    {
+     "w": "Chef",
+     "not": "“chef” = **der Koch**"
+    },
+    {
+     "w": "Kind",
+     "not": "“kind” (friendly) = **nett**"
+    },
+    {
+     "w": "Bad",
+     "not": "“bad” = **schlecht**"
+    },
+    {
+     "w": "denn",
+     "not": "“then” = **dann**"
+    },
+    {
+     "w": "Brief",
+     "not": "“brief” (short) = **kurz**"
+    },
+    {
+     "w": "aktuell",
+     "not": "“actually” = **eigentlich**"
+    },
+    {
+     "w": {
+      "w": "Lust",
+      "en": "Lust haben = feel like"
+     },
+     "not": "not “lust”: Hast du Lust? = do you feel like it?"
+    }
+   ]
+  }
+ ],
+ "quiz": [
+  [
+   "Ich ___ Anna seit drei Jahren.",
+   [
+    "kenne",
+    "weiß"
+   ],
+   0
+  ],
+  [
+   "___ du, wo der Bahnhof ist?",
+   [
+    "Kennst",
+    "Weißt"
+   ],
+   1
+  ],
+  [
+   "Tut mir leid, ich habe heute keine ___.",
+   [
+    "Zeit",
+    "Uhr"
+   ],
+   0
+  ],
+  [
+   "Wir haben zwei ___ gewartet.",
+   [
+    "Stunden",
+    "Uhren"
+   ],
+   0
+  ],
+  [
+   "Die Jacke ___ mir sehr.",
+   [
+    "gefällt",
+    "mag"
+   ],
+   0
+  ],
+  [
+   "Oh nein, es ist ___ zehn Uhr! Der Kurs hat um neun angefangen.",
+   [
+    "schon",
+    "erst"
+   ],
+   0
+  ],
+  [
+   "Das Wetter ist heute sehr ___.",
+   [
+    "schon",
+    "schön"
+   ],
+   1
+  ],
+  [
+   "___ du mir bitte helfen?",
+   [
+    "Kannst",
+    "Kennst"
+   ],
+   0
+  ],
+  [
+   "Ich ___ Ihnen für die Einladung.",
+   [
+    "denke",
+    "danke"
+   ],
+   1
+  ],
+  [
+   "___ kommt der Zug?",
+   [
+    "Wann",
+    "Wenn"
+   ],
+   0
+  ],
+  [
+   "Ich ___ Tom um acht vor dem Kino.",
+   [
+    "treffe",
+    "besuche"
+   ],
+   0
+  ],
+  [
+   "Meine Schwester ___ Medizin in Wien.",
+   [
+    "lernt",
+    "studiert"
+   ],
+   1
+  ],
+  [
+   "___ ist das? – Das ist mein Bruder.",
+   [
+    "Wer",
+    "Wo"
+   ],
+   0
+  ],
+  [
+   "Ein Kilo ___ kostet zwei Euro.",
+   [
+    "Reis",
+    "Preis"
+   ],
+   0
+  ],
+  [
+   "Ich ___ einen Kuchen zur Party mit.",
+   [
+    "bringe",
+    "nehme"
+   ],
+   0
+  ],
+  [
+   "Ich gehe heute nicht aus, ___ ich bin müde.",
+   [
+    "dann",
+    "denn"
+   ],
+   1
+  ]
+ ]
+}

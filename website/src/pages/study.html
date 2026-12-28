@@ -1,0 +1,82 @@
+<!--{"path": "/study/", "title": "Extra Materials", "desc": "Extra German practice on top of the Anki decks: printable vocabulary sheets, grammar help, listening and speaking practice – by level."}-->
+<section class="hero">
+  <div class="wrap">
+    <h1>Extra Materials</h1>
+    <p class="lead">Practice on top of the Anki decks – printable sheets, grammar help, listening and speaking. Choose your level, then open a topic.</p>
+  </div>
+</section>
+
+<section class="section tight">
+  <div class="wrap" data-tabs>
+    <div class="tabs levels" role="tablist" aria-label="Level">
+      <button type="button" role="tab" data-tab="a1"><b>A1</b> Beginner</button>
+      <button type="button" role="tab" data-tab="a2"><b>A2</b></button>
+      <button type="button" role="tab" data-tab="b1"><b>B1</b></button>
+    </div>
+
+    <!-- ============================== A1 ============================== -->
+    <div class="tabpanel" data-panel="a1">
+      <p class="muted">Tap a topic to open it.</p>
+
+      <details class="skill" id="a1-vocabulary">
+        <summary><span class="icon">{{icon:sheet}}</span><span><b>Vocabulary</b><span class="sum">3 kinds of printable sheets: words by topic, words people mix up, word maps</span></span></summary>
+        <div class="skill-body">
+          <p class="muted">PDFs to look at or print. They work best after you’ve met the words in the <a href="/decks/a1/">A1 deck</a>.</p>
+          {{sheets}}
+        </div>
+      </details>
+
+      <details class="skill" id="a1-grammar">
+        <summary><span class="icon">{{icon:book}}</span><span><b>Grammar</b><span class="sum">Which case do I need? · Prepositions · Common mistakes</span></span></summary>
+        <div class="skill-body">
+          <div class="grid c3">
+            <a class="card" href="/study/files/{{tree}}" target="_blank" rel="noopener">
+              <img src="/study/files/{{tree}}" alt="Decision tree: nominative, accusative or dative" loading="lazy" style="border-radius:8px;background:#fff;margin-bottom:10px;max-height:170px;width:100%;object-fit:cover;object-position:top">
+              <h3>Which case do I need?</h3><p class="muted">A one-page chart: answer the questions from the top and you land on nominative, accusative or dative.</p></a>
+            <a class="card" href="/study/prepositions/"><div class="icon">{{icon:book}}</div><h3>German prepositions</h3><p class="muted">Which case comes after which preposition, with examples from Kapitel 1–4.</p></a>
+            <a class="card" href="/study/common-mistakes/"><div class="icon">{{icon:book}}</div><h3>Common A1 mistakes</h3><p class="muted">The slips English speakers make most – and how to fix each one.</p></a>
+          </div>
+        </div>
+      </details>
+
+      <details class="skill" id="a1-listening">
+        <summary><span class="icon">{{icon:headphones}}</span><span><b>Listening</b><span class="sum">{{n_dialogues}} short everyday dialogues in German, Austrian and Swiss accents</span></span></summary>
+        <div class="skill-body">
+          <p class="muted">Only A1 words. Listen first, then open “Read along”. The voices are computer-generated.</p>
+          <div class="grid c2">{{dialogues}}</div>
+        </div>
+      </details>
+
+      <details class="skill" id="a1-speaking">
+        <summary><span class="icon">{{icon:speak}}</span><span><b>Speaking</b><span class="sum">Practise talking with an AI – a ready-made prompt to copy</span></span></summary>
+        <div class="skill-body">
+          <ol class="steps">
+            <li><b>Copy the prompt</b><span class="muted">With the button below.</span></li>
+            <li><b>Paste it into an AI app</b><span class="muted">ChatGPT, Claude or Gemini. Voice mode works best.</span></li>
+            <li><b>Talk</b><span class="muted">It answers in short, easy A1 German, keeps you talking and corrects you gently.</span></li>
+          </ol>
+          <div class="btn-row" style="margin-top:16px"><button class="btn primary" type="button" data-copy="#prompt">Copy the prompt</button></div>
+          <details class="faq" style="margin-top:14px"><summary>Show the prompt</summary><div><pre id="prompt" class="prompt">{{prompt}}</pre></div></details>
+        </div>
+      </details>
+    </div>
+
+    <!-- ============================== A2 ============================== -->
+    <div class="tabpanel" data-panel="a2" hidden>
+      <div class="grid c2">
+        <a class="card level a2" href="/hoeren/a2/"><span class="eyebrow">Listening</span><h3>Goethe A2 exam practice</h3><p class="muted">{{a2_tests}} practice tests in the real exam format, with transcript, answer check and a tap-to-translate word helper.</p><span class="btn primary">{{icon:headphones}} Start practising</span></a>
+        <a class="card level a2" href="/decks/a2/"><span class="eyebrow">Vocabulary & grammar</span><h3>The A2 Anki deck</h3><p class="muted">827 words with native audio and 55 grammar cards – the grammar lives in the deck.</p><span class="btn">{{icon:cards}} See the deck</span></a>
+      </div>
+      <p class="muted" style="margin-top:18px">More A2 sheets will come as I work through the book.</p>
+    </div>
+
+    <!-- ============================== B1 ============================== -->
+    <div class="tabpanel" data-panel="b1" hidden>
+      <div class="grid c2">
+        <a class="card level b1" href="/decks/b1/"><span class="eyebrow">Vocabulary & grammar</span><h3>The B1 Anki deck</h3><p class="muted">872 words with native audio and 55 grammar cards.</p><span class="btn">{{icon:cards}} See the deck</span></a>
+        <div class="card level b1" style="opacity:.75"><span class="eyebrow">Listening</span><h3>Goethe B1 exam practice</h3><p class="muted">Coming soon – the B1 listening test has 30 questions in a different layout.</p></div>
+      </div>
+      <p class="muted" style="margin-top:18px">More B1 material will come as I get there.</p>
+    </div>
+  </div>
+</section>

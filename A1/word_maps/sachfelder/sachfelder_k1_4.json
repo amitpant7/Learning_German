@@ -1,0 +1,99 @@
+{"title": "Sachfelder A1", "range": [1, 4], "out": "Sachfelder_Kapitel1-4",
+ "themes": [
+  {"de": "Sich vorstellen", "en": "introducing yourself",
+   "hub": ["Name", {"w": "heißen", "en": "to be called"}, "kommen", "wohnen"],
+   "boxes": [
+     {"de": "Wie heißen Sie?", "en": "names", "words": ["Vorname", "Nachname", "Frau (+ surname)", "Herr (+ surname)"],
+      "phrases": [["Mein Vorname ist Anna.", "my first name is Anna"]]},
+     {"de": "Kontakt", "en": "contact details", "words": ["Telefon", "Telefonnummer", "Handynummer", "E-Mail-Adresse"],
+      "phrases": [["Wie ist Ihre Telefonnummer?", "what's your phone number?"]]},
+     {"de": "Wer ist das?", "en": "people", "words": ["Person", "Mensch", "Leute", "Freund", {"w": "Frau", "en": "woman, wife"}, "Mann"]}
+   ],
+   "scene": [["Guten Tag!", "hello"], ["Ich heiße …", "my name is …"], ["Ich komme aus …", "I'm from …"], ["Ich wohne in …", "I live in …"], ["Ich spreche …", "I speak …"]],
+   "pairs": [["die Person · der Mensch · die Leute", "Person = one individual, used for counting (drei Personen); Mensch = human being; Leute = people, plural only"],
+             ["die Frau · der Mann", "woman / man, but also wife / husband: meine Frau = my wife, mein Mann = my husband"],
+             ["Herr / Frau + Nachname ≠ Vorname", "usually Sie with Herr Weber / Frau Weber; du with the first name"]]},
+
+  {"de": "Freizeit & Hobbys", "en": "free time and hobbies",
+   "hub": ["Hobby", "Wochenende", "Spaß", {"w": "gern", "en": "gladly, like doing"}],
+   "boxes": [
+     {"de": "Sport", "en": "sport", "words": ["Fußball (kein Artikel)", "spielen", "Stadion", "schwimmen", "Schwimmbad", "joggen"]},
+     {"de": "Kultur", "en": "culture", "words": ["Kino", "Theater", "Museum", "Konzert", "Ausstellung", "Schauspieler"]},
+     {"de": "Musik & Fotos", "en": "music and photos", "words": ["Musik", "singen", "tanzen", "fotografieren", "Foto"],
+      "phrases": [["Das macht Spaß!", "that's fun"]]}
+   ],
+   "pairs": [["Fußball spielen ≠ schwimmen, joggen, tanzen", "spielen is for games and instruments; swimming, jogging and dancing are verbs on their own"],
+             ["verb + gern", "Ich schwimme gern = I like swimming; Ich tanze nicht gern = I don't like dancing"]]},
+
+  {"de": "Menschen & Berufe", "en": "people and jobs",
+   "hub": ["Beruf", "Arbeit", "Kollege", "Chef"],
+   "boxes": [
+     {"de": "Im Krankenhaus", "en": "at the hospital", "words": ["Krankenhaus", "Arzt", "Krankenpfleger", "Patient", "Medikament", {"w": "Tablette", "en": "pill, tablet"}]},
+     {"de": "Bauen & reparieren", "en": "building and repairing", "words": ["Architekt", "Ingenieur", "Handwerker", "Elektriker", "Mechaniker"]},
+     {"de": "Service", "en": "serving customers", "words": [{"w": "Kellner", "en": "waiter / waitress"}, "Koch", {"w": "Verkäufer", "en": "shop assistant"}, "Friseur", "Taxifahrer"]}
+   ],
+   "pairs": [["der Kellner → die Kellnerin · der Arzt → die Ärztin · der Koch → die Köchin", "women's job titles add -in; some also take an umlaut"],
+             ["das Medikament ≠ die Tablette", "Medikament = any medicine; Tablette = a pill, one kind of medicine"]]},
+
+  {"de": "In der Stadt", "en": "in the city",
+   "hub": ["Stadt", "Straße", "Haus"],
+   "boxes": [
+     {"de": "Was gibt es?", "en": "places to see", "words": ["Rathaus", "Kirche", "Turm", "Museum", "Markt", "Park", "hoch"],
+      "phrases": [["Der Turm ist hoch.", "the tower is tall"]]},
+     {"de": "Am Wasser", "en": "by the water", "words": ["Hafen", "Fluss", "See", "Meer", "Schiff", "Brücke"]},
+     {"de": "Den Weg finden", "en": "finding the way", "words": ["Wegbeschreibung", "Weg", "links", "rechts", "geradeaus", "zeigen"]}
+   ],
+   "scene": [["Entschuldigung, wo ist das Rathaus?", "excuse me, where's the town hall?"], ["Gehen Sie geradeaus,", "go straight ahead"], ["dann links,", "then left"], ["dann rechts.", "then right"], ["Vielen Dank!", "thank you very much"]],
+   "pairs": [["der See ≠ das Meer", "der See = lake; the sea is das Meer (or die See)"],
+             ["hoch ≠ groß", "hoch = high, tall for things (der Turm); a tall person is groß"],
+             ["der Weg ≠ die Straße", "Weg = way, path, route (der Weg zum Bahnhof); Straße = street, road"]]},
+
+  {"de": "Unterwegs & auf Reisen", "en": "getting around and travelling",
+   "hub": ["Bahnhof", "Fahrkarte", {"w": "fahren", "en": "to go (by vehicle)"}, "reisen"],
+   "boxes": [
+     {"de": "Bus & Bahn", "en": "public transport", "words": ["Bus", "Straßenbahn", "U-Bahn", "S-Bahn", "Haltestelle", "Taxi"]},
+     {"de": "Wie kommst du hin?", "en": "how do you get there?", "words": ["Zug", "Flugzeug", "Autobahn", "Fahrrad", "zu Fuß", {"w": "gehen", "en": "to go, to walk"}],
+      "phrases": [["Ich gehe zu Fuß.", "I'm walking"]]},
+     {"de": "Auf Reisen", "en": "on a trip", "words": ["Hotel", "Gast", "Schlüssel", "Koffer", "Handtuch", "Reiseführer"]}
+   ],
+   "pairs": [["fahren ≠ gehen", "fahren = go by bus, train, car or bike; gehen = go on foot (but ins Kino gehen, however you get there)"],
+             ["die Straßenbahn · die U-Bahn · die S-Bahn", "tram on the street · underground in the city · suburban train out to the suburbs"]]},
+
+  {"de": "Einkaufen", "en": "shopping",
+   "hub": ["einkaufen", "Einkaufszettel", "Supermarkt", "Geschäft"],
+   "boxes": [
+     {"de": "Wie viel?", "en": "how much", "words": ["wie viel", "Kilo", "Gramm", "Liter", "Stück", "Paar"],
+      "phrases": [["ein Kilo Äpfel", "a kilo of apples"]]},
+     {"de": "Verpackungen", "en": "packaging", "words": ["Packung", "Dose", "Flasche", {"w": "Becher", "en": "cup, tub"}, "Tüte", {"w": "Glas", "en": "glass, jar"}]},
+     {"de": "Bezahlen", "en": "paying", "words": ["Preis", "kosten", "Geld", "Euro", "Cent", "teuer", "bezahlen"],
+      "phrases": [["Wie viel kostet das?", "how much is it?"]]}
+   ],
+   "scene": [["den Einkaufszettel schreiben", "write the list"], ["in den Supermarkt gehen", "go to the supermarket"], ["Ich möchte ein Kilo Äpfel.", "I'd like a kilo of apples"], ["Was kostet das?", "how much is it?"], ["bezahlen", "pay"]],
+   "pairs": [["einkaufen ≠ kaufen", "einkaufen = do the shopping (Ich kaufe ein); kaufen = buy a particular thing (Ich kaufe Brot)"],
+             ["möchten ≠ mögen", "ich möchte = I would like (asking for something); ich mag = I like"],
+             ["ein Paar ≠ ein paar", "ein Paar Würstchen = a pair, two; ein paar Äpfel = a few apples"]]},
+
+  {"de": "Lebensmittel", "en": "food",
+   "hub": ["Lebensmittel", "Obst", "Gemüse", "Getränk"],
+   "boxes": [
+     {"de": "Obst & Gemüse", "en": "fruit and vegetables", "words": ["Apfel", "Banane", "Birne", "Kartoffel", "Tomate", "Zwiebel", "Salat"]},
+     {"de": "Fleisch & Fisch", "en": "meat and fish", "words": ["Fleisch", "Wurst", "Würstchen", "Schinken", "Hähnchen", "Fisch"]},
+     {"de": "Getränke", "en": "drinks", "words": ["Wasser", "Saft", "Kaffee", "Tee", "Milch"]}
+   ],
+   "pairs": [["das Obst, das Gemüse", "collective nouns: Obst ist gesund (singular); one piece of fruit is ein Stück Obst"],
+             ["die Wurst ≠ das Würstchen", "Wurst = sausage, also sliced sausage on bread; Würstchen = a small sausage (hot-dog type)"],
+             ["der Salat", "both a salad and a head of lettuce"]]},
+
+  {"de": "Mahlzeiten & Kochen", "en": "meals and cooking",
+   "hub": ["Mahlzeit", "das Essen, -", "essen", "Frühstück", "Mittagessen"],
+   "boxes": [
+     {"de": "Zum Frühstück", "en": "for breakfast", "words": ["frühstücken", "Brot", "Butter", "Käse", "Ei", "Butterbrot"]},
+     {"de": "Mittagessen kochen", "en": "cooking lunch", "words": ["Suppe", "Reis", {"w": "Nudel", "en": "noodle (Nudeln = pasta)"}, "Salz", "Öl", "schneiden", "kochen"]},
+     {"de": "Wie schmeckt's?", "en": "how does it taste?", "words": ["schmecken", "probieren", "lecker", "süß", "satt", "gesund"],
+      "phrases": [["Ich bin satt.", "I'm full"]]}
+   ],
+   "scene": [["morgens: Frühstück", "breakfast"], ["mittags: Mittagessen", "lunch at noon"], ["nachmittags: Kaffee und Kuchen", "coffee and cake"], ["abends: Brot und Käse", "bread and cheese for supper"]],
+   "pairs": [["das Essen ≠ essen", "das Essen = food, a meal; essen = to eat. Mahlzeit! is also a lunchtime greeting at work"],
+             ["schmecken ≠ probieren", "the food schmeckt (Die Suppe schmeckt gut); you probieren it: try, taste (Ich probiere die Suppe)"],
+             ["morgen ≠ morgens", "morgen = tomorrow; morgens = in the morning, every morning"]]}
+ ]}

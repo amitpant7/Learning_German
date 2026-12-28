@@ -1,0 +1,11 @@
+# Cloudflare Pages response headers
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+/hoeren/*
+  X-Robots-Tag: noindex
+/files/*
+  Cache-Control: public, max-age=86400
+  X-Robots-Tag: noindex
+/assets/*
+  Cache-Control: public, max-age=604800

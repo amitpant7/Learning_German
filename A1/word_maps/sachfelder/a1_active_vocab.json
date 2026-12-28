@@ -1,0 +1,6372 @@
+[
+{
+"id": 1779451496745,
+"German": "andere / anderer / anderes",
+"English": "other / different",
+"pos": "adjective",
+"kapitel": 1
+},
+{
+"id": 1779451455650,
+"German": "die Antwort, -en",
+"English": "answer / reply",
+"pos": "noun (feminine)",
+"kapitel": 1
+},
+{
+"id": 1779451496736,
+"German": "auch",
+"English": "also / too",
+"pos": "adverb",
+"kapitel": 1
+},
+{
+"id": 1779451417956,
+"German": "auf Wiedersehen",
+"English": "goodbye (formal)",
+"pos": "interjection",
+"kapitel": 1
+},
+{
+"id": 1779451455641,
+"German": "die Autobahn, -en",
+"English": "motorway / highway",
+"pos": "noun (feminine)",
+"kapitel": 1
+},
+{
+"id": 1779451496744,
+"German": "bekannt",
+"English": "well-known / familiar",
+"pos": "adjective",
+"kapitel": 1
+},
+{
+"id": 1779451417955,
+"German": "bis bald",
+"English": "see you soon",
+"pos": "phrase",
+"kapitel": 1
+},
+{
+"id": 1779451417950,
+"German": "bitte",
+"English": "please / you're welcome",
+"pos": "adverb",
+"kapitel": 1
+},
+{
+"id": 1779451455642,
+"German": "das Butterbrot, -e",
+"English": "bread and butter / sandwich",
+"pos": "noun (neuter)",
+"kapitel": 1
+},
+{
+"id": 1779451417954,
+"German": "ciao",
+"English": "bye (informal)",
+"pos": "interjection",
+"kapitel": 1
+},
+{
+"id": 1779450467503,
+"German": "danke",
+"English": "thank you",
+"pos": "adverb",
+"kapitel": 1
+},
+{
+"id": 1779451496740,
+"German": "dann",
+"English": "then",
+"pos": "adverb",
+"kapitel": 1
+},
+{
+"id": 1779451496732,
+"German": "der/die Kranke, -n",
+"English": "sick person / patient",
+"pos": "noun (m/f adjective noun)",
+"kapitel": 1
+},
+{
+"id": 1779451455646,
+"German": "die E-Mail-Adresse, -n",
+"English": "email address",
+"pos": "noun (feminine)",
+"kapitel": 1
+},
+{
+"id": 1779451496739,
+"German": "ein bisschen",
+"English": "a little / a bit",
+"pos": "phrase",
+"kapitel": 1
+},
+{
+"id": 1779451496731,
+"German": "die Entschuldigung, -en",
+"English": "excuse me / sorry",
+"pos": "noun / interjection",
+"kapitel": 1
+},
+{
+"id": 1779450467504,
+"German": "die Flasche, -n",
+"English": "bottle",
+"pos": "noun (feminine)",
+"kapitel": 1
+},
+{
+"id": 1779451496746,
+"German": "formell",
+"English": "formal",
+"pos": "adjective",
+"kapitel": 1
+},
+{
+"id": 1779451417972,
+"German": "fragen",
+"English": "to ask",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451496724,
+"German": "Frau (+ surname)",
+"English": "Mrs / Ms / Miss",
+"pos": "title",
+"kapitel": 1
+},
+{
+"id": 1779451496737,
+"German": "ganz",
+"English": "quite / pretty / whole",
+"pos": "adverb / adjective",
+"kapitel": 1
+},
+{
+"id": 1779451417963,
+"German": "gehen",
+"English": "to go",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451455645,
+"German": "das Gespräch, -e",
+"English": "conversation / talk",
+"pos": "noun (neuter)",
+"kapitel": 1
+},
+{
+"id": 1779451417977,
+"German": "grüßen",
+"English": "to greet",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451417958,
+"German": "gute Nacht",
+"English": "good night",
+"pos": "greeting",
+"kapitel": 1
+},
+{
+"id": 1779451417959,
+"German": "guten Abend",
+"English": "good evening",
+"pos": "greeting",
+"kapitel": 1
+},
+{
+"id": 1779451417960,
+"German": "guten Morgen",
+"English": "good morning",
+"pos": "greeting",
+"kapitel": 1
+},
+{
+"id": 1779451417957,
+"German": "guten Tag",
+"English": "good day / hello",
+"pos": "greeting",
+"kapitel": 1
+},
+{
+"id": 1779450467501,
+"German": "hallo",
+"English": "hello",
+"pos": "interjection",
+"kapitel": 1
+},
+{
+"id": 1779451455636,
+"German": "das Handtuch, \"-er",
+"English": "towel",
+"pos": "noun (neuter)",
+"kapitel": 1
+},
+{
+"id": 1779451455648,
+"German": "die Handynummer, -n",
+"English": "mobile phone number",
+"pos": "noun (feminine)",
+"kapitel": 1
+},
+{
+"id": 1779451417962,
+"German": "heißen",
+"English": "to be called / to be named",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451496725,
+"German": "Herr (+ surname)",
+"English": "Mr",
+"pos": "title",
+"kapitel": 1
+},
+{
+"id": 1779451417966,
+"German": "hören",
+"English": "to hear / to listen",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451496747,
+"German": "informell",
+"English": "informal",
+"pos": "adjective",
+"kapitel": 1
+},
+{
+"id": 1779451455651,
+"German": "das Interview, -s",
+"English": "interview",
+"pos": "noun (neuter)",
+"kapitel": 1
+},
+{
+"id": 1779451417964,
+"German": "kennen",
+"English": "to know (a person/place)",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451455637,
+"German": "der Kindergarten, \"-",
+"English": "kindergarten",
+"pos": "noun (masculine)",
+"kapitel": 1
+},
+{
+"id": 1779451455638,
+"German": "der Koffer, -",
+"English": "suitcase",
+"pos": "noun (masculine)",
+"kapitel": 1
+},
+{
+"id": 1779451417969,
+"German": "kommen",
+"English": "to come / to be from",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451496743,
+"German": "kurz",
+"English": "short / brief",
+"pos": "adjective / adverb",
+"kapitel": 1
+},
+{
+"id": 1779451496738,
+"German": "langsam",
+"English": "slow / slowly",
+"pos": "adjective / adverb",
+"kapitel": 1
+},
+{
+"id": 1779451417976,
+"German": "lernen",
+"English": "to learn",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451417967,
+"German": "lesen",
+"English": "to read",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451417965,
+"German": "machen",
+"English": "to do / to make",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451496728,
+"German": "der Nachname, -n",
+"English": "last name / surname",
+"pos": "noun (masculine)",
+"kapitel": 1
+},
+{
+"id": 1779451496727,
+"German": "der Name, -n",
+"English": "name",
+"pos": "noun (masculine)",
+"kapitel": 1
+},
+{
+"id": 1779451496742,
+"German": "noch einmal",
+"English": "once more / again",
+"pos": "phrase",
+"kapitel": 1
+},
+{
+"id": 1779451455639,
+"German": "die Nudel, -n",
+"English": "noodle",
+"pos": "noun (feminine)",
+"kapitel": 1
+},
+{
+"id": 1779451496749,
+"German": "der Partner, - / die Partnerin, -nen",
+"English": "partner (m/f)",
+"pos": "noun",
+"kapitel": 1
+},
+{
+"id": 1779451496726,
+"German": "die Person, -en",
+"English": "person",
+"pos": "noun (feminine)",
+"kapitel": 1
+},
+{
+"id": 1779451455649,
+"German": "der Punkt, -e",
+"English": "dot / period / point",
+"pos": "noun (masculine)",
+"kapitel": 1
+},
+{
+"id": 1779451417979,
+"German": "raten",
+"English": "to guess",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451496751,
+"German": "der Reiseführer, - / die Reiseführerin, -nen",
+"English": "travel guide (m/f)",
+"pos": "noun",
+"kapitel": 1
+},
+{
+"id": 1779451417973,
+"German": "sagen",
+"English": "to say / to tell",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451417974,
+"German": "schreiben",
+"English": "to write",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451417961,
+"German": "sein",
+"English": "to be",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451496730,
+"German": "die Situation, -en",
+"English": "situation",
+"pos": "noun (feminine)",
+"kapitel": 1
+},
+{
+"id": 1779451417968,
+"German": "spielen",
+"English": "to play",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451455644,
+"German": "die Sprache, -n",
+"English": "language",
+"pos": "noun (feminine)",
+"kapitel": 1
+},
+{
+"id": 1779451417970,
+"German": "sprechen",
+"English": "to speak",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451496748,
+"German": "die Stadt, \"-e",
+"English": "city / town",
+"pos": "noun (feminine)",
+"kapitel": 1
+},
+{
+"id": 1779451455652,
+"German": "das Telefon, -e",
+"English": "telephone",
+"pos": "noun (neuter)",
+"kapitel": 1
+},
+{
+"id": 1779451455647,
+"German": "die Telefonnummer, -n",
+"English": "telephone number",
+"pos": "noun (feminine)",
+"kapitel": 1
+},
+{
+"id": 1779451417953,
+"German": "tschüs",
+"English": "bye",
+"pos": "interjection",
+"kapitel": 1
+},
+{
+"id": 1779451417975,
+"German": "verstehen",
+"English": "to understand",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451496729,
+"German": "der Vorname, -n",
+"English": "first name",
+"pos": "noun (masculine)",
+"kapitel": 1
+},
+{
+"id": 1779451417978,
+"German": "vorstellen",
+"English": "to introduce",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451455630,
+"German": "was",
+"English": "what",
+"pos": "question word",
+"kapitel": 1
+},
+{
+"id": 1779451455635,
+"German": "welche / welcher / welches",
+"English": "which",
+"pos": "question word (determiner)",
+"kapitel": 1
+},
+{
+"id": 1779451455631,
+"German": "wer",
+"English": "who",
+"pos": "question word",
+"kapitel": 1
+},
+{
+"id": 1779451455632,
+"German": "wie",
+"English": "how / what (for names)",
+"pos": "question word",
+"kapitel": 1
+},
+{
+"id": 1779451455633,
+"German": "wo",
+"English": "where",
+"pos": "question word",
+"kapitel": 1
+},
+{
+"id": 1779451455634,
+"German": "woher",
+"English": "from where",
+"pos": "question word",
+"kapitel": 1
+},
+{
+"id": 1779451417971,
+"German": "wohnen",
+"English": "to live (in a place)",
+"pos": "verb",
+"kapitel": 1
+},
+{
+"id": 1779451455643,
+"German": "das Wort, \"-er",
+"English": "word",
+"pos": "noun (neuter)",
+"kapitel": 1
+},
+{
+"id": 1779451455640,
+"German": "das Würstchen, -",
+"English": "small sausage",
+"pos": "noun (neuter)",
+"kapitel": 1
+},
+{
+"id": 1779451496741,
+"German": "zuerst",
+"English": "first / at first",
+"pos": "adverb",
+"kapitel": 1
+},
+{
+"id": 1779983734726,
+"German": "der Abend, -e",
+"English": "evening",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316048,
+"German": "aber",
+"English": "but; however",
+"pos": "conjunction",
+"kapitel": 2
+},
+{
+"id": 1779984316045,
+"German": "alt",
+"English": "old",
+"pos": "adjective",
+"kapitel": 2
+},
+{
+"id": 1779984126726,
+"German": "der Architekt, -en / die Architektin, -nen",
+"English": "architect (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126721,
+"German": "der Arzt, \"-e / die Ärztin, -nen",
+"English": "doctor (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316053,
+"German": "das Beispiel, -e",
+"English": "example",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126720,
+"German": "der Beruf, -e",
+"English": "job; profession; occupation",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316050,
+"German": "blau",
+"English": "blue",
+"pos": "adjective",
+"kapitel": 2
+},
+{
+"id": 1779983734715,
+"German": "das Buch, \"-er",
+"English": "book",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126708,
+"German": "das Café, -s",
+"English": "café; coffee shop",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316030,
+"German": "der Computer, -",
+"English": "computer",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126731,
+"German": "der Elektriker, - / die Elektrikerin, -nen",
+"English": "electrician (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126732,
+"German": "der Erzieher, - / die Erzieherin, -nen",
+"English": "childcare worker; educator (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734707,
+"German": "es geht (so)",
+"English": "it's okay; so-so / it works; it doesn't work",
+"pos": "phrase",
+"kapitel": 2
+},
+{
+"id": 1779984316042,
+"German": "es gibt",
+"English": "there is; there are",
+"pos": "phrase",
+"kapitel": 2
+},
+{
+"id": 1779984316041,
+"German": "fahren",
+"English": "to drive; to travel (by vehicle)",
+"pos": "verb",
+"kapitel": 2
+},
+{
+"id": 1779984316049,
+"German": "die Farbe, -n",
+"English": "colour; color",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734716,
+"German": "das Foto, -s",
+"English": "photo, photograph",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734700,
+"German": "fotografieren",
+"English": "to photograph, to take photos",
+"pos": "verb",
+"kapitel": 2
+},
+{
+"id": 1779984126719,
+"German": "die Frage, -n",
+"English": "question",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734701,
+"German": "der Freund, -e / die Freundin, -nen",
+"English": "friend (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126727,
+"German": "der Friseur, -e / die Friseurin, -nen",
+"English": "hairdresser (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734714,
+"German": "Fußball (kein Artikel)",
+"English": "football, soccer",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316031,
+"German": "das Geld",
+"English": "money",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734698,
+"German": "gern",
+"English": "gladly; to like (doing sth)",
+"pos": "adverb",
+"kapitel": 2
+},
+{
+"id": 1779984316032,
+"German": "das Glas, \"-er",
+"English": "glass (container or material)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316044,
+"German": "groß",
+"English": "big; large; tall",
+"pos": "adjective",
+"kapitel": 2
+},
+{
+"id": 1779984316051,
+"German": "grün",
+"English": "green",
+"pos": "adjective",
+"kapitel": 2
+},
+{
+"id": 1779984316040,
+"German": "haben",
+"English": "to have",
+"pos": "verb",
+"kapitel": 2
+},
+{
+"id": 1779984316022,
+"German": "der Handwerker, - / die Handwerkerin, -nen",
+"English": "tradesperson; craftsperson (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316047,
+"German": "hier",
+"English": "here",
+"pos": "adverb",
+"kapitel": 2
+},
+{
+"id": 1779983734712,
+"German": "das Hobby, -s",
+"English": "hobby",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126728,
+"German": "der Ingenieur, -e / die Ingenieurin, -nen",
+"English": "engineer (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734719,
+"German": "ja",
+"English": "yes",
+"pos": "particle",
+"kapitel": 2
+},
+{
+"id": 1779983734729,
+"German": "das Jahr, -e",
+"English": "year",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734702,
+"German": "joggen",
+"English": "to jog",
+"pos": "verb",
+"kapitel": 2
+},
+{
+"id": 1779984316023,
+"German": "der Journalist, -en / die Journalistin, -nen",
+"English": "journalist (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316024,
+"German": "der Jurist, -en / die Juristin, -nen",
+"English": "lawyer; jurist (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126722,
+"German": "der Kellner, - / die Kellnerin, -nen",
+"English": "waiter; waitress (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734708,
+"German": "das Kino, -s",
+"English": "cinema, movie theater",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316025,
+"German": "der Koch, \"-e / die Köchin, -nen",
+"English": "cook; chef (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734709,
+"German": "kochen",
+"English": "to cook",
+"pos": "verb",
+"kapitel": 2
+},
+{
+"id": 1779983734703,
+"German": "der Kollege, -n / die Kollegin, -nen",
+"English": "colleague (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316055,
+"German": "der Kommentar, -e",
+"English": "comment; commentary",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126714,
+"German": "das Krankenhaus, \"-er",
+"English": "hospital",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126723,
+"German": "der Krankenpfleger, - / die Krankenpflegerin, -nen",
+"English": "nurse (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126729,
+"German": "der Lehrer, - / die Lehrerin, -nen",
+"English": "teacher (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126699,
+"German": "leider",
+"English": "unfortunately; sadly",
+"pos": "adverb",
+"kapitel": 2
+},
+{
+"id": 1779983734699,
+"German": "die Leute (Pl.)",
+"English": "people",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734713,
+"German": "lieben",
+"English": "to love",
+"pos": "verb",
+"kapitel": 2
+},
+{
+"id": 1779983734717,
+"German": "lustig",
+"English": "funny, fun",
+"pos": "adjective",
+"kapitel": 2
+},
+{
+"id": 1779984316026,
+"German": "der Mechaniker, - / die Mechanikerin, -nen",
+"English": "mechanic (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316033,
+"German": "das Medikament, -e",
+"English": "medication; medicine",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734732,
+"German": "meistens",
+"English": "mostly, usually",
+"pos": "adverb",
+"kapitel": 2
+},
+{
+"id": 1779983734723,
+"German": "der Moment, -e",
+"English": "moment",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126701,
+"German": "der Montag, -e",
+"English": "Monday",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734721,
+"German": "morgen",
+"English": "tomorrow",
+"pos": "adverb",
+"kapitel": 2
+},
+{
+"id": 1779984126709,
+"German": "das Museum, Museen",
+"English": "museum",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734704,
+"German": "die Musik (Sg.)",
+"English": "music",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734727,
+"German": "der Nachmittag, -e",
+"English": "afternoon",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734730,
+"German": "nachts",
+"English": "at night",
+"pos": "adverb",
+"kapitel": 2
+},
+{
+"id": 1779983734720,
+"German": "nein",
+"English": "no",
+"pos": "particle",
+"kapitel": 2
+},
+{
+"id": 1779983734731,
+"German": "oft",
+"English": "often",
+"pos": "adverb",
+"kapitel": 2
+},
+{
+"id": 1779984316054,
+"German": "der Patient, -en / die Patientin, -nen",
+"English": "patient (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316027,
+"German": "der Polizist, -en / die Polizistin, -nen",
+"English": "police officer (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316034,
+"German": "die Rechnung, -en",
+"English": "bill; invoice; receipt",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734710,
+"German": "reisen",
+"English": "to travel",
+"pos": "verb",
+"kapitel": 2
+},
+{
+"id": 1779984126710,
+"German": "das Restaurant, -s",
+"English": "restaurant",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316052,
+"German": "rot",
+"English": "red",
+"pos": "adjective",
+"kapitel": 2
+},
+{
+"id": 1779984316035,
+"German": "der Schlüssel, -",
+"English": "key",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126711,
+"German": "das Schwimmbad, \"-er",
+"English": "swimming pool",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734711,
+"German": "schwimmen",
+"English": "to swim",
+"pos": "verb",
+"kapitel": 2
+},
+{
+"id": 1779983734705,
+"German": "singen",
+"English": "to sing",
+"pos": "verb",
+"kapitel": 2
+},
+{
+"id": 1779984316036,
+"German": "die Spritze, -n",
+"English": "injection; shot; syringe",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126712,
+"German": "das Stadion, Stadien",
+"English": "stadium",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316037,
+"German": "der Stift, -e",
+"English": "pen; pencil",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126716,
+"German": "die Straße, -n",
+"English": "street; road",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126724,
+"German": "der Student, -en / die Studentin, -nen",
+"English": "student (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316028,
+"German": "studieren",
+"English": "to study (at university)",
+"pos": "verb",
+"kapitel": 2
+},
+{
+"id": 1779983734728,
+"German": "die Stunde, -n",
+"English": "hour",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316038,
+"German": "die Tablette, -n",
+"English": "tablet; pill",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734724,
+"German": "der Tag, -e",
+"English": "day",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734706,
+"German": "tanzen",
+"English": "to dance",
+"pos": "verb",
+"kapitel": 2
+},
+{
+"id": 1779984316039,
+"German": "das Taxi, -s",
+"English": "taxi; cab",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126725,
+"German": "der Taxifahrer, - / die Taxifahrerin, -nen",
+"English": "taxi driver (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126717,
+"German": "der Termin, -e",
+"English": "appointment; date; deadline",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126713,
+"German": "das Theater, -",
+"English": "theatre; theater",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734718,
+"German": "toll",
+"English": "great, fantastic",
+"pos": "adjective",
+"kapitel": 2
+},
+{
+"id": 1779984126715,
+"German": "die Universität, -en",
+"English": "university",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126718,
+"German": "die Verabredung, -en",
+"English": "arrangement; date; plans",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984126730,
+"German": "der Verkäufer, - / die Verkäuferin, -nen",
+"English": "salesperson; shop assistant (m/f)",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779984316046,
+"German": "viel / viele",
+"English": "much; a lot (of) / many",
+"pos": "adjective",
+"kapitel": 2
+},
+{
+"id": 1779984126700,
+"German": "wann",
+"English": "when (question word)",
+"pos": "question word",
+"kapitel": 2
+},
+{
+"id": 1779984316043,
+"German": "warten",
+"English": "to wait",
+"pos": "verb",
+"kapitel": 2
+},
+{
+"id": 1779984126698,
+"German": "wirklich",
+"English": "really; truly; actually",
+"pos": "adverb",
+"kapitel": 2
+},
+{
+"id": 1779983734725,
+"German": "die Woche, -n",
+"English": "week",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1779983734722,
+"German": "das Wochenende, -n",
+"English": "weekend",
+"pos": "noun",
+"kapitel": 2
+},
+{
+"id": 1780138792728,
+"German": "also",
+"English": "so, therefore, well",
+"pos": "particle",
+"kapitel": 3
+},
+{
+"id": 1780138792611,
+"German": "der Arm, -e",
+"English": "arm",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792467,
+"German": "aufstehen",
+"English": "to stand up, get up",
+"pos": "verb",
+"kapitel": 3
+},
+{
+"id": 1780138791584,
+"German": "die Ausstellung, -en",
+"English": "exhibition",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791348,
+"German": "der Bahnhof, \"-e",
+"English": "train station",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792159,
+"German": "das Bild, -er",
+"English": "picture, image",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792276,
+"German": "breit",
+"English": "wide",
+"pos": "adjective",
+"kapitel": 3
+},
+{
+"id": 1780138791597,
+"German": "die Brücke, -n",
+"English": "bridge",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791727,
+"German": "der Bus, -se",
+"English": "bus",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792794,
+"German": "circa",
+"English": "approximately, about",
+"pos": "adverb",
+"kapitel": 3
+},
+{
+"id": 1780138792806,
+"German": "da",
+"English": "there",
+"pos": "adverb",
+"kapitel": 3
+},
+{
+"id": 1780138791980,
+"German": "der Dank (Sg.)",
+"English": "thanks",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792689,
+"German": "das Ding, -e",
+"English": "thing",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792390,
+"German": "einfach",
+"English": "easy, simple",
+"pos": "adjective",
+"kapitel": 3
+},
+{
+"id": 1780138792572,
+"German": "der Euro, -s",
+"English": "euro",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791810,
+"German": "die Fahrkarte, -n",
+"English": "ticket",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791743,
+"German": "das Fahrrad, \"-er",
+"English": "bicycle",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792545,
+"German": "finden",
+"English": "to find",
+"pos": "verb",
+"kapitel": 3
+},
+{
+"id": 1780138791797,
+"German": "das Flugzeug, -e",
+"English": "airplane",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791500,
+"German": "der Fluss, \"-e",
+"English": "river",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792209,
+"German": "der Gast, \"-e",
+"English": "guest",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792781,
+"German": "genau",
+"English": "exactly, precisely",
+"pos": "adverb",
+"kapitel": 3
+},
+{
+"id": 1780138791901,
+"German": "geradeaus",
+"English": "straight ahead",
+"pos": "adverb",
+"kapitel": 3
+},
+{
+"id": 1780138792637,
+"German": "das Glück (Sg.)",
+"English": "luck, happiness",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792585,
+"German": "die Gruppe, -n",
+"English": "group",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791514,
+"German": "der Hafen, \"-",
+"English": "harbour",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791671,
+"German": "das Haus, \"-er",
+"English": "house",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792741,
+"German": "heute",
+"English": "today",
+"pos": "adverb",
+"kapitel": 3
+},
+{
+"id": 1780138792289,
+"German": "hoch",
+"English": "high, tall",
+"pos": "adjective",
+"kapitel": 3
+},
+{
+"id": 1780138791643,
+"German": "das Hotel, -s",
+"English": "hotel",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792315,
+"German": "interessant",
+"English": "interesting",
+"pos": "adjective",
+"kapitel": 3
+},
+{
+"id": 1780138792754,
+"German": "jetzt",
+"English": "now",
+"pos": "adverb",
+"kapitel": 3
+},
+{
+"id": 1780138791375,
+"German": "die Kirche, -n",
+"English": "church",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791389,
+"German": "das Konzert, -e",
+"English": "concert",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792302,
+"German": "lang",
+"English": "long",
+"pos": "adjective",
+"kapitel": 3
+},
+{
+"id": 1780138791875,
+"German": "links",
+"English": "left",
+"pos": "adverb",
+"kapitel": 3
+},
+{
+"id": 1780138792702,
+"German": "die Lösung, -en",
+"English": "solution, answer",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792663,
+"German": "das Mal, -e",
+"English": "time (count, e.g. once, twice)",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791700,
+"German": "der Markt, \"-e",
+"English": "market",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791528,
+"German": "das Meer, -e",
+"English": "sea",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792263,
+"German": "der Mensch, -en",
+"English": "person, human being",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791431,
+"German": "der Meter, -",
+"English": "metre",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791444,
+"German": "die Mitte (Sg.)",
+"English": "middle",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791615,
+"German": "der Ort, -e",
+"English": "place, village",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791714,
+"German": "der Park, -s",
+"English": "park",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791657,
+"German": "der Plan, \"-e",
+"English": "plan",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791458,
+"German": "das Rathaus, \"-er",
+"English": "town hall",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791888,
+"German": "rechts",
+"English": "right",
+"pos": "adverb",
+"kapitel": 3
+},
+{
+"id": 1780138792327,
+"German": "richtig",
+"English": "true, correct, right",
+"pos": "adjective",
+"kapitel": 3
+},
+{
+"id": 1780138791770,
+"German": "die S-Bahn, -en",
+"English": "suburban train",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792598,
+"German": "der Satz, \"-e",
+"English": "sentence",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792235,
+"German": "der Schauspieler, - / die Schauspielerin, -nen",
+"English": "actor / actress",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791542,
+"German": "das Schiff, -e",
+"English": "ship",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792403,
+"German": "schnell",
+"English": "fast, quick",
+"pos": "adjective",
+"kapitel": 3
+},
+{
+"id": 1780138792767,
+"German": "schon",
+"English": "already",
+"pos": "adverb",
+"kapitel": 3
+},
+{
+"id": 1780138792340,
+"German": "schön",
+"English": "pretty, beautiful, nice",
+"pos": "adjective",
+"kapitel": 3
+},
+{
+"id": 1780138791629,
+"German": "der See, -n",
+"English": "lake",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792441,
+"German": "sehen",
+"English": "to see",
+"pos": "verb",
+"kapitel": 3
+},
+{
+"id": 1780138792818,
+"German": "so",
+"English": "so, like this",
+"pos": "adverb",
+"kapitel": 3
+},
+{
+"id": 1780138791472,
+"German": "der Star, -s",
+"English": "star (celebrity)",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792676,
+"German": "der Start, -s",
+"English": "start, starting line",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792559,
+"German": "stellen",
+"English": "to put, to ask (a question)",
+"pos": "verb",
+"kapitel": 3
+},
+{
+"id": 1780138791784,
+"German": "die Straßenbahn, -en",
+"English": "tram",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792650,
+"German": "der Test, -s",
+"English": "test",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792624,
+"German": "der Tisch, -e",
+"English": "table",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791486,
+"German": "der Turm, \"-e",
+"English": "tower",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791756,
+"German": "die U-Bahn, -en",
+"English": "subway, underground",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791849,
+"German": "der Weg, -e",
+"English": "way, path",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791862,
+"German": "die Wegbeschreibung, -en",
+"English": "directions",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792134,
+"German": "die Welt, -en",
+"English": "world",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138792454,
+"German": "zeichnen",
+"English": "to draw",
+"pos": "verb",
+"kapitel": 3
+},
+{
+"id": 1780138792519,
+"German": "zeigen",
+"English": "to show, to point",
+"pos": "verb",
+"kapitel": 3
+},
+{
+"id": 1780138791928,
+"German": "das Ziel, -e",
+"English": "goal, destination",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780138791914,
+"German": "zu Fuß",
+"English": "on foot",
+"pos": "expression",
+"kapitel": 3
+},
+{
+"id": 1780138791570,
+"German": "der Zug, \"-e",
+"English": "train",
+"pos": "noun",
+"kapitel": 3
+},
+{
+"id": 1780140439614,
+"German": "abends",
+"English": "in the evening",
+"pos": "adverb",
+"kapitel": 4
+},
+{
+"id": 1780140439628,
+"German": "allein",
+"English": "alone",
+"pos": "adjective / adverb",
+"kapitel": 4
+},
+{
+"id": 1780140438777,
+"German": "alles",
+"English": "everything",
+"pos": "pronoun",
+"kapitel": 4
+},
+{
+"id": 1780140440048,
+"German": "als",
+"English": "as, when (in the past)",
+"pos": "preposition / conjunction",
+"kapitel": 4
+},
+{
+"id": 1780140438599,
+"German": "der Apfel, \"-",
+"English": "apple",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439642,
+"German": "die Arbeit, -en",
+"English": "work",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140437909,
+"German": "die Banane, -n",
+"English": "banana",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140440087,
+"German": "beantworten",
+"English": "to answer",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140439349,
+"German": "der Becher, -",
+"English": "cup, beaker (tub)",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438926,
+"German": "die Birne, -n",
+"English": "pear",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438790,
+"German": "brauchen",
+"English": "to need",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140438404,
+"German": "das Brot, -e",
+"English": "bread",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140437944,
+"German": "die Butter (Sg.)",
+"English": "butter",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438282,
+"German": "die Bäckerei, -en",
+"English": "bakery",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439077,
+"German": "der Cent, -s",
+"English": "cent",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140440112,
+"German": "der Chef, -s / die Chefin, -nen",
+"English": "boss",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439090,
+"German": "dort",
+"English": "there",
+"pos": "adverb",
+"kapitel": 4
+},
+{
+"id": 1780140439363,
+"German": "die Dose, -n",
+"English": "can, jar, tin",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140437972,
+"German": "das Ei, -er",
+"English": "egg",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438912,
+"German": "der Einkauf, \"-e",
+"English": "shopping, purchase",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438310,
+"German": "einkaufen",
+"English": "to shop, to do shopping",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140438804,
+"German": "der Einkaufszettel, -",
+"English": "grocery list, shopping list",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438654,
+"German": "die Einladung, -en",
+"English": "invitation",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439952,
+"German": "erzählen",
+"English": "to tell, to narrate",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140438668,
+"German": "das Essen, -",
+"English": "meal, food",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439035,
+"German": "essen",
+"English": "to eat",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140439147,
+"German": "etwas",
+"English": "something, anything; a little",
+"pos": "pronoun",
+"kapitel": 4
+},
+{
+"id": 1780140438681,
+"German": "fertig",
+"English": "ready, finished",
+"pos": "adjective",
+"kapitel": 4
+},
+{
+"id": 1780140438939,
+"German": "der Fisch, -e",
+"English": "fish",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438000,
+"German": "das Fleisch (Sg.)",
+"English": "meat",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439572,
+"German": "die Frau, -en",
+"English": "woman, Mrs.",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140440163,
+"German": "frisch",
+"English": "fresh",
+"pos": "adjective",
+"kapitel": 4
+},
+{
+"id": 1780140438014,
+"German": "das Frühstück, -e",
+"English": "breakfast",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439691,
+"German": "frühstücken",
+"English": "to have breakfast",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140440429,
+"German": "führen",
+"English": "to lead, to have (a conversation)",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140438028,
+"German": "das Gemüse, -",
+"English": "vegetable(s)",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438612,
+"German": "das Geschäft, -e",
+"English": "shop, store",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439705,
+"German": "gesund",
+"English": "healthy",
+"pos": "adjective",
+"kapitel": 4
+},
+{
+"id": 1780140438818,
+"German": "das Getränk, -e",
+"English": "drink, beverage",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438695,
+"German": "gleich",
+"English": "nearly, soon, right away",
+"pos": "adverb",
+"kapitel": 4
+},
+{
+"id": 1780140439161,
+"German": "das Gramm, -",
+"English": "gram",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438709,
+"German": "grillen",
+"English": "to barbecue, to grill",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140439719,
+"German": "halb",
+"English": "half (past)",
+"pos": "adjective / adverb",
+"kapitel": 4
+},
+{
+"id": 1780140440189,
+"German": "helfen",
+"English": "to help",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140438954,
+"German": "das Hähnchen, -",
+"English": "chicken (food)",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438436,
+"German": "der Kaffee, -s",
+"English": "coffee",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438070,
+"German": "die Kartoffel, -n",
+"English": "potato",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438626,
+"German": "kaufen",
+"English": "to buy",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140439391,
+"German": "das Kilo, -s (= kg)",
+"English": "kilo",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439405,
+"German": "das Kilogramm, - (= kg)",
+"English": "kilogram",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140440201,
+"German": "klein",
+"English": "small",
+"pos": "adjective",
+"kapitel": 4
+},
+{
+"id": 1780140439192,
+"German": "kosten",
+"English": "to cost",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140438475,
+"German": "der Kuchen, -",
+"English": "cake",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438084,
+"German": "der Käse (Sg.)",
+"English": "cheese",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438098,
+"German": "das Lebensmittel, -",
+"English": "groceries, food item",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439488,
+"German": "lecker",
+"English": "tasty, delicious",
+"pos": "adjective",
+"kapitel": 4
+},
+{
+"id": 1780140439418,
+"German": "der Liter, -",
+"English": "litre",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439515,
+"German": "die Mahlzeit, -en",
+"English": "meal; enjoy your meal!",
+"pos": "noun / expression",
+"kapitel": 4
+},
+{
+"id": 1780140439747,
+"German": "manchmal",
+"English": "sometimes",
+"pos": "adverb",
+"kapitel": 4
+},
+{
+"id": 1780140439586,
+"German": "der Mann, \"-er",
+"English": "man, husband",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439433,
+"German": "das Maß, -e",
+"English": "measure, measurement",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438857,
+"German": "mehr",
+"English": "more, anymore",
+"pos": "adverb",
+"kapitel": 4
+},
+{
+"id": 1780140438125,
+"German": "die Milch (Sg.)",
+"English": "milk",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439760,
+"German": "der Mittag, -e",
+"English": "noon, midday",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438139,
+"German": "das Mittagessen, -",
+"English": "lunch",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439774,
+"German": "mittags",
+"English": "at noon, at lunchtime",
+"pos": "adverb",
+"kapitel": 4
+},
+{
+"id": 1780140439801,
+"German": "morgens",
+"English": "in the morning",
+"pos": "adverb",
+"kapitel": 4
+},
+{
+"id": 1780140439213,
+"German": "möchten",
+"English": "would like (to)",
+"pos": "verb (modal)",
+"kapitel": 4
+},
+{
+"id": 1780140439788,
+"German": "mögen",
+"English": "to like",
+"pos": "verb (modal)",
+"kapitel": 4
+},
+{
+"id": 1780140439815,
+"German": "nachmittags",
+"English": "in the afternoon",
+"pos": "adverb",
+"kapitel": 4
+},
+{
+"id": 1780140438722,
+"German": "die Nachricht, -en",
+"English": "message, news",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140440240,
+"German": "natürlich",
+"English": "of course, naturally",
+"pos": "adverb",
+"kapitel": 4
+},
+{
+"id": 1780140439227,
+"German": "nehmen",
+"English": "to take",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140440253,
+"German": "nett",
+"English": "nice, kind",
+"pos": "adjective",
+"kapitel": 4
+},
+{
+"id": 1780140439829,
+"German": "nichts",
+"English": "nothing",
+"pos": "pronoun",
+"kapitel": 4
+},
+{
+"id": 1780140439842,
+"German": "nur",
+"English": "only, just",
+"pos": "adverb",
+"kapitel": 4
+},
+{
+"id": 1780140439856,
+"German": "das Obst (Sg.)",
+"English": "fruit",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439980,
+"German": "das Paar, -e",
+"English": "pair, couple",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439446,
+"German": "die Packung, -en",
+"English": "packet, pack",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439870,
+"German": "die Pizza, -s / Pizzen",
+"English": "pizza",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438871,
+"German": "planen",
+"English": "to plan",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140439241,
+"German": "der Preis, -e",
+"English": "price",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140440279,
+"German": "probieren",
+"English": "to try, to taste",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140438995,
+"German": "der Reis (Sg.)",
+"English": "rice",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439062,
+"German": "der Saft, \"-e",
+"English": "juice",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438502,
+"German": "der Salat, -e",
+"English": "salad, lettuce",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438206,
+"German": "das Salz, -e",
+"English": "salt",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439501,
+"German": "satt",
+"English": "full (after eating)",
+"pos": "adjective",
+"kapitel": 4
+},
+{
+"id": 1780140438515,
+"German": "der Schinken, -",
+"English": "ham",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439884,
+"German": "schlafen",
+"English": "to sleep",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140439008,
+"German": "schmecken",
+"English": "to taste",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140440304,
+"German": "schneiden",
+"English": "to cut",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140438529,
+"German": "die Schokolade, -n",
+"English": "chocolate",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439255,
+"German": "sonst",
+"English": "otherwise, else",
+"pos": "adverb",
+"kapitel": 4
+},
+{
+"id": 1780140440317,
+"German": "der Spaß (Sg.)",
+"English": "fun",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140440329,
+"German": "stressig",
+"English": "stressful",
+"pos": "adjective",
+"kapitel": 4
+},
+{
+"id": 1780140439268,
+"German": "das Stück, -e / -",
+"English": "piece",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438346,
+"German": "der Supermarkt, \"-e",
+"English": "supermarket",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438543,
+"German": "die Suppe, -n",
+"English": "soup",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439022,
+"German": "süß",
+"English": "sweet",
+"pos": "adjective",
+"kapitel": 4
+},
+{
+"id": 1780140440342,
+"German": "das Team, -s",
+"English": "team",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438220,
+"German": "der Tee, -s",
+"English": "tea",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438898,
+"German": "teuer",
+"English": "expensive",
+"pos": "adjective",
+"kapitel": 4
+},
+{
+"id": 1780140439994,
+"German": "das Thema, Themen",
+"English": "topic, theme",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438557,
+"German": "die Tomate, -n",
+"English": "tomato",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439600,
+"German": "trinken",
+"English": "to drink",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140439282,
+"German": "die Tüte, -n",
+"English": "bag",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140440354,
+"German": "die Uhr, -en",
+"English": "o'clock, clock",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438750,
+"German": "vielleicht",
+"English": "maybe, perhaps",
+"pos": "adverb",
+"kapitel": 4
+},
+{
+"id": 1780140440441,
+"German": "die Vorliebe, -n",
+"English": "preference, liking",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439966,
+"German": "der Vormittag, -e",
+"English": "morning (before noon)",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439911,
+"German": "vormittags",
+"English": "in the morning (before noon)",
+"pos": "adverb",
+"kapitel": 4
+},
+{
+"id": 1780140440367,
+"German": "waschen",
+"English": "to wash",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140438247,
+"German": "das Wasser, -",
+"English": "water",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140439295,
+"German": "wechseln",
+"English": "to change",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140439938,
+"German": "wenig",
+"English": "little, a bit, few",
+"pos": "adjective / adverb",
+"kapitel": 4
+},
+{
+"id": 1780140440379,
+"German": "wichtig",
+"English": "important",
+"pos": "adjective",
+"kapitel": 4
+},
+{
+"id": 1780140439308,
+"German": "wie viel, wie viele",
+"English": "how much, how many",
+"pos": "expression",
+"kapitel": 4
+},
+{
+"id": 1780140438571,
+"German": "die Wurst, \"-e",
+"English": "sausage",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438763,
+"German": "die Zeit, -en",
+"English": "time",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140440392,
+"German": "zubereiten",
+"English": "to prepare (food)",
+"pos": "verb",
+"kapitel": 4
+},
+{
+"id": 1780140438585,
+"German": "der Zucker (Sg.)",
+"English": "sugar",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140440404,
+"German": "zurück",
+"English": "back",
+"pos": "adverb",
+"kapitel": 4
+},
+{
+"id": 1780140439049,
+"German": "zusammen",
+"English": "together",
+"pos": "adverb",
+"kapitel": 4
+},
+{
+"id": 1780140440417,
+"German": "die Zwiebel, -n",
+"English": "onion",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1780140438166,
+"German": "das Öl, -e",
+"English": "oil",
+"pos": "noun",
+"kapitel": 4
+},
+{
+"id": 1781111236736,
+"German": "ab (+ Dat.)",
+"English": "from (a time onward)",
+"pos": "preposition",
+"kapitel": 5
+},
+{
+"id": 1781111236700,
+"German": "die Aussage, -n",
+"English": "statement",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236299,
+"German": "das Baby, -s",
+"English": "baby",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236343,
+"German": "der Ball, \"-e",
+"English": "ball",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236851,
+"German": "die Bar, -s",
+"English": "bar",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236180,
+"German": "beschreiben",
+"English": "to describe",
+"pos": "verb",
+"kapitel": 5
+},
+{
+"id": 1781111235777,
+"German": "besuchen",
+"English": "to visit",
+"pos": "verb",
+"kapitel": 5
+},
+{
+"id": 1781111235797,
+"German": "die Bibliothek, -en",
+"English": "library",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236078,
+"German": "bleiben",
+"English": "to stay",
+"pos": "verb",
+"kapitel": 5
+},
+{
+"id": 1781111236188,
+"German": "der Bruder, \"-",
+"English": "brother",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111235906,
+"German": "das Büro, -s",
+"English": "office",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236282,
+"German": "der/die Verwandte, -n",
+"English": "relative",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111235805,
+"German": "duschen",
+"English": "to shower",
+"pos": "verb",
+"kapitel": 5
+},
+{
+"id": 1781111236412,
+"German": "der Eintrag, \"-e",
+"English": "entry",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236087,
+"German": "die Eltern (Pl.)",
+"English": "parents",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111235974,
+"German": "der Englisch-Test, -s",
+"English": "English test",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236420,
+"German": "euer, eure",
+"English": "your (pl.)",
+"pos": "pronoun (possessive)",
+"kapitel": 5
+},
+{
+"id": 1781111236095,
+"German": "falsch",
+"English": "wrong",
+"pos": "adjective",
+"kapitel": 5
+},
+{
+"id": 1781111235818,
+"German": "die Familie, -n",
+"English": "family",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111235982,
+"German": "der Geburtstag, -e",
+"English": "birthday",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111235992,
+"German": "die Geige, -n",
+"English": "violin",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236240,
+"German": "die Geschwister (Pl.)",
+"English": "siblings",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236249,
+"German": "die Großeltern (Pl.)",
+"English": "grandparents",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236257,
+"German": "die Großmutter, \"-",
+"English": "grandmother",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236265,
+"German": "der Großvater, \"-",
+"English": "grandfather",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236534,
+"German": "der Gruß, \"-e",
+"English": "greeting",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236543,
+"German": "die Hausaufgabe, -n",
+"English": "homework",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236359,
+"German": "die Homepage, -s",
+"English": "homepage",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236368,
+"German": "der Hund, -e",
+"English": "dog",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236649,
+"German": "die Idee, -n",
+"English": "idea",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236308,
+"German": "der Junge, -n",
+"English": "boy",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236490,
+"German": "die Karte, -n",
+"English": "card",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236103,
+"German": "das Kind, -er",
+"English": "child",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236112,
+"German": "krank",
+"English": "sick, ill",
+"pos": "adjective",
+"kapitel": 5
+},
+{
+"id": 1781111236762,
+"German": "der Kunde, -n / die Kundin, -nen",
+"English": "customer",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236552,
+"German": "können",
+"English": "to be able to, can",
+"pos": "verb",
+"kapitel": 5
+},
+{
+"id": 1781111236197,
+"German": "ledig",
+"English": "single (unmarried)",
+"pos": "adjective",
+"kapitel": 5
+},
+{
+"id": 1781111236666,
+"German": "leidtun",
+"English": "to be sorry",
+"pos": "verb",
+"kapitel": 5
+},
+{
+"id": 1781111236567,
+"German": "lieb",
+"English": "kind, dear",
+"pos": "adjective",
+"kapitel": 5
+},
+{
+"id": 1781111236464,
+"German": "die Maus, \"-e",
+"English": "mouse",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236877,
+"German": "die Minute, -n",
+"English": "minute",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236026,
+"German": "die Mutter, \"-",
+"English": "mother",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236316,
+"German": "das Mädchen, -",
+"English": "girl",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236590,
+"German": "müssen",
+"English": "to have to, must",
+"pos": "verb",
+"kapitel": 5
+},
+{
+"id": 1781111236598,
+"German": "nächste, nächster",
+"English": "next",
+"pos": "adjective",
+"kapitel": 5
+},
+{
+"id": 1781111235837,
+"German": "die Oma, -s",
+"English": "grandma",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236034,
+"German": "der Onkel, -",
+"English": "uncle",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236274,
+"German": "der Opa, -s",
+"English": "grandpa",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236641,
+"German": "die Party, -s",
+"English": "party",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236498,
+"German": "plus",
+"English": "plus",
+"pos": "conjunction",
+"kapitel": 5
+},
+{
+"id": 1781111236719,
+"German": "die Praxis, Praxen",
+"English": "(doctor's) surgery, practice",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236607,
+"German": "das Problem, -e",
+"English": "problem",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236954,
+"German": "pünktlich",
+"English": "on time, punctual",
+"pos": "adjective",
+"kapitel": 5
+},
+{
+"id": 1781111236325,
+"German": "die Regel, -n",
+"English": "rule",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236674,
+"German": "schade",
+"English": "a pity, a shame",
+"pos": "adjective",
+"kapitel": 5
+},
+{
+"id": 1781111236206,
+"German": "die Schwester, -n",
+"English": "sister",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236920,
+"German": "die Sekunde, -n",
+"English": "second",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236894,
+"German": "sitzen",
+"English": "to sit",
+"pos": "verb",
+"kapitel": 5
+},
+{
+"id": 1781111236130,
+"German": "der Sohn, \"-e",
+"English": "son",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236043,
+"German": "das Spiel, -e",
+"English": "game",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236385,
+"German": "der Sport (Sg.)",
+"English": "sport",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236683,
+"German": "der Sprachkurs, -e",
+"English": "language class",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111235957,
+"German": "spät",
+"English": "late",
+"pos": "adjective",
+"kapitel": 5
+},
+{
+"id": 1781111236624,
+"German": "der Stress (Sg.)",
+"English": "stress",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111237007,
+"German": "die Tageszeit, -en",
+"English": "time of day",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236214,
+"German": "der Techniker, - / die Technikerin, -nen",
+"English": "technician",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236138,
+"German": "telefonieren",
+"English": "to telephone",
+"pos": "verb",
+"kapitel": 5
+},
+{
+"id": 1781111236146,
+"German": "die Tochter, \"-",
+"English": "daughter",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236481,
+"German": "die Tour, -en",
+"English": "tour",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236052,
+"German": "das Training, -s",
+"English": "practice, training",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111235845,
+"German": "treffen",
+"English": "to meet",
+"pos": "verb",
+"kapitel": 5
+},
+{
+"id": 1781111236728,
+"German": "tun",
+"English": "to do",
+"pos": "verb",
+"kapitel": 5
+},
+{
+"id": 1781111236962,
+"German": "um (+ Akk.)",
+"English": "for (in 'ask for')",
+"pos": "preposition",
+"kapitel": 5
+},
+{
+"id": 1781111236394,
+"German": "unser, unsere",
+"English": "our",
+"pos": "pronoun (possessive)",
+"kapitel": 5
+},
+{
+"id": 1781111236163,
+"German": "der Vater, \"-",
+"English": "father",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236822,
+"German": "vereinbaren",
+"English": "to arrange, agree on",
+"pos": "verb",
+"kapitel": 5
+},
+{
+"id": 1781111236223,
+"German": "verheiratet",
+"English": "married",
+"pos": "adjective",
+"kapitel": 5
+},
+{
+"id": 1781111236692,
+"German": "verschieden",
+"English": "different",
+"pos": "adjective",
+"kapitel": 5
+},
+{
+"id": 1781111236928,
+"German": "die Verspätung, -en",
+"English": "delay",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111235966,
+"German": "das Viertel, -",
+"English": "quarter",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236831,
+"German": "vorbereiten",
+"English": "to prepare",
+"pos": "verb",
+"kapitel": 5
+},
+{
+"id": 1781111236839,
+"German": "vorher",
+"English": "before, beforehand",
+"pos": "adverb",
+"kapitel": 5
+},
+{
+"id": 1781111236403,
+"German": "willkommen",
+"English": "welcome",
+"pos": "adjective",
+"kapitel": 5
+},
+{
+"id": 1781111236632,
+"German": "wollen",
+"English": "to want (to)",
+"pos": "verb",
+"kapitel": 5
+},
+{
+"id": 1781111235879,
+"German": "die Zeitung, -en",
+"English": "newspaper",
+"pos": "noun",
+"kapitel": 5
+},
+{
+"id": 1781111236525,
+"German": "ziehen",
+"English": "to draw (a card)",
+"pos": "verb",
+"kapitel": 5
+},
+{
+"id": 1781111236903,
+"German": "zu (+ adj.)",
+"English": "too",
+"pos": "adverb",
+"kapitel": 5
+},
+{
+"id": 1782015807602,
+"German": "abholen",
+"English": "to pick up",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807609,
+"German": "Achtung (Sg.)",
+"English": "careful, attention",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015808011,
+"German": "die Aktivität, -en",
+"English": "activity",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807863,
+"German": "an (+ Dat./Akk.)",
+"English": "at, on (a vertical surface)",
+"pos": "preposition",
+"kapitel": 6
+},
+{
+"id": 1782015807617,
+"German": "anfangen",
+"English": "to start, to begin",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807924,
+"German": "die Anmeldung, -en",
+"English": "registration, application",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807625,
+"German": "anrufen",
+"English": "to call (on the phone)",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807704,
+"German": "aufhören",
+"English": "to stop",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807931,
+"German": "aufpassen",
+"English": "to pay attention, to watch out",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807633,
+"German": "der Ausflug, \"-e",
+"English": "excursion, trip",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807870,
+"German": "die Bank, \"-e",
+"English": "bench",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807939,
+"German": "beginnen",
+"English": "to begin",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807586,
+"German": "besonders",
+"English": "special, especially",
+"pos": "adverb",
+"kapitel": 6
+},
+{
+"id": 1782015807720,
+"German": "bestellen",
+"English": "to order",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807839,
+"German": "der Besuch, -e",
+"English": "visit",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807806,
+"German": "bezahlen",
+"English": "to pay",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807593,
+"German": "das Datum, Daten",
+"English": "date",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807728,
+"German": "dich",
+"English": "you (accusative)",
+"pos": "pronoun",
+"kapitel": 6
+},
+{
+"id": 1782015807878,
+"German": "draußen",
+"English": "outside",
+"pos": "adverb",
+"kapitel": 6
+},
+{
+"id": 1782015807552,
+"German": "einladen",
+"English": "to invite",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807947,
+"German": "der Eintritt, -e",
+"English": "entrance, admission",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807790,
+"German": "das Eis (Sg.)",
+"English": "ice cream, ice",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807955,
+"German": "enden",
+"English": "to end",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807963,
+"German": "fehlen",
+"English": "to miss, to be missing",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807504,
+"German": "feiern",
+"English": "to celebrate",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807970,
+"German": "früh",
+"English": "early",
+"pos": "adjective",
+"kapitel": 6
+},
+{
+"id": 1782015807821,
+"German": "geben",
+"English": "to give",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807641,
+"German": "das Geschenk, -e",
+"English": "present, gift",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807525,
+"German": "glauben",
+"English": "to believe",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807712,
+"German": "herzlich",
+"English": "warm, cordial",
+"pos": "adjective",
+"kapitel": 6
+},
+{
+"id": 1782015807648,
+"German": "hoffentlich",
+"English": "hopefully",
+"pos": "adverb",
+"kapitel": 6
+},
+{
+"id": 1782015807847,
+"German": "kalt",
+"English": "cold",
+"pos": "adjective",
+"kapitel": 6
+},
+{
+"id": 1782015807562,
+"German": "klar",
+"English": "of course, clear",
+"pos": "adverb",
+"kapitel": 6
+},
+{
+"id": 1782015807978,
+"German": "laufen",
+"English": "to run, to walk",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015808018,
+"German": "die Lust (Sg.)",
+"English": "desire, to feel like",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807657,
+"German": "mitbringen",
+"English": "to bring (along)",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807665,
+"German": "mitkommen",
+"English": "to come along",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807673,
+"German": "mitmachen",
+"English": "to join in, to participate",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807986,
+"German": "die Nacht, \"-e",
+"English": "night",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807994,
+"German": "die Natur (Sg.)",
+"English": "nature",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015808034,
+"German": "die Ordinalzahl, -en",
+"English": "ordinal number",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807775,
+"German": "passieren",
+"English": "to happen",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015808001,
+"German": "das Programm, -e",
+"English": "program",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807681,
+"German": "der Regen, -",
+"English": "rain",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807689,
+"German": "schicken",
+"English": "to send",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807885,
+"German": "selbst",
+"English": "oneself, myself",
+"pos": "adverb",
+"kapitel": 6
+},
+{
+"id": 1782015807533,
+"German": "der Ski, -",
+"English": "ski",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807798,
+"German": "die Speisekarte, -n",
+"English": "menu",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807767,
+"German": "der Teil, -e",
+"English": "part",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807893,
+"German": "typisch",
+"English": "typical",
+"pos": "adjective",
+"kapitel": 6
+},
+{
+"id": 1782015807782,
+"German": "verboten",
+"English": "forbidden",
+"pos": "adjective",
+"kapitel": 6
+},
+{
+"id": 1782015807908,
+"German": "voll",
+"English": "full",
+"pos": "adjective",
+"kapitel": 6
+},
+{
+"id": 1782015807541,
+"German": "wandern",
+"English": "to hike",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807855,
+"German": "warm",
+"English": "warm",
+"pos": "adjective",
+"kapitel": 6
+},
+{
+"id": 1782015808026,
+"German": "warum",
+"English": "why",
+"pos": "adverb",
+"kapitel": 6
+},
+{
+"id": 1782015807578,
+"German": "werden",
+"English": "to become, to turn",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807915,
+"German": "das Wetter, -",
+"English": "weather",
+"pos": "noun",
+"kapitel": 6
+},
+{
+"id": 1782015807828,
+"German": "wieder",
+"English": "again",
+"pos": "adverb",
+"kapitel": 6
+},
+{
+"id": 1782015807697,
+"German": "wissen",
+"English": "to know (a fact)",
+"pos": "verb",
+"kapitel": 6
+},
+{
+"id": 1782015807900,
+"German": "überall",
+"English": "everywhere",
+"pos": "adverb",
+"kapitel": 6
+},
+{
+"id": 1782799095058,
+"German": "der Absender, -",
+"English": "sender",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094929,
+"German": "aktuell",
+"English": "current, up-to-date",
+"pos": "adjective",
+"kapitel": 7
+},
+{
+"id": 1782799095151,
+"German": "an (+ Akk.)",
+"English": "to (the addressee of a letter)",
+"pos": "preposition",
+"kapitel": 7
+},
+{
+"id": 1782799094420,
+"German": "anders",
+"English": "different(ly)",
+"pos": "adverb",
+"kapitel": 7
+},
+{
+"id": 1782799094802,
+"German": "anmachen, er macht an, hat angemacht",
+"English": "to turn on, to switch on",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799095211,
+"German": "der Aufzug, \"-e",
+"English": "lift, elevator",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094809,
+"German": "ausmachen, er macht aus, hat ausgemacht",
+"English": "to turn off, to switch off",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799094635,
+"German": "der Automat, -en",
+"English": "vending machine, automatic machine",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094694,
+"German": "die Bank, -en",
+"English": "bank (money / financial)",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094642,
+"German": "bar",
+"English": "in cash",
+"pos": "adverb",
+"kapitel": 7
+},
+{
+"id": 1782799094427,
+"German": "bedeuten",
+"English": "to mean",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799095219,
+"German": "beliebt",
+"English": "popular",
+"pos": "adjective",
+"kapitel": 7
+},
+{
+"id": 1782799094435,
+"German": "der Blog, -s",
+"English": "blog",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094945,
+"German": "der Brief, -e",
+"English": "letter",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094770,
+"German": "der Bäcker, -",
+"English": "baker; bakery",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799095113,
+"German": "die Dame, -n",
+"English": "lady, madam",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094818,
+"German": "die Datei, -en",
+"English": "file (computer)",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094710,
+"German": "dauern",
+"English": "to last, to take (time)",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799095164,
+"German": "denken, er denkt, hat gedacht",
+"English": "to think",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799094961,
+"German": "der/die Erwachsene, -n",
+"English": "adult",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094953,
+"German": "diskutieren",
+"English": "to discuss",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799094373,
+"German": "doch",
+"English": "here: yes (I do!) / on the contrary",
+"pos": "adverb",
+"kapitel": 7
+},
+{
+"id": 1782799094826,
+"German": "drucken",
+"English": "to print",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799094834,
+"German": "der Drucker, -",
+"English": "printer",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799095339,
+"German": "eigentlich",
+"English": "actually, really",
+"pos": "adverb",
+"kapitel": 7
+},
+{
+"id": 1782799095074,
+"German": "der Empfänger, - / die Empfängerin, -nen",
+"English": "recipient (m/f)",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094450,
+"German": "endlich",
+"English": "finally, at last",
+"pos": "adverb",
+"kapitel": 7
+},
+{
+"id": 1782799094457,
+"German": "erklären",
+"English": "to explain",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799094466,
+"German": "der Fehler, -",
+"English": "mistake, error",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799095120,
+"German": "freundlich",
+"English": "friendly; here: sincerely",
+"pos": "adjective",
+"kapitel": 7
+},
+{
+"id": 1782799095130,
+"German": "geehrt",
+"English": "honoured (in salutations)",
+"pos": "adjective",
+"kapitel": 7
+},
+{
+"id": 1782799094649,
+"German": "genug",
+"English": "enough",
+"pos": "adverb",
+"kapitel": 7
+},
+{
+"id": 1782799095273,
+"German": "gestern",
+"English": "yesterday",
+"pos": "adverb",
+"kapitel": 7
+},
+{
+"id": 1782799095347,
+"German": "heiß",
+"English": "hot",
+"pos": "adjective",
+"kapitel": 7
+},
+{
+"id": 1782799094657,
+"German": "holen",
+"English": "to get, to fetch",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799095281,
+"German": "interessieren",
+"English": "to interest",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799094976,
+"German": "kennenlernen, er lernt kennen, hat kennengelernt",
+"English": "to get to know, to meet",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799095042,
+"German": "der Kontakt, -e",
+"English": "contact",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094664,
+"German": "das Konto, Konten",
+"English": "(bank) account",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799095172,
+"German": "die Krankheit, -en",
+"English": "illness, disease",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094679,
+"German": "die Kreditkarte, -n",
+"English": "credit card",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799095289,
+"German": "langweilig",
+"English": "boring",
+"pos": "adjective",
+"kapitel": 7
+},
+{
+"id": 1782799094474,
+"German": "das Leben, -",
+"English": "life",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094858,
+"German": "leer",
+"English": "empty",
+"pos": "adjective",
+"kapitel": 7
+},
+{
+"id": 1782799094482,
+"German": "leicht",
+"English": "easy; light",
+"pos": "adjective",
+"kapitel": 7
+},
+{
+"id": 1782799094489,
+"German": "das Lied, -er",
+"English": "song",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799095235,
+"German": "die meisten",
+"English": "most (people / things)",
+"pos": "pronoun",
+"kapitel": 7
+},
+{
+"id": 1782799094551,
+"German": "der Mitarbeiter, -",
+"English": "colleague, co-worker (m)",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094330,
+"German": "mitnehmen, er nimmt mit, hat mitgenommen",
+"English": "to take along",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799094404,
+"German": "der Nachbar, -n / die Nachbarin, -nen",
+"English": "neighbour (m/f)",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799095355,
+"German": "oder",
+"English": "or; here: right?",
+"pos": "conjunction",
+"kapitel": 7
+},
+{
+"id": 1782799094338,
+"German": "das Paket, -e",
+"English": "package, parcel",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094904,
+"German": "das Passwort, \"-er",
+"English": "password",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094497,
+"German": "die Pause, -n",
+"English": "break, pause",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094724,
+"German": "die Post (Sg.)",
+"English": "post office; mail",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094505,
+"German": "das Praktikum, Praktika",
+"English": "internship",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799095305,
+"German": "reden",
+"English": "to talk, to speak",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799095365,
+"German": "regnen",
+"English": "to rain",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799095196,
+"German": "die Religion, -en",
+"English": "religion",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799095007,
+"German": "samstags",
+"English": "on Saturdays",
+"pos": "adverb",
+"kapitel": 7
+},
+{
+"id": 1782799095382,
+"German": "schrecklich",
+"English": "terrible, awful",
+"pos": "adjective",
+"kapitel": 7
+},
+{
+"id": 1782799095316,
+"German": "schwer",
+"English": "difficult; heavy",
+"pos": "adjective",
+"kapitel": 7
+},
+{
+"id": 1782799094912,
+"German": "speichern",
+"English": "to save (a file)",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799094388,
+"German": "später",
+"English": "later",
+"pos": "adverb",
+"kapitel": 7
+},
+{
+"id": 1782799095089,
+"German": "die Unterschrift, -en",
+"English": "signature",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094574,
+"German": "der Urlaub, -e",
+"English": "holiday, vacation",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094627,
+"German": "wohin",
+"English": "where to",
+"pos": "adverb",
+"kapitel": 7
+},
+{
+"id": 1782799094520,
+"German": "zu (+ Dat.)",
+"English": "to (a person / place)",
+"pos": "preposition",
+"kapitel": 7
+},
+{
+"id": 1782799094732,
+"German": "der Zufall, \"-e",
+"English": "coincidence, chance",
+"pos": "noun",
+"kapitel": 7
+},
+{
+"id": 1782799094897,
+"German": "öffnen",
+"English": "to open",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1782799094687,
+"German": "überweisen, er überweist, hat überwiesen",
+"English": "to transfer (money)",
+"pos": "verb",
+"kapitel": 7
+},
+{
+"id": 1783008879934,
+"German": "ab|wechseln",
+"English": "to take turns",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008879654,
+"German": "aktiv",
+"English": "active",
+"pos": "adjective",
+"kapitel": 8
+},
+{
+"id": 1783008880402,
+"German": "anstrengend",
+"English": "exhausting",
+"pos": "adjective",
+"kapitel": 8
+},
+{
+"id": 1783008880386,
+"German": "auf|hängen",
+"English": "to hang up",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008879746,
+"German": "auf|machen",
+"English": "to open",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008879942,
+"German": "das Auge, -n",
+"English": "eye",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1783008880570,
+"German": "der Ausdruck, \"-e",
+"English": "expression",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1783008880578,
+"German": "aus|drücken",
+"English": "to express",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008879837,
+"German": "der Bauch, \"-e",
+"English": "stomach",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1783008879851,
+"German": "das Bein, -e",
+"English": "leg",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1782962507011,
+"German": "bekommen",
+"English": "to get / to receive",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008879526,
+"German": "das Bett, -en",
+"English": "bed",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1783008880068,
+"German": "bewegen",
+"English": "to move",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008880529,
+"German": "dazu|gehören",
+"English": "to include / to belong to it",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008879534,
+"German": "egal",
+"English": "whatever / it doesn't matter",
+"pos": "adjective",
+"kapitel": 8
+},
+{
+"id": 1783008880290,
+"German": "ein|schlafen, er schläft ein, ist eingeschlafen",
+"English": "to fall asleep",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008880418,
+"German": "das Ergebnis, -se",
+"English": "result",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1782962507006,
+"German": "erlaubt sein",
+"English": "to be allowed",
+"pos": "verb phrase",
+"kapitel": 8
+},
+{
+"id": 1783008879542,
+"German": "faul",
+"English": "lazy",
+"pos": "adjective",
+"kapitel": 8
+},
+{
+"id": 1783008880140,
+"German": "das Fieber (Sg.)",
+"English": "fever",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1783008879859,
+"German": "der Finger, -",
+"English": "finger",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1783008879550,
+"German": "fit",
+"English": "fit",
+"pos": "adjective",
+"kapitel": 8
+},
+{
+"id": 1783008879558,
+"German": "die Freizeit (Sg.)",
+"English": "free time",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1783008879867,
+"German": "der Fuß, \"-e",
+"English": "foot",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1782962507015,
+"German": "gefährlich",
+"English": "dangerous",
+"pos": "adjective",
+"kapitel": 8
+},
+{
+"id": 1782962507007,
+"German": "gegen (+ A.)",
+"English": "for / against",
+"pos": "preposition",
+"kapitel": 8
+},
+{
+"id": 1783008879630,
+"German": "gerade",
+"English": "at the moment",
+"pos": "adverb",
+"kapitel": 8
+},
+{
+"id": 1783008879951,
+"German": "das Gesicht, -er",
+"English": "face",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1783008880426,
+"German": "glücklich",
+"English": "happy",
+"pos": "adjective",
+"kapitel": 8
+},
+{
+"id": 1783008879959,
+"German": "das Haar, -e",
+"English": "hair",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1783008879875,
+"German": "der Hals, \"-e",
+"English": "neck",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1783008879883,
+"German": "die Hand, \"-e",
+"English": "hand",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1783008880148,
+"German": "husten",
+"English": "to cough",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008879891,
+"German": "das Knie, -",
+"English": "knee",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1782962507013,
+"German": "kontrollieren",
+"English": "to check",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008879900,
+"German": "der Kopf, \"-e",
+"English": "head",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1783008879908,
+"German": "der Körper, -",
+"English": "body",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1782962507017,
+"German": "mindestens",
+"English": "at least",
+"pos": "adverb",
+"kapitel": 8
+},
+{
+"id": 1783008879967,
+"German": "der Mund, \"-er",
+"English": "mouth",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1782962507014,
+"German": "müde",
+"English": "tired",
+"pos": "adjective",
+"kapitel": 8
+},
+{
+"id": 1783008879984,
+"German": "das Ohr, -en",
+"English": "ear",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1782962507008,
+"German": "rauchen",
+"English": "to smoke",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008880219,
+"German": "die Rolle, -n",
+"English": "role",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1783008879738,
+"German": "ruhig",
+"English": "quiet",
+"pos": "adjective",
+"kapitel": 8
+},
+{
+"id": 1783008879917,
+"German": "der Rücken, -",
+"English": "back",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1783008879599,
+"German": "schaffen",
+"English": "to manage",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008880156,
+"German": "schlecht",
+"English": "here: sick",
+"pos": "adjective",
+"kapitel": 8
+},
+{
+"id": 1783008880179,
+"German": "der Schmerz, -en",
+"English": "pain",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1783008879606,
+"German": "sicher",
+"English": "sure",
+"pos": "adjective",
+"kapitel": 8
+},
+{
+"id": 1782962507004,
+"German": "sofort",
+"English": "immediately",
+"pos": "adverb",
+"kapitel": 8
+},
+{
+"id": 1783008879696,
+"German": "sportlich",
+"English": "athletic",
+"pos": "adjective",
+"kapitel": 8
+},
+{
+"id": 1782962507005,
+"German": "total",
+"English": "totally / completely",
+"pos": "adverb",
+"kapitel": 8
+},
+{
+"id": 1783008879622,
+"German": "täglich",
+"English": "daily",
+"pos": "adjective",
+"kapitel": 8
+},
+{
+"id": 1782962507001,
+"German": "untersuchen",
+"English": "to examine",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008880606,
+"German": "das Verbot, -e",
+"English": "prohibition",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1782962507016,
+"German": "vergessen",
+"English": "to forget",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1782962507012,
+"German": "verletzt",
+"English": "injured",
+"pos": "adjective",
+"kapitel": 8
+},
+{
+"id": 1783008880274,
+"German": "vermuten",
+"English": "to suspect",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1782962506999,
+"German": "versuchen",
+"English": "to attempt / to try",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008880100,
+"German": "weh|tun, er tut weh, hat wehgetan",
+"English": "to hurt",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008879712,
+"German": "weiter|machen",
+"English": "to continue",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1782962507010,
+"German": "wiederholen",
+"English": "to repeat",
+"pos": "verb",
+"kapitel": 8
+},
+{
+"id": 1783008879992,
+"German": "der Zahn, \"-e",
+"English": "tooth",
+"pos": "noun",
+"kapitel": 8
+},
+{
+"id": 1782962507009,
+"German": "zweimal",
+"English": "twice",
+"pos": "adverb",
+"kapitel": 8
+},
+{
+"id": 1783240656908,
+"German": "aus (+ Dat.)",
+"English": "made of, out of",
+"pos": "preposition",
+"kapitel": 9
+},
+{
+"id": 1783240656351,
+"German": "aus|füllen",
+"English": "to fill in/out",
+"pos": "verb",
+"kapitel": 9
+},
+{
+"id": 1783240656518,
+"German": "aus|sehen, er sieht aus, hat ausgesehen",
+"English": "to look (like)",
+"pos": "verb",
+"kapitel": 9
+},
+{
+"id": 1783240655857,
+"German": "das Bad, \"-er",
+"English": "bathroom",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656482,
+"German": "bald",
+"English": "soon",
+"pos": "adverb",
+"kapitel": 9
+},
+{
+"id": 1783240655866,
+"German": "der Balkon, -e",
+"English": "balcony",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656358,
+"German": "besichtigen",
+"English": "to view, to inspect",
+"pos": "verb",
+"kapitel": 9
+},
+{
+"id": 1783240656217,
+"German": "billig",
+"English": "cheap",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783240656585,
+"German": "braun",
+"English": "brown",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783240656226,
+"German": "direkt",
+"English": "direct, right (at)",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783240656335,
+"German": "dunkel",
+"English": "dark",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783240656830,
+"German": "ein paar",
+"English": "a few, a couple of",
+"pos": "phrase",
+"kapitel": 9
+},
+{
+"id": 1783240656510,
+"German": "die Einweihungsfeier, -n",
+"English": "house-warming party",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656488,
+"German": "die Feier, -n",
+"English": "celebration, party",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240655882,
+"German": "der Fernseher, -",
+"English": "television (set)",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656452,
+"German": "freuen (sich)",
+"English": "to be happy / to look forward to",
+"pos": "verb",
+"kapitel": 9
+},
+{
+"id": 1783240656596,
+"German": "gelb",
+"English": "yellow",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783240656534,
+"German": "gemütlich",
+"English": "cosy, comfortable",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783240656495,
+"German": "der Glückwunsch, \"-e",
+"English": "congratulations",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656603,
+"German": "grau",
+"English": "grey",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783240656343,
+"German": "günstig",
+"English": "affordable, low-priced",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783316801513,
+"German": "das Heft, -e",
+"English": "exercise book, notebook",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656135,
+"German": "hell",
+"English": "bright, light",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783240656870,
+"German": "hinter (+ Dat./Akk.)",
+"English": "behind",
+"pos": "preposition",
+"kapitel": 9
+},
+{
+"id": 1783240656541,
+"German": "hässlich",
+"English": "ugly",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783240655971,
+"German": "der Kühlschrank, \"-e",
+"English": "fridge, refrigerator",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240655978,
+"German": "die Lampe, -n",
+"English": "lamp",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656611,
+"German": "lila",
+"English": "purple",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783240656193,
+"German": "die Miete, -n",
+"English": "rent",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240655986,
+"German": "die Möbel (Pl.)",
+"English": "furniture",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656878,
+"German": "neben (+ Dat./Akk.)",
+"English": "next to, beside",
+"pos": "preposition",
+"kapitel": 9
+},
+{
+"id": 1783240656550,
+"German": "nicht mehr",
+"English": "not anymore, no longer",
+"pos": "phrase",
+"kapitel": 9
+},
+{
+"id": 1783240656852,
+"German": "nie",
+"English": "never",
+"pos": "adverb",
+"kapitel": 9
+},
+{
+"id": 1783240656099,
+"German": "oben",
+"English": "above, upstairs, at the top",
+"pos": "adverb",
+"kapitel": 9
+},
+{
+"id": 1783240656630,
+"German": "orange",
+"English": "orange",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783240656383,
+"German": "packen",
+"English": "to pack",
+"pos": "verb",
+"kapitel": 9
+},
+{
+"id": 1783240656107,
+"German": "die Pflanze, -n",
+"English": "plant",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656151,
+"German": "der Quadratmeter, -",
+"English": "square metre",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656463,
+"German": "scheinen, er scheint, hat geschienen",
+"English": "to shine",
+"pos": "verb",
+"kapitel": 9
+},
+{
+"id": 1783240656002,
+"German": "das Schlafzimmer, -",
+"English": "bedroom",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656390,
+"German": "schließen, er schließt, hat geschlossen",
+"English": "to close",
+"pos": "verb",
+"kapitel": 9
+},
+{
+"id": 1783240656009,
+"German": "der Schrank, \"-e",
+"English": "wardrobe, cupboard",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656644,
+"German": "schwarz",
+"English": "black",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783240656034,
+"German": "das Sofa, -s",
+"English": "sofa, couch",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656050,
+"German": "der Stuhl, \"-e",
+"English": "chair",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656066,
+"German": "die Toilette, -n",
+"English": "toilet",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656732,
+"German": "die Treppe, -n",
+"English": "stairs, staircase",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656404,
+"German": "um|ziehen, er zieht um, ist umgezogen",
+"English": "to move (house)",
+"pos": "verb",
+"kapitel": 9
+},
+{
+"id": 1783240656893,
+"German": "unter (+ Dat./Akk.)",
+"English": "under, below",
+"pos": "preposition",
+"kapitel": 9
+},
+{
+"id": 1783240656416,
+"German": "unterschreiben, er unterschreibt, hat unterschrieben",
+"English": "to sign",
+"pos": "verb",
+"kapitel": 9
+},
+{
+"id": 1783240656303,
+"German": "vermieten",
+"English": "to rent out, to let",
+"pos": "verb",
+"kapitel": 9
+},
+{
+"id": 1783240656423,
+"German": "der Vermieter, - / die Vermieterin, -nen",
+"English": "landlord / landlady (m/f)",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656436,
+"German": "der Vertrag, \"-e",
+"English": "contract",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656860,
+"German": "weit",
+"English": "far",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783240656652,
+"German": "weiß",
+"English": "white",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783240656083,
+"German": "die Wohnung, -en",
+"English": "flat, apartment",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656091,
+"German": "das Wohnzimmer, -",
+"English": "living room",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783240656201,
+"German": "der Wunsch, \"-e",
+"English": "wish",
+"pos": "noun",
+"kapitel": 9
+},
+{
+"id": 1783316801497,
+"German": "zufrieden",
+"English": "satisfied",
+"pos": "adjective",
+"kapitel": 9
+},
+{
+"id": 1783316801505,
+"German": "zurzeit",
+"English": "currently, at the moment",
+"pos": "adverb",
+"kapitel": 9
+},
+{
+"id": 1783240656442,
+"German": "zu|machen",
+"English": "to close",
+"pos": "verb",
+"kapitel": 9
+},
+{
+"id": 1783240656901,
+"German": "zwischen (+ Dat./Akk.)",
+"English": "between",
+"pos": "preposition",
+"kapitel": 9
+},
+{
+"id": 1783240656886,
+"German": "über (+ Dat./Akk.)",
+"English": "above, over",
+"pos": "preposition",
+"kapitel": 9
+},
+{
+"id": 1783316800601,
+"German": "der Anfang, \"-e",
+"English": "beginning",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800544,
+"German": "das Angebot, -e",
+"English": "offer",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800585,
+"German": "der Anruf, -e",
+"English": "(phone) call",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800446,
+"German": "arbeitslos",
+"English": "unemployed",
+"pos": "adjective",
+"kapitel": 10
+},
+{
+"id": 1783316800339,
+"German": "der Arbeitsplatz, \"-e",
+"English": "workplace, job",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800438,
+"German": "die Aufgabe, -n",
+"English": "assignment, task",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800609,
+"German": "das Ausland (Sg.)",
+"English": "abroad, foreign countries",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800347,
+"German": "die Baustelle, -n",
+"English": "construction site",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800430,
+"German": "beide",
+"English": "both",
+"pos": "pronoun",
+"kapitel": 10
+},
+{
+"id": 1783316800617,
+"German": "berühmt",
+"English": "famous",
+"pos": "adjective",
+"kapitel": 10
+},
+{
+"id": 1783316800593,
+"German": "besetzt",
+"English": "busy, occupied",
+"pos": "adjective",
+"kapitel": 10
+},
+{
+"id": 1783316800843,
+"German": "bestimmt",
+"English": "certain; certainly",
+"pos": "adjective / adverb",
+"kapitel": 10
+},
+{
+"id": 1783316800454,
+"German": "die Bewerbung, -en",
+"English": "(job) application",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800461,
+"German": "durch (+ Akk.)",
+"English": "through",
+"pos": "preposition",
+"kapitel": 10
+},
+{
+"id": 1783316800470,
+"German": "die Ehefrau, -en",
+"English": "wife",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800477,
+"German": "der Ehemann, \"-er",
+"English": "husband",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800486,
+"German": "eilig",
+"English": "hurried, in a hurry",
+"pos": "adjective",
+"kapitel": 10
+},
+{
+"id": 1783316800625,
+"German": "das Ende, -n",
+"English": "end",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800380,
+"German": "der Feierabend, -e",
+"English": "end of the workday, closing time",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800388,
+"German": "fleißig",
+"English": "hard-working",
+"pos": "adjective",
+"kapitel": 10
+},
+{
+"id": 1783316800494,
+"German": "fliegen",
+"English": "to fly",
+"pos": "verb",
+"kapitel": 10
+},
+{
+"id": 1783316800502,
+"German": "früher",
+"English": "formerly, in the past",
+"pos": "adverb",
+"kapitel": 10
+},
+{
+"id": 1783316800510,
+"German": "die Heimat (Sg.)",
+"English": "home, homeland",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800577,
+"German": "her",
+"English": "ago",
+"pos": "adverb",
+"kapitel": 10
+},
+{
+"id": 1783316800519,
+"German": "das Internet (Sg.)",
+"English": "internet",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800527,
+"German": "der Job, -s",
+"English": "job",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800355,
+"German": "das Kaufhaus, \"-er",
+"English": "department store",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800331,
+"German": "der Künstler, - / die Künstlerin, -nen",
+"English": "artist (m/f)",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800397,
+"German": "letzte, letzter",
+"English": "last",
+"pos": "adjective",
+"kapitel": 10
+},
+{
+"id": 1783316800310,
+"German": "malen",
+"English": "to paint",
+"pos": "verb",
+"kapitel": 10
+},
+{
+"id": 1783316800552,
+"German": "die Nachrichten (Pl.)",
+"English": "news",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800560,
+"German": "normal",
+"English": "normal",
+"pos": "adjective",
+"kapitel": 10
+},
+{
+"id": 1783316800405,
+"German": "das Projekt, -e",
+"English": "project",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800413,
+"German": "die Prüfung, -en",
+"English": "test, exam",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800569,
+"German": "der Spaziergang, \"-e",
+"English": "walk, stroll",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800633,
+"German": "statt|finden",
+"English": "to take place",
+"pos": "verb",
+"kapitel": 10
+},
+{
+"id": 1783316800535,
+"German": "die Stelle, -n",
+"English": "position, job",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800283,
+"German": "das Studium, Studien",
+"English": "studies (at university)",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800421,
+"German": "trainieren",
+"English": "to train, to work out",
+"pos": "verb",
+"kapitel": 10
+},
+{
+"id": 1783316800321,
+"German": "der Unterricht (Sg.)",
+"English": "lessons, class",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800650,
+"German": "die Veranstaltung, -en",
+"English": "event",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783316800372,
+"German": "verdienen",
+"English": "to earn",
+"pos": "verb",
+"kapitel": 10
+},
+{
+"id": 1783316800641,
+"German": "verkaufen",
+"English": "to sell",
+"pos": "verb",
+"kapitel": 10
+},
+{
+"id": 1783316800713,
+"German": "vorbei sein",
+"English": "to be over",
+"pos": "verb",
+"kapitel": 10
+},
+{
+"id": 1783316800364,
+"German": "die Werkstatt, \"-en",
+"English": "workshop, garage",
+"pos": "noun",
+"kapitel": 10
+},
+{
+"id": 1783933617876,
+"German": "der Anzug, \"-e",
+"English": "suit",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933618006,
+"German": "an|kommen, er kommt an, ist angekommen",
+"English": "to arrive",
+"pos": "verb",
+"kapitel": 11
+},
+{
+"id": 1783933618240,
+"German": "auf jeden Fall",
+"English": "in any case, definitely",
+"pos": "phrase",
+"kapitel": 11
+},
+{
+"id": 1783933618209,
+"German": "auf sein",
+"English": "to be open",
+"pos": "phrase",
+"kapitel": 11
+},
+{
+"id": 1783933617884,
+"German": "aus|gehen, er geht aus, ist ausgegangen",
+"English": "to go out",
+"pos": "verb",
+"kapitel": 11
+},
+{
+"id": 1783933618080,
+"German": "aus|ziehen, er zieht aus, hat ausgezogen",
+"English": "to take off",
+"pos": "verb",
+"kapitel": 11
+},
+{
+"id": 1783933618264,
+"German": "bequem",
+"English": "comfortable",
+"pos": "adjective",
+"kapitel": 11
+},
+{
+"id": 1783933617984,
+"German": "besser",
+"English": "better",
+"pos": "adjective (comparative)",
+"kapitel": 11
+},
+{
+"id": 1783933618169,
+"German": "der Bleistift, -e",
+"English": "pencil",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617923,
+"German": "die Bluse, -n",
+"English": "blouse",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933618014,
+"German": "böse",
+"English": "angry, cross",
+"pos": "adjective",
+"kapitel": 11
+},
+{
+"id": 1783933618087,
+"German": "die CD, -s",
+"English": "CD",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617991,
+"German": "daneben",
+"English": "beside (it), next to it",
+"pos": "adverb",
+"kapitel": 11
+},
+{
+"id": 1783933618192,
+"German": "danken",
+"English": "to thank",
+"pos": "verb",
+"kapitel": 11
+},
+{
+"id": 1783933618096,
+"German": "der/die Jugendliche, -n",
+"English": "teenager, young person",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933618021,
+"German": "empfehlen, er empfiehlt, hat empfohlen",
+"English": "to recommend",
+"pos": "verb",
+"kapitel": 11
+},
+{
+"id": 1783933617818,
+"German": "eng",
+"English": "tight",
+"pos": "adjective",
+"kapitel": 11
+},
+{
+"id": 1783933618072,
+"German": "fern|sehen, er sieht fern, hat ferngesehen",
+"English": "to watch television",
+"pos": "verb",
+"kapitel": 11
+},
+{
+"id": 1783933617783,
+"German": "gefallen, er gefällt, hat gefallen",
+"English": "to please, to like",
+"pos": "verb",
+"kapitel": 11
+},
+{
+"id": 1783933617868,
+"German": "die Geschichte, -n",
+"English": "story",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933618217,
+"German": "geschlossen",
+"English": "closed",
+"pos": "adjective",
+"kapitel": 11
+},
+{
+"id": 1783933618248,
+"German": "die Hauptstadt, \"-e",
+"English": "capital city",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933618271,
+"German": "der Haushalt, -e",
+"English": "household",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617827,
+"German": "das Hemd, -en",
+"English": "shirt",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617837,
+"German": "die Hose, -n",
+"English": "trousers, pants",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617809,
+"German": "die Jacke, -n",
+"English": "jacket",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617931,
+"German": "die Jeans, -",
+"English": "jeans",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933618104,
+"German": "die Kamera, -s",
+"English": "camera",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933618177,
+"German": "kaputt",
+"English": "broken",
+"pos": "adjective",
+"kapitel": 11
+},
+{
+"id": 1783933618112,
+"German": "die Kasse, -n",
+"English": "cashier, checkout",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617892,
+"German": "das Kleid, -er",
+"English": "dress",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617899,
+"German": "die Kleidung (Sg.)",
+"English": "clothes, clothing",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933618120,
+"German": "die Kosmetik (Sg.)",
+"English": "cosmetics",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933618200,
+"German": "kriegen",
+"English": "to get, to receive",
+"pos": "verb",
+"kapitel": 11
+},
+{
+"id": 1783933618128,
+"German": "der Kugelschreiber, -",
+"English": "ballpoint pen",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617976,
+"German": "der Laden, \"-",
+"English": "shop, store",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617938,
+"German": "der Mantel, \"-",
+"English": "coat",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617999,
+"German": "meinen",
+"English": "to mean, to think (have an opinion)",
+"pos": "verb",
+"kapitel": 11
+},
+{
+"id": 1783933618138,
+"German": "die Mode, -n",
+"English": "fashion",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617946,
+"German": "die Mütze, -n",
+"English": "hat, cap (knitted)",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933618033,
+"German": "ohne (+ A.)",
+"English": "without",
+"pos": "preposition",
+"kapitel": 11
+},
+{
+"id": 1783933618040,
+"German": "online",
+"English": "online",
+"pos": "adjective / adverb",
+"kapitel": 11
+},
+{
+"id": 1783933618185,
+"German": "das Papier, -e",
+"English": "paper",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933618146,
+"German": "das Parfüm, -e/-s",
+"English": "perfume",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933618048,
+"German": "passen",
+"English": "to fit",
+"pos": "verb",
+"kapitel": 11
+},
+{
+"id": 1783933618287,
+"German": "praktisch",
+"English": "practical",
+"pos": "adjective",
+"kapitel": 11
+},
+{
+"id": 1783933618162,
+"German": "das Produkt, -e",
+"English": "product",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617907,
+"German": "der Pullover, -",
+"English": "jumper, sweater",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617845,
+"German": "der Rock, \"-e",
+"English": "skirt",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933618256,
+"German": "rund",
+"English": "around, approximately",
+"pos": "adverb",
+"kapitel": 11
+},
+{
+"id": 1783933618056,
+"German": "die Sache, -n",
+"English": "thing",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933618224,
+"German": "das Schild, -er",
+"English": "sign",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617953,
+"German": "der Schuh, -e",
+"English": "shoe",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617853,
+"German": "stehen, er steht, hat gestanden",
+"English": "to suit",
+"pos": "verb",
+"kapitel": 11
+},
+{
+"id": 1783933617961,
+"German": "der Stiefel, -",
+"English": "boot",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617860,
+"German": "das T-Shirt, -s",
+"English": "t-shirt",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617969,
+"German": "die Tasche, -n",
+"English": "bag",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933617915,
+"German": "tragen, er trägt, hat getragen",
+"English": "to wear",
+"pos": "verb",
+"kapitel": 11
+},
+{
+"id": 1783933618280,
+"German": "unterwegs",
+"English": "on the way, out and about",
+"pos": "adverb",
+"kapitel": 11
+},
+{
+"id": 1783933618064,
+"German": "vorgestern",
+"English": "the day before yesterday",
+"pos": "adverb",
+"kapitel": 11
+},
+{
+"id": 1783933618153,
+"German": "die Zeitschrift, -en",
+"English": "magazine",
+"pos": "noun",
+"kapitel": 11
+},
+{
+"id": 1783933618232,
+"German": "zu sein",
+"English": "to be closed",
+"pos": "phrase",
+"kapitel": 11
+},
+{
+"id": 1783953417609,
+"German": "ab",
+"English": "off; from",
+"pos": "particle",
+"kapitel": 12
+},
+{
+"id": 1783953417861,
+"German": "die Abfahrt, -en",
+"English": "departure",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417853,
+"German": "ab|fahren, er fährt ab, ist abgefahren",
+"English": "to depart",
+"pos": "verb",
+"kapitel": 12
+},
+{
+"id": 1783953417870,
+"German": "alle",
+"English": "every, all",
+"pos": "pronoun",
+"kapitel": 12
+},
+{
+"id": 1783953417878,
+"German": "die Ankunft, \"-e",
+"English": "arrival",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417887,
+"German": "der Ausgang, \"-e",
+"English": "exit",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417998,
+"German": "die Auskunft, \"-e",
+"English": "information",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417681,
+"German": "der Ausweis, -e",
+"English": "ID card",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417896,
+"German": "aus|steigen, er steigt aus, ist ausgestiegen",
+"English": "to get off",
+"pos": "verb",
+"kapitel": 12
+},
+{
+"id": 1783953418007,
+"German": "außerhalb",
+"English": "outside of",
+"pos": "adverb",
+"kapitel": 12
+},
+{
+"id": 1783953417904,
+"German": "der Bahnsteig, -e",
+"English": "train platform",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417828,
+"German": "benutzen",
+"English": "to use",
+"pos": "verb",
+"kapitel": 12
+},
+{
+"id": 1783953418187,
+"German": "der Berg, -e",
+"English": "mountain",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418199,
+"German": "bewölkt",
+"English": "cloudy",
+"pos": "adjective",
+"kapitel": 12
+},
+{
+"id": 1783953417947,
+"German": "denn",
+"English": "because",
+"pos": "conjunction",
+"kapitel": 12
+},
+{
+"id": 1783953418015,
+"German": "der/die Bekannte, -n",
+"English": "acquaintance",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418286,
+"German": "der/die Deutsche, -n",
+"English": "German (person)",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417689,
+"German": "das Doppelzimmer, -",
+"English": "double/twin room",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418295,
+"German": "das Dorf, \"-er",
+"English": "village",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417913,
+"German": "die Ecke, -n",
+"English": "corner",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418278,
+"German": "einmal",
+"English": "once",
+"pos": "adverb",
+"kapitel": 12
+},
+{
+"id": 1783953417697,
+"German": "das Einzelzimmer, -",
+"English": "single room",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417664,
+"German": "ein|packen, er packt ein, hat eingepackt",
+"English": "to pack",
+"pos": "verb",
+"kapitel": 12
+},
+{
+"id": 1783953417803,
+"German": "ein|steigen, er steigt ein, ist eingestiegen",
+"English": "to board",
+"pos": "verb",
+"kapitel": 12
+},
+{
+"id": 1783953418024,
+"German": "erst",
+"English": "not until, only",
+"pos": "adverb",
+"kapitel": 12
+},
+{
+"id": 1783953418120,
+"German": "der Flug, \"-e",
+"English": "flight",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417922,
+"German": "der Flughafen, \"-",
+"English": "airport",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418032,
+"German": "froh",
+"English": "glad",
+"pos": "adjective",
+"kapitel": 12
+},
+{
+"id": 1783953417930,
+"German": "gegenüber",
+"English": "across from, opposite",
+"pos": "preposition",
+"kapitel": 12
+},
+{
+"id": 1783953418093,
+"German": "gehören",
+"English": "to belong",
+"pos": "verb",
+"kapitel": 12
+},
+{
+"id": 1783953417626,
+"German": "das Gepäck (Sg.)",
+"English": "luggage",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417635,
+"German": "das Geschirr (Sg.)",
+"English": "dishes",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417939,
+"German": "das Gleis, -e",
+"English": "track",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418209,
+"German": "der Grad, -e",
+"English": "degree",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417811,
+"German": "die Haltestelle, -n",
+"English": "(bus/tram) stop",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418128,
+"German": "die Himmelsrichtung, -en",
+"English": "cardinal direction",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418303,
+"German": "die Insel, -n",
+"English": "island",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418041,
+"German": "die Jugendherberge, -n",
+"English": "youth hostel",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418337,
+"German": "die Karte, -n (Landkarte)",
+"English": "map",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418312,
+"German": "die Kultur (Sg.)",
+"English": "culture",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417980,
+"German": "die Kunst, \"-e",
+"English": "art",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418320,
+"German": "die Landschaft, -en",
+"English": "landscape",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418137,
+"German": "liegen, er liegt, hat gelegen",
+"English": "to lie, to be located",
+"pos": "verb",
+"kapitel": 12
+},
+{
+"id": 1783953418145,
+"German": "der Norden (Sg.)",
+"English": "North",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417836,
+"German": "die Nummer, -n",
+"English": "number",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418154,
+"German": "der Osten (Sg.)",
+"English": "East",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417706,
+"German": "die Papiere (Pl.)",
+"English": "documents, papers",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417714,
+"German": "der Pass, \"-e",
+"English": "passport",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417845,
+"German": "der Platz, \"-e",
+"English": "square",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417955,
+"German": "die Postkarte, -n",
+"English": "postcard",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418102,
+"German": "die Reise, -n",
+"English": "trip",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417722,
+"German": "reservieren",
+"English": "to book, to reserve",
+"pos": "verb",
+"kapitel": 12
+},
+{
+"id": 1783953417730,
+"German": "die Rezeption, -en",
+"English": "reception (hotel)",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418050,
+"German": "sauber",
+"English": "clean",
+"pos": "adjective",
+"kapitel": 12
+},
+{
+"id": 1783953417785,
+"German": "der Schluss, \"-e",
+"English": "end",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418261,
+"German": "der Schnee (Sg.)",
+"English": "snow",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418217,
+"German": "schneien (es schneit)",
+"English": "to snow",
+"pos": "verb",
+"kapitel": 12
+},
+{
+"id": 1783953417989,
+"German": "die Sehenswürdigkeit, -en",
+"English": "tourist attraction",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417647,
+"German": "die Seife, -n",
+"English": "soap",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418226,
+"German": "sonnig",
+"English": "sunny",
+"pos": "adjective",
+"kapitel": 12
+},
+{
+"id": 1783953417756,
+"German": "spazieren gehen, er geht spazieren, ist spazieren gegangen",
+"English": "to go for a walk",
+"pos": "verb",
+"kapitel": 12
+},
+{
+"id": 1783953417672,
+"German": "die Stadtführung, -en",
+"English": "city tour, guided tour of the city",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418328,
+"German": "der Strand, \"-e",
+"English": "beach",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418162,
+"German": "der Süden (Sg.)",
+"English": "South",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417964,
+"German": "die Tante, -n",
+"English": "aunt",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418235,
+"German": "der Traum, \"-e",
+"English": "dream",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417820,
+"German": "um|steigen, er steigt um, ist umgestiegen",
+"English": "to transfer, to change (trains)",
+"pos": "verb",
+"kapitel": 12
+},
+{
+"id": 1783953417739,
+"German": "unten",
+"English": "below, downstairs",
+"pos": "adverb",
+"kapitel": 12
+},
+{
+"id": 1783953418067,
+"German": "verpassen",
+"English": "to miss (a train etc.)",
+"pos": "verb",
+"kapitel": 12
+},
+{
+"id": 1783953418171,
+"German": "vorne",
+"English": "in front, at the front",
+"pos": "adverb",
+"kapitel": 12
+},
+{
+"id": 1783953417765,
+"German": "der Vorschlag, \"-e",
+"English": "suggestion",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418076,
+"German": "wecken",
+"English": "to wake (someone) up",
+"pos": "verb",
+"kapitel": 12
+},
+{
+"id": 1783953418179,
+"German": "der Westen (Sg.)",
+"English": "West",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418243,
+"German": "der Wind, -e",
+"English": "wind",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418270,
+"German": "windig",
+"English": "windy",
+"pos": "adjective",
+"kapitel": 12
+},
+{
+"id": 1783953418252,
+"German": "die Wolke, -n",
+"English": "cloud",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418111,
+"German": "wunderbar",
+"English": "wonderful",
+"pos": "adjective",
+"kapitel": 12
+},
+{
+"id": 1783953417747,
+"German": "wünschen",
+"English": "to wish",
+"pos": "verb",
+"kapitel": 12
+},
+{
+"id": 1783953417655,
+"German": "das Zelt, -e",
+"English": "tent",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953417972,
+"German": "der Zoo, -s",
+"English": "zoo",
+"pos": "noun",
+"kapitel": 12
+},
+{
+"id": 1783953418084,
+"German": "zurück|fahren, er fährt zurück, ist zurückgefahren",
+"English": "to drive/go back",
+"pos": "verb",
+"kapitel": 12
+},
+{
+"id": 1783953418058,
+"German": "übernachten",
+"English": "to stay overnight",
+"pos": "verb",
+"kapitel": 12
+}
+]

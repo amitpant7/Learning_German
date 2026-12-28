@@ -1,0 +1,91 @@
+{"title": "Sachfelder A1", "range": [5, 8], "out": "Sachfelder_Kapitel5-8",
+ "themes": [
+  {"de": "Die Familie", "en": "the family",
+   "hub": ["Familie", "Eltern", "Geschwister", "Kind"],
+   "boxes": [
+     {"de": "Die Großeltern", "en": "grandparents", "words": ["Großeltern", "Großvater", "Großmutter", "Opa", "Oma"]},
+     {"de": "Eltern und Verwandte", "en": "parents and relatives", "words": ["Vater", "Mutter", "Onkel", "Tante", "der/die Verwandte, -n", "verheiratet", "ledig"]},
+     {"de": "Geschwister und Kinder", "en": "siblings and children", "words": ["Bruder", "Schwester", "Sohn", "Tochter", "Baby", "Junge", "Mädchen"]}
+   ],
+   "pairs": [["der Junge · das Mädchen", "the small-form ending -chen always makes a word das: das Mädchen, das Würstchen"],
+             ["die Eltern · die Geschwister · die Großeltern", "plural words: always die + plural verb (Meine Eltern wohnen in Berlin.)"]]},
+
+  {"de": "Der Alltag", "en": "the daily routine",
+   "hub": ["Tageszeit", "Uhr", "pünktlich"],
+   "boxes": [
+     {"de": "Morgens", "en": "in the morning", "words": ["wecken", "aufstehen", "duschen", "frühstücken"]},
+     {"de": "Abends", "en": "in the evening", "words": ["Feierabend", "müde", "Bett", "ein|schlafen", "Nacht"]},
+     {"de": "Früh oder spät?", "en": "early or late?", "words": ["spät", "früh", "Verspätung", "dauern", "Minute", "Sekunde", "Viertel"]}
+   ],
+   "pairs": [["Viertel nach sechs · Viertel vor sieben", "6:15 · 6:45"],
+             ["am Abend · in der Nacht", "in the evening (am), but at night (in der)"]]},
+
+  {"de": "Freunde treffen", "en": "meeting friends",
+   "hub": ["Freund", "Lust", "treffen", "Party"],
+   "boxes": [
+     {"de": "Hast du Lust?", "en": "do you feel like it?", "words": ["Zeit", "Idee", "anrufen", "mitkommen", "abholen", "leidtun", "schade"],
+      "phrases": [["Kommst du mit?", "are you coming along?"]]},
+     {"de": "Ausgehen", "en": "going out", "words": ["die Bar, -s", "Café", "Speisekarte", "bestellen", {"w": "Eis", "en": "ice cream"}, "bezahlen", "Eintritt"]},
+     {"de": "Feiern", "en": "celebrating", "words": ["Geburtstag", "feiern", "einladen", "Einladung", "Geschenk", "mitbringen", "Gast"]}
+   ],
+   "scene": [["Freunde anrufen", "call friends"], ["Hast du Lust?", "do you feel like it?"], ["Wann und wo?", "when and where?"], ["um acht abholen", "pick up at eight"], ["sich in der Bar treffen", "meet at the bar"]],
+   "pairs": [["treffen · besuchen · kennenlernen", "meet someone you know · visit them at their place · meet for the first time"],
+             ["Es tut mir leid. ≠ Schade!", "I'm sorry (an apology) · what a pity (a reaction)"]]},
+
+  {"de": "Freizeit, Sport und Wetter", "en": "free time, sport and weather",
+   "hub": ["Freizeit", "Hobby", "Sport", "Wetter"],
+   "boxes": [
+     {"de": "Draußen", "en": "outdoors", "words": ["Natur", "Ausflug", "wandern", "Spaziergang", "Park", "Bank@6", "Urlaub"]},
+     {"de": "Sport machen", "en": "doing sport", "words": ["Training", {"w": "Spiel", "en": "game, match"}, "Ball", "laufen", "Ski", "fit", "sportlich"]},
+     {"de": "Wie ist das Wetter?", "en": "what's the weather like?", "words": ["Regen", "regnen", "warm", "heiß", "kalt"]}
+   ],
+   "pairs": [["warm ≠ heiß", "pleasantly warm · hot (too hot to touch)"],
+             ["laufen", "run in sport, but in everyday German also walk (Ich laufe zum Bäcker.)"]]},
+
+  {"de": "Im Büro", "en": "at the office",
+   "hub": ["Büro", "Computer", "Kollege", "Pause"],
+   "boxes": [
+     {"de": "Die Leute", "en": "the people", "words": [{"w": "Mitarbeiter", "en": "co-worker, employee"}, "Chef", "Kunde", "Praktikum"]},
+     {"de": "Am Computer", "en": "at the computer", "words": ["Datei", "speichern", "Drucker", "drucken", "anmachen", "ausmachen", "Passwort"]},
+     {"de": "Ein Problem!", "en": "a problem!", "words": ["Problem", "Fehler", "Techniker", "erklären", "Lösung"]}
+   ],
+   "scene": [["ins Büro kommen", "come to the office"], ["den Computer anmachen", "switch on the computer"], ["eine Pause machen", "take a break"], ["die Datei speichern", "save the file"], ["den Computer ausmachen", "switch off the computer"], ["Feierabend!", "end of the workday"]],
+   "pairs": [["anmachen ↔ ausmachen", "switch on ↔ switch off (computer, light)"],
+             ["speichern ≠ sparen", "save a file · save money"]]},
+
+  {"de": "Erledigungen", "en": "errands: post office, bank, bakery",
+   "hub": ["Post", "Bank@7", {"w": "Bäcker", "en": "baker, bakery"}],
+   "boxes": [
+     {"de": "Auf der Post", "en": "at the post office", "words": ["Brief", "Paket", "Postkarte", "schicken", "Absender", "Empfänger"]},
+     {"de": "Einen Brief schreiben", "en": "writing a letter", "words": ["geehrt", "Dame", "lieb", "Gruß", "freundlich", "Unterschrift"]},
+     {"de": "Auf der Bank", "en": "at the bank", "words": ["Konto", "Geld", "Kreditkarte", "bar", "überweisen", {"w": "Automat", "en": "cash machine"}],
+      "phrases": [["bar bezahlen", "pay in cash"]]}
+   ],
+   "pairs": [["Sehr geehrte Damen und Herren, … Mit freundlichen Grüßen", "formal letter; to friends: Liebe Anna, … Liebe Grüße"],
+             ["die Bank, -en ≠ die Bank, -e", "bank (Banken) · bench (Bänke, K6): the plural tells them apart"],
+             ["zum Bäcker · zur Post · zur Bank", "zu + dative: zum = zu dem (der/das words), zur = zu der (die words)"]]},
+
+  {"de": "Der Körper", "en": "the body",
+   "hub": ["Körper", "Kopf"],
+   "boxes": [
+     {"de": "Am Kopf", "en": "on the head", "words": ["Gesicht", "Haar", "Auge", "Ohr", "Mund", "Zahn", "Hals"]},
+     {"de": "Arm und Hand", "en": "arm and hand", "words": ["Arm", "Hand", "Finger"]},
+     {"de": "Bauch, Rücken, Beine", "en": "stomach, back, legs", "words": ["Bauch", "Rücken", "Bein", "Knie", "Fuß"]}
+   ],
+   "pairs": [["der Hals", "neck and throat: Halsschmerzen = a sore throat"],
+             ["die Haare", "the hair on your head is usually plural: Ich habe lange Haare."],
+             ["der Fuß → zu Fuß · der Fußball", "foot → on foot · football"]]},
+
+  {"de": "Beim Arzt", "en": "at the doctor's",
+   "hub": ["Arzt", "Praxis", "krank", "Schmerz"],
+   "boxes": [
+     {"de": "Was fehlt Ihnen?", "en": "what's wrong?", "words": ["weh|tun", "Fieber", "husten", {"w": "schlecht", "en": "bad; sick"}, "verletzt", "Krankheit", "fehlen"]},
+     {"de": "In der Praxis", "en": "at the surgery", "words": ["Termin", "vereinbaren", "warten", "Patient", "untersuchen", "kontrollieren", "Ergebnis"]},
+     {"de": "Tipps vom Arzt", "en": "the doctor's advice", "words": ["Medikament", {"w": "Tablette", "en": "pill, tablet"}, "gegen (+ A.)", "Bett", "bleiben", "rauchen", "verboten"],
+      "phrases": [["eine Tablette gegen Fieber", "a pill for a fever"]]}
+   ],
+   "scene": [["einen Termin vereinbaren", "make an appointment"], ["warten", "wait"], ["Was fehlt Ihnen?", "what's wrong?"], ["Mein Bauch tut weh.", "my stomach hurts"], ["Der Arzt untersucht mich.", "the doctor examines me"], ["im Bett bleiben", "stay in bed"]],
+   "pairs": [["Mein Kopf tut weh. = Ich habe Kopfschmerzen.", "body part + tut weh (Meine Füße tun weh.); -schmerzen is usually plural"],
+             ["Mir ist schlecht.", "I feel sick (nauseous), not 'I am bad'"],
+             ["verboten ↔ erlaubt · das Verbot", "forbidden ↔ allowed · the ban (Rauchen verboten!)"]]}
+ ]}

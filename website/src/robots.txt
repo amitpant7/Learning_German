@@ -1,0 +1,3 @@
+User-agent: *
+Disallow: /hoeren/
+Disallow: /files/

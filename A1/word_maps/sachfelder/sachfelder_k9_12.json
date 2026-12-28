@@ -1,0 +1,712 @@
+{
+ "title": "Sachfelder A1",
+ "range": [
+  9,
+  12
+ ],
+ "out": "Sachfelder_Kapitel9-12",
+ "themes": [
+  {
+   "de": "Die Wohnung",
+   "en": "the flat",
+   "hub": [
+    "Wohnung",
+    "Möbel"
+   ],
+   "boxes": [
+    {
+     "de": "Die Zimmer",
+     "en": "the rooms",
+     "words": [
+      "Wohnzimmer",
+      "Schlafzimmer",
+      "Bad",
+      "Toilette",
+      "Balkon",
+      "Treppe",
+      "oben",
+      "unten"
+     ],
+     "phrases": [
+      [
+       "Das Bad ist oben.",
+       "bathroom's upstairs"
+      ]
+     ]
+    },
+    {
+     "de": "Was steht da?",
+     "en": "what's in there",
+     "words": [
+      "Sofa",
+      "Stuhl",
+      "Schrank",
+      "Lampe",
+      "Fernseher",
+      "Kühlschrank",
+      "Pflanze"
+     ],
+     "phrases": [
+      [
+       "neben dem Sofa",
+       "next to the sofa"
+      ]
+     ]
+    },
+    {
+     "de": "Wie ist sie?",
+     "en": "what is it like?",
+     "words": [
+      "hell",
+      "dunkel",
+      "gemütlich",
+      "bequem",
+      "hässlich",
+      "weiß",
+      "grau"
+     ],
+     "phrases": [
+      [
+       "ein graues Sofa",
+       "a grey sofa"
+      ]
+     ]
+    }
+   ],
+   "pairs": [
+    [
+     "stehen · liegen · hängen",
+     "upright (die Lampe steht) · lying flat (das Buch liegt) · hanging (das Bild hängt)"
+    ],
+    [
+     "gemütlich ≠ bequem",
+     "cosy, a nice atmosphere (a room, an evening) vs. physically comfortable (a sofa, shoes)"
+    ],
+    [
+     "oben ≠ über",
+     "oben stands alone (Das Bad ist oben = upstairs); über needs a noun (die Lampe über dem Sofa)"
+    ]
+   ]
+  },
+  {
+   "de": "Eine Wohnung suchen & umziehen",
+   "en": "finding a flat and moving",
+   "hub": [
+    "Miete",
+    "Vermieter",
+    "um|ziehen"
+   ],
+   "boxes": [
+    {
+     "de": "Die Wohnung ansehen",
+     "en": "viewing",
+     "words": [
+      "besichtigen",
+      "Quadratmeter",
+      "aus|sehen",
+      "günstig",
+      "zufrieden"
+     ],
+     "phrases": [
+      [
+       "Sie sieht schön aus.",
+       "it looks nice"
+      ]
+     ]
+    },
+    {
+     "de": "Der Vertrag",
+     "en": "the contract",
+     "words": [
+      "Vertrag",
+      "vermieten",
+      "aus|füllen",
+      "unterschreiben",
+      "Unterschrift"
+     ]
+    },
+    {
+     "de": "Die Einweihungsfeier",
+     "en": "the house-warming",
+     "words": [
+      "Einweihungsfeier",
+      "Feier",
+      "Glückwunsch",
+      "Wunsch",
+      "freuen (sich)"
+     ]
+    }
+   ],
+   "scene": [
+    [
+     "eine Wohnung suchen",
+     "search"
+    ],
+    [
+     "besichtigen",
+     "view"
+    ],
+    [
+     "unterschreiben",
+     "sign"
+    ],
+    [
+     "um|ziehen",
+     "move"
+    ],
+    [
+     "feiern",
+     "celebrate"
+    ]
+   ],
+   "pairs": [
+    [
+     "vermieten ≠ mieten",
+     "the landlord rents the flat out (vermietet); the tenant rents it (mietet)"
+    ],
+    [
+     "der Wunsch · wünschen · der Glückwunsch",
+     "one family: a wish · to wish · congratulations"
+    ]
+   ]
+  },
+  {
+   "de": "Studium & Beruf",
+   "en": "studying and working",
+   "hub": [
+    {
+     "w": "Beruf",
+     "en": "profession, occupation"
+    },
+    "Arbeit",
+    "Studium"
+   ],
+   "boxes": [
+    {
+     "de": "Lernen & studieren",
+     "en": "studying",
+     "words": [
+      "Unterricht",
+      "Prüfung",
+      "Aufgabe",
+      "Projekt",
+      "Praktikum",
+      "fleißig"
+     ],
+     "phrases": [
+      [
+       "eine Prüfung machen",
+       "take an exam"
+      ]
+     ]
+    },
+    {
+     "de": "Eine Stelle suchen",
+     "en": "job hunting",
+     "words": [
+      "Stelle",
+      "Job",
+      "Angebot",
+      "Internet",
+      "Bewerbung",
+      "Anruf",
+      "arbeitslos",
+      {
+       "w": "besetzt",
+       "en": "taken; busy (phone)"
+      }
+     ]
+    },
+    {
+     "de": "Bei der Arbeit",
+     "en": "at work",
+     "words": [
+      "Arbeitsplatz",
+      "Werkstatt",
+      "Baustelle",
+      "Chef",
+      {
+       "w": "Mitarbeiter",
+       "en": "employee, co-worker"
+      },
+      "Feierabend",
+      "verdienen"
+     ],
+     "phrases": [
+      [
+       "Feierabend machen",
+       "finish work"
+      ]
+     ]
+    }
+   ],
+   "scene": [
+    [
+     "eine Stelle suchen",
+     "job hunt"
+    ],
+    [
+     "die Bewerbung schreiben",
+     "apply"
+    ],
+    [
+     "der Anruf",
+     "the call"
+    ],
+    [
+     "die Stelle bekommen",
+     "get it"
+    ],
+    [
+     "Geld verdienen",
+     "earn"
+    ]
+   ],
+   "pairs": [
+    [
+     "Job · Stelle · Arbeitsplatz · Beruf",
+     "a job (often casual) · a post you apply for · your workplace · your profession"
+    ],
+    [
+     "studieren ≠ lernen",
+     "studieren = study at university (Ich studiere Medizin); lernen = learn, revise (Ich lerne Deutsch)"
+    ]
+   ]
+  },
+  {
+   "de": "Im Kaufhaus",
+   "en": "at the department store",
+   "hub": [
+    "Kaufhaus",
+    "Laden",
+    {
+     "w": "Kasse",
+     "en": "checkout, till"
+    }
+   ],
+   "boxes": [
+    {
+     "de": "Was gibt es?",
+     "en": "what's for sale",
+     "words": [
+      "Kugelschreiber",
+      "Bleistift",
+      "Papier",
+      "Heft",
+      "Zeitschrift",
+      "Kosmetik",
+      "Parfüm"
+     ]
+    },
+    {
+     "de": "Offen oder zu?",
+     "en": "open or closed?",
+     "words": [
+      "auf sein",
+      "zu sein",
+      "geschlossen",
+      "Schild",
+      "zu|machen",
+      "schließen"
+     ],
+     "phrases": [
+      [
+       "Der Laden ist zu.",
+       "the shop is closed"
+      ]
+     ]
+    },
+    {
+     "de": "Kaufen & bezahlen",
+     "en": "buying",
+     "words": [
+      "verkaufen",
+      "Verkäufer",
+      "Preis",
+      "billig",
+      "günstig",
+      "empfehlen",
+      "online"
+     ],
+     "phrases": [
+      [
+       "an der Kasse",
+       "at the checkout"
+      ]
+     ]
+    }
+   ],
+   "pairs": [
+    [
+     "zu|machen ≈ schließen",
+     "same meaning: everyday spoken (Mach die Tür zu!) vs. more formal, also on signs"
+    ],
+    [
+     "billig ≠ günstig",
+     "billig = cheap, can sound low-quality; günstig = good value, always positive"
+    ],
+    [
+     "der Laden ≠ das Kaufhaus",
+     "a shop vs. a big department store with many departments"
+    ]
+   ]
+  },
+  {
+   "de": "Die Reise planen",
+   "en": "planning a trip: where to, packing, where to stay",
+   "hub": [
+    "Reise",
+    "Urlaub",
+    "Ausflug",
+    "Hotel"
+   ],
+   "boxes": [
+    {
+     "de": "Wohin?",
+     "en": "where to?",
+     "words": [
+      "Meer",
+      "Strand",
+      "Insel",
+      "Berg",
+      "Dorf",
+      "Landschaft",
+      "Ausland"
+     ],
+     "phrases": [
+      [
+       "Urlaub am Meer",
+       "a holiday by the sea"
+      ]
+     ]
+    },
+    {
+     "de": "Packen & Papiere",
+     "en": "packing",
+     "words": [
+      "packen",
+      "ein|packen",
+      "Koffer",
+      "Gepäck",
+      "Pass",
+      "Ausweis",
+      "Papiere"
+     ],
+     "phrases": [
+      [
+       "den Koffer packen",
+       "pack the suitcase"
+      ]
+     ]
+    },
+    {
+     "de": "Übernachten",
+     "en": "places to stay",
+     "words": [
+      "Rezeption",
+      "Einzelzimmer",
+      "Doppelzimmer",
+      "Jugendherberge",
+      "Zelt",
+      "übernachten",
+      "reservieren"
+     ],
+     "phrases": [
+      [
+       "ein Zimmer reservieren",
+       "book a room"
+      ]
+     ]
+    }
+   ],
+   "scene": [
+    [
+     "die Reise planen",
+     "plan"
+    ],
+    [
+     "das Hotel reservieren",
+     "book"
+    ],
+    [
+     "den Koffer packen",
+     "pack"
+    ],
+    [
+     "ab|fahren",
+     "set off"
+    ],
+    [
+     "übernachten",
+     "stay"
+    ]
+   ],
+   "pairs": [
+    [
+     "die Reise · der Urlaub · der Ausflug",
+     "a trip, journey · a holiday (time off) · a day trip, outing"
+    ],
+    [
+     "der Ausweis · der Pass · die Papiere",
+     "ID card · passport · your documents (plural; das Papier, singular, is just paper)"
+    ],
+    [
+     "packen ≈ ein|packen",
+     "den Koffer packen = pack the case; den Pass ein|packen = put it in"
+    ]
+   ]
+  },
+  {
+   "de": "Mit der Bahn unterwegs",
+   "en": "travelling by train and plane",
+   "hub": [
+    "Bahnhof",
+    "Zug",
+    "Fahrkarte"
+   ],
+   "boxes": [
+    {
+     "de": "Im Bahnhof",
+     "en": "in the station",
+     "words": [
+      "Bahnsteig",
+      "Gleis",
+      "Abfahrt",
+      "Ankunft",
+      "Verspätung",
+      "Auskunft",
+      "Ausgang"
+     ],
+     "phrases": [
+      [
+       "auf Gleis drei",
+       "on track three"
+      ]
+     ]
+    },
+    {
+     "de": "Ein-, um-, aussteigen",
+     "en": "",
+     "words": [
+      "ein|steigen",
+      "um|steigen",
+      "aus|steigen",
+      "ab|fahren",
+      "an|kommen",
+      "verpassen",
+      "zurück|fahren"
+     ],
+     "phrases": [
+      [
+       "einmal umsteigen",
+       "change once"
+      ]
+     ]
+    },
+    {
+     "de": "Bus & Flug",
+     "en": "bus and plane",
+     "words": [
+      "Haltestelle",
+      "Bus",
+      "U-Bahn",
+      "Flughafen",
+      "Flug",
+      "Flugzeug",
+      "fliegen"
+     ]
+    }
+   ],
+   "scene": [
+    [
+     "die Fahrkarte kaufen",
+     "buy a ticket"
+    ],
+    [
+     "zum Gleis",
+     "to the track"
+    ],
+    [
+     "ein|steigen",
+     "on"
+    ],
+    [
+     "um|steigen",
+     "change"
+    ],
+    [
+     "aus|steigen",
+     "off"
+    ]
+   ],
+   "pairs": [
+    [
+     "der Bahnsteig ≠ das Gleis",
+     "the platform you stand on vs. the numbered track the train runs on"
+    ],
+    [
+     "ein|steigen · um|steigen · aus|steigen",
+     "get on · change · get off: one verb, three prefixes (Perfekt with sein)"
+    ],
+    [
+     "der Flug ≠ das Flugzeug",
+     "the flight (the trip) vs. the aeroplane (the machine)"
+    ]
+   ]
+  },
+  {
+   "de": "In der Stadt",
+   "en": "sightseeing in town",
+   "hub": [
+    "Stadt",
+    "Sehenswürdigkeit",
+    "Stadtführung"
+   ],
+   "boxes": [
+    {
+     "de": "Was besichtigen?",
+     "en": "what to see",
+     "words": [
+      "besichtigen",
+      "Platz",
+      "Kirche",
+      "Turm",
+      "Museum",
+      "Zoo",
+      "Hauptstadt"
+     ]
+    },
+    {
+     "de": "Kunst & Kultur",
+     "en": "art and culture",
+     "words": [
+      "Kunst",
+      "Kultur",
+      "Künstler",
+      "malen",
+      "berühmt",
+      "Veranstaltung",
+      "statt|finden"
+     ],
+     "phrases": [
+      [
+       "Es findet heute statt.",
+       "it's on today"
+      ]
+     ]
+    },
+    {
+     "de": "Unterwegs",
+     "en": "out and about",
+     "words": [
+      "Karte@12",
+      "Ecke",
+      "gegenüber",
+      "Spaziergang",
+      "spazieren gehen",
+      "Postkarte"
+     ],
+     "phrases": [
+      [
+       "an der Ecke",
+       "on the corner"
+      ]
+     ]
+    }
+   ],
+   "pairs": [
+    [
+     "besichtigen ≠ besuchen",
+     "besichtigen = look round a place (a church, a flat); besuchen = visit a person, also a place"
+    ],
+    [
+     "einen Spaziergang machen = spazieren gehen",
+     "noun and verb for the same thing: go for a walk"
+    ],
+    [
+     "die Karte: map · card",
+     "here a map; in compounds a card or ticket: Postkarte, Fahrkarte, Kreditkarte, Speisekarte (menu)"
+    ]
+   ]
+  },
+  {
+   "de": "Das Wetter",
+   "en": "the weather and compass points",
+   "hub": [
+    "Wetter",
+    "Grad"
+   ],
+   "boxes": [
+    {
+     "de": "Es ist …",
+     "en": "it is …",
+     "words": [
+      "sonnig",
+      "bewölkt",
+      "windig",
+      "kalt",
+      "warm",
+      "heiß"
+     ],
+     "phrases": [
+      [
+       "zwanzig Grad",
+       "twenty degrees"
+      ]
+     ]
+    },
+    {
+     "de": "Am Himmel",
+     "en": "in the sky",
+     "words": [
+      "Wolke",
+      "Wind",
+      "Regen",
+      "regnen",
+      "Schnee",
+      "schneien (es schneit)",
+      "scheinen"
+     ],
+     "phrases": [
+      [
+       "Die Sonne scheint.",
+       "the sun is shining"
+      ]
+     ]
+    },
+    {
+     "de": "Himmelsrichtungen",
+     "en": "compass points",
+     "words": [
+      "Himmelsrichtung",
+      "Norden",
+      "Süden",
+      "Osten",
+      "Westen",
+      "liegen"
+     ],
+     "phrases": [
+      [
+       "Kiel liegt im Norden.",
+       "Kiel is in the north"
+      ]
+     ]
+    }
+   ],
+   "pairs": [
+    [
+     "der Regen → es regnet · der Schnee → es schneit",
+     "the noun takes der; the weather verb always goes with es"
+    ],
+    [
+     "im Norden · im Süden · im Osten · im Westen",
+     "always im (= in dem): München liegt im Süden"
+    ],
+    [
+     "kalt → warm → heiß",
+     "a scale: cold · warm · hot (heiß is much hotter than warm)"
+    ]
+   ]
+  }
+ ]
+}

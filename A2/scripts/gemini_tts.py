@@ -62,6 +62,28 @@ def spoken_text(german):
     return re.sub(r"\s+", " ", t).strip()
 
 
+def pcm_from_response(data, mime):
+    """Return (raw s16le mono PCM, sample rate). Gemini may send bare PCM ("audio/L16;rate=24000")
+    or a complete WAV file ("audio/wav") whose trailing metadata chunk (an AI-provenance label) must
+    NOT be decoded as sound — doing so put a click at the start and ~0.15 s of noise at the end of
+    every clip made before 2026-12-11."""
+    if data[:4] == b"RIFF" and data[8:12] == b"WAVE":
+        pos, rate, pcm = 12, 24000, None
+        while pos + 8 <= len(data):
+            cid, size = data[pos:pos + 4], int.from_bytes(data[pos + 4:pos + 8], "little")
+            body = data[pos + 8:pos + 8 + size]
+            if cid == b"fmt ":
+                rate = int.from_bytes(body[4:8], "little")
+                assert int.from_bytes(body[0:2], "little") == 1 and int.from_bytes(body[14:16], "little") == 16, "not 16-bit PCM"
+            elif cid == b"data":
+                pcm = body
+            pos += 8 + size + (size & 1)
+        assert pcm is not None, "WAV without data chunk"
+        return pcm, rate
+    m = re.search(r"rate=(\d+)", mime)
+    return data, int(m.group(1)) if m else 24000
+
+
 def synth(key, text):
     body = {"contents": [{"parts": [{"text": text}]}],
             "generationConfig": {"responseModalities": ["AUDIO"],
@@ -103,13 +125,13 @@ def main():
         if os.path.exists(dest) and os.path.getsize(dest) > 0:
             skipped += 1
             continue
-        pcm, mime, usage = synth(key, j["text"])
-        rate = re.search(r"rate=(\d+)", mime)
+        data, mime, usage = synth(key, j["text"])
+        pcm, rate = pcm_from_response(data, mime)
         with tempfile.NamedTemporaryFile(suffix=".pcm") as tmp:
             tmp.write(pcm)
             tmp.flush()
             subprocess.run(["ffmpeg", "-y", "-loglevel", "error", "-f", "s16le",
-                            "-ar", rate.group(1) if rate else "24000", "-ac", "1",
+                            "-ar", str(rate), "-ac", "1",
                             "-i", tmp.name, "-b:a", "64k", dest], check=True)
         out_tokens = usage.get("candidatesTokenCount", 0)
         tokens += out_tokens
