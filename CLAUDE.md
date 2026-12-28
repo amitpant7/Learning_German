@@ -378,6 +378,15 @@ Source: `B1/NWn_B1_Glossar_Englisch.pdf` (45 pp., copy-protected exactly like A2
 
 **Anki write session done 2026-12-09:** 24 decks created and diffed against the JSON `deck` fields → `create_notes.py` per chapter (0 failures) → storeMediaFile (1,063 unique files: 855 audio — some notes share a recording — + 208 images) → live verify: **927 notes / 1,799 cards**, tag search finds the same 1,799 (no orphans), 0 suspended, every referenced media file present → sync. Same session: the 4 A1 unsuspends, 24 live A1/A2 Katja clips swapped to Gemini (each read back), and the A2 image round 2 (see A2 section).
 
+## Website – de.amitpant.com.np (live 2026-12-28)
+
+Public site for friends: home, Anki deck pages (A1/A2/B1 downloads + live sample card), Hören (A2 portal at `/hoeren/a2/`, B1 soon), **Extra Materials** (`/study/`: level bar A1|A2|B1, then fold-out Vocabulary/Grammar/Listening/Speaking panels), How to Start. Source in `website/`, plain HTML/CSS/JS.
+- **Update:** `website/deploy.sh` (= `uv run website/build.py` + `wrangler pages deploy`). Cloudflare Pages project `deutsch` (internal address deutsch-cp1.pages.dev); `de` DNS record is a proxied CNAME to it. The old `de` record was a Tunnel route ("ws04", `1dc18085-…cfargotunnel.com`) that wasn't running.
+- Deck stats on the pages are read from the .apkg files at build time; decks are split into 20 MiB parts (Pages limit 25 MiB) and joined by `functions/download/[name].js`.
+- **A2 is published WITH Goethe_Examples on the website** (user's explicit decision, 2026-12-28) from the gitignored `Anki_Decks/backups/German_A2_Vocab_with_Goethe_2026-12-11.apkg` (scheduling/revlog stripped). Goethe text still never goes into git: the A2 sample card's Goethe field is filled at build time.
+- The Hören portal is built from `../Hoeren_Portal` (separate, not in this repo) and served openly with `X-Robots-Tag: noindex`.
+- Known: most deck audio is `.ogg`, which AnkiMobile (iPhone) may not play — untested.
+
 ## Next Steps
 - [x] Kapitel 11–12 Wortnetz word map — done 2026-07-14 (`word_maps/wortnetz_k11_12.html` → `Wortnetz_Kapitel11-12.pdf`), closes the ziehen-family and oben/unten threads the K8–10 map left open
 - [x] `common_mistakes.md` and `learning_mindset.md` — added 2026-07-14, both anchored to this deck's actual content rather than generic advice
