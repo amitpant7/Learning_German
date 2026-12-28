@@ -165,3 +165,25 @@ document.addEventListener('click', e => {
   e.preventDefault();
   askName(() => { location.href = a.href; }, 'One quick thing before you download 🙂');
 });
+
+// ---------- chapter charts: tooltip on hover, tap or keyboard focus
+for (const fig of document.querySelectorAll('figure.chart')) {
+  const tip = fig.querySelector('.chart-tip');
+  const show = bar => {
+    fig.querySelectorAll('.bar.on').forEach(b => b.classList.remove('on'));
+    if (!bar) { tip.hidden = true; return; }
+    bar.classList.add('on');
+    const [head, body] = bar.dataset.tip.split('|');
+    tip.replaceChildren(Object.assign(document.createElement('b'), { textContent: head }), body);
+    const r = bar.querySelector('.mark').getBoundingClientRect(), f = fig.getBoundingClientRect();
+    const x = Math.min(Math.max(r.left + r.width / 2 - f.left, 90), f.width - 90);
+    tip.style.left = x + 'px'; tip.style.top = (r.top - f.top) + 'px'; tip.hidden = false;
+  };
+  fig.querySelectorAll('.bar').forEach(bar => {
+    bar.addEventListener('pointerenter', () => show(bar));
+    bar.addEventListener('focus', () => show(bar));
+    bar.addEventListener('click', () => show(bar));
+  });
+  fig.addEventListener('pointerleave', e => { if (e.pointerType === 'mouse') show(null); });
+  fig.addEventListener('focusout', () => setTimeout(() => { if (!fig.contains(document.activeElement)) show(null); }));
+}

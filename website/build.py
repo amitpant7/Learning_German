@@ -229,6 +229,36 @@ def level_card(key, d, s, man, detailed=True):
 </div>"""
 
 
+def chapter_chart(key, d, s):
+    """Inline SVG bar chart: words per Kapitel. Values on tap/hover (site.js), the biggest bar labelled."""
+    ch = sorted(s["chapters"].items())
+    top = max(v["vocab"] for _, v in ch)
+    step = 25 if top <= 150 else 50
+    ymax = -(-top // step) * step
+    W, H, L, R, T, B = 640, 250, 36, 8, 22, 30
+    pw, ph = W - L - R, H - T - B
+    band = pw / len(ch)
+    bw = min(34, band * 0.62)
+    y = lambda v: T + ph - ph * v / ymax
+    out = [f'<svg class="chart-svg" viewBox="0 0 {W} {H}" role="img" aria-label="Words per chapter in the {d["level"]} deck">']
+    for g in range(0, ymax + 1, step):          # recessive grid + y labels
+        out.append(f'<line x1="{L}" x2="{W - R}" y1="{y(g):.1f}" y2="{y(g):.1f}" class="grid{" base" if g == 0 else ""}"/>'
+                   f'<text x="{L - 6}" y="{y(g) + 4:.1f}" class="ylab">{g}</text>')
+    for i, (k, v) in enumerate(ch):
+        cx = L + band * i + band / 2
+        x0, x1, yt, yb, r = cx - bw / 2, cx + bw / 2, y(v["vocab"]), y(0), 4
+        tip = esc(f'Kapitel {k} · {d["themes"][k - 1]}|{v["vocab"]} words · {v["grammar"]} grammar cards')
+        out.append(f'<g class="bar" tabindex="0" data-tip="{tip}">'
+                   f'<rect x="{cx - band / 2:.1f}" y="{T}" width="{band:.1f}" height="{ph}" class="hit"/>'
+                   f'<path d="M{x0:.1f},{yb:.1f} V{yt + r:.1f} Q{x0:.1f},{yt:.1f} {x0 + r:.1f},{yt:.1f} H{x1 - r:.1f} Q{x1:.1f},{yt:.1f} {x1:.1f},{yt + r:.1f} V{yb:.1f} Z" class="mark"/>'
+                   + (f'<text x="{cx:.1f}" y="{yt - 7:.1f}" class="vlab">{v["vocab"]}</text>' if v["vocab"] == top else '')
+                   + f'<text x="{cx:.1f}" y="{H - 10}" class="xlab">{k}</text></g>')
+    out.append('</svg>')
+    return (f'<figure class="chart level {key}"><figcaption><b>Words per chapter</b>'
+            f'<span class="muted small"> · tap a bar for details</span></figcaption>{"".join(out)}'
+            f'<div class="chart-tip" hidden></div><div class="muted small" style="text-align:center">Kapitel</div></figure>')
+
+
 def deck_page(key, d, s, man):
     total_audio = round(100 * s["audio"] / max(1, s["vocab"]))
     stats = [(f"{s['vocab']:,}", "words"), (str(s["grammar"]), "grammar cards"), (f"{s['cards']:,}", "cards in total"),
@@ -282,6 +312,7 @@ def deck_page(key, d, s, man):
 <section class="section">
   <div class="wrap">
     <div class="section-head"><h2>The 12 chapters</h2><p>Each Kapitel is its own sub-deck, in the same order as the book. Study the main deck and new cards arrive chapter by chapter.</p></div>
+    {chapter_chart(key, d, s)}
     <div class="table-wrap"><table><thead><tr><th class="num">Kapitel</th><th>Theme</th><th class="num">Words</th><th class="num">Grammar</th></tr></thead><tbody>{rows}</tbody></table></div>
   </div>
 </section>
@@ -302,7 +333,7 @@ def thumb(pdf, out):
                     "-singlefile", str(pdf), str(out.with_suffix(""))], check=True)
 
 
-def study_pages(a2_tests):
+def study_pages(tests):
     files, thumbs = DIST / "study" / "files", DIST / "study" / "thumbs"
     files.mkdir(parents=True)
     thumbs.mkdir()
@@ -347,18 +378,21 @@ def study_pages(a2_tests):
 
     prompt = (ROOT / "A1/learn-german.md").read_text()
     meta, body = src_page("study.html")
-    page(meta["path"], meta["title"], fill(body, sheets="".join(sheets), dialogues="".join(dialogs), n_dialogues=len(dialogs), a2_tests=a2_tests,
+    page(meta["path"], meta["title"], fill(body, sheets="".join(sheets), dialogues="".join(dialogs), n_dialogues=len(dialogs), a2_tests=tests["a2"], b1_tests=tests["b1"],
                                            prompt=esc(prompt), tree=tree.name), desc=meta["desc"])
 
 
 # ---------------------------------------------------------------- Hören portal
 def hoeren():
-    subprocess.run([sys.executable, str(PORTAL / "tools/build_site.py")], check=True)
-    shutil.copytree(PORTAL / "site", DIST / "hoeren" / "a2")
+    """Build the portal for A2 (site/) and B1 (site_b1/) and copy both in. Returns {level: number of tests}."""
+    counts = {}
+    for level, folder in (("a2", "site"), ("b1", "site_b1")):
+        subprocess.run([sys.executable, str(PORTAL / "tools/build_site.py"), "--level", level], check=True)
+        shutil.copytree(PORTAL / folder, DIST / "hoeren" / level)
+        counts[level] = len(json.loads((DIST / "hoeren" / level / "data/state.json").read_text())["tests"])
     meta, body = src_page("hoeren.html")
-    tests = json.loads((DIST / "hoeren/a2/data/state.json").read_text())["tests"]
-    page(meta["path"], meta["title"], fill(body, a2_tests=len(tests)), desc=meta["desc"])
-    return len(tests)
+    page(meta["path"], meta["title"], fill(body, a2_tests=counts["a2"], b1_tests=counts["b1"]), desc=meta["desc"])
+    return counts
 
 
 # ---------------------------------------------------------------- main
@@ -387,8 +421,7 @@ def main():
         page(meta["path"], meta["title"], fill(body, level_cards=cards, **totals), desc=meta.get("desc", ""))
     for key, d in DECKS.items():
         deck_page(key, d, stats[key], manifest[d["name"]])
-    a2_tests = hoeren()
-    study_pages(a2_tests)
+    study_pages(hoeren())
     page("/404.html", "Page not found", '<section class="section"><div class="wrap center"><h1>Page not found</h1><p class="muted">This page doesn’t exist (any more).</p><a class="btn primary" href="/">Go to the start page</a></div></section>')
     n = sum(1 for p in DIST.rglob("*") if p.is_file())
     size = sum(p.stat().st_size for p in DIST.rglob("*") if p.is_file())

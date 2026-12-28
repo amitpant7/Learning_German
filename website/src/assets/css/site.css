@@ -231,3 +231,21 @@ dialog.ask-name::backdrop { background: rgba(10, 14, 22, .45); }
 dialog.ask-name h3 { margin-bottom: 16px; }
 dialog.ask-name label { font-weight: 600; font-size: .95rem; }
 dialog.ask-name input { width: 100%; font: inherit; padding: 12px 14px; border-radius: 10px; border: 1px solid var(--line); background: var(--bg); color: var(--ink); margin: 6px 0 16px; }
+
+/* ---------- chapter chart (deck pages) ---------- */
+.chart { position: relative; margin: 0 0 20px; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 16px 16px 10px; }
+.chart figcaption { margin-bottom: 6px; }
+.chart-svg { width: 100%; height: auto; display: block; overflow: visible; }
+.chart .grid { stroke: var(--line); stroke-width: 1; }
+.chart .grid.base { stroke: var(--muted); stroke-opacity: .5; }
+.chart .ylab, .chart .xlab { fill: var(--muted); font-size: 12px; }
+.chart .ylab { text-anchor: end; }
+.chart .xlab, .chart .vlab { text-anchor: middle; }
+.chart .vlab { fill: var(--ink); font-size: 12px; font-weight: 700; }
+.chart .mark { fill: var(--c); }
+.chart .hit { fill: transparent; }
+.chart .bar { cursor: pointer; outline: none; }
+.chart .bar:hover .mark, .chart .bar:focus .mark, .chart .bar.on .mark { fill: color-mix(in srgb, var(--c) 78%, var(--ink)); }
+.chart .bar:focus-visible .hit { stroke: var(--accent); stroke-width: 2; }
+.chart-tip { position: absolute; pointer-events: none; background: var(--ink); color: var(--bg); border-radius: 8px; padding: 7px 10px; font-size: .85rem; line-height: 1.35; white-space: nowrap; transform: translate(-50%, calc(-100% - 10px)); box-shadow: var(--shadow); z-index: 3; }
+.chart-tip b { display: block; }
