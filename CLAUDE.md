@@ -385,7 +385,8 @@ Public site for friends: home, Anki deck pages (A1/A2/B1 downloads + live sample
 - Deck stats on the pages are read from the .apkg files at build time; decks are split into 20 MiB parts (Pages limit 25 MiB) and joined by `functions/download/[name].js`.
 - **A2 is published WITH Goethe_Examples on the website** (user's explicit decision, 2026-12-28) from the gitignored `Anki_Decks/backups/German_A2_Vocab_with_Goethe_2026-12-11.apkg` (scheduling/revlog stripped). Goethe text still never goes into git: the A2 sample card's Goethe field is filled at build time.
 - The Hören portal is built from `../Hoeren_Portal` (separate, not in this repo) and served openly with `X-Robots-Tag: noindex`.
-- Known: most deck audio is `.ogg`, which AnkiMobile (iPhone) may not play — untested.
+- **Who uses it (2026-12-28):** the first Download click asks for a name ("One quick thing before you download 🙂"); the hosted Hören portal requires a full name on open. The name is stored in the browser (localStorage `deutsch.visitor.v1` + cookies `dv_id`/`dv_name`, shared by site and portal) and logged to Cloudflare D1 `deutsch` (binding `DB`, `website/wrangler.toml`, tables in `website/schema.sql`): visitors, portal visits, submitted tests with score, downloads (the download function reads the cookies). `/api/progress?name=` lets the portal show tests done on another device under the same name. Private overview: **/admin** (Basic Auth, any user name; password = Pages secret `ADMIN_PASSWORD`, local copy in `~/.config/deutsch-site/admin_password` — never in git or chat). A new secret only takes effect after a redeploy.
+- Known: most deck audio is `.ogg`, which AnkiMobile (iPhone) may not play — untested; the user chose to leave it.
 
 ## Next Steps
 - [x] Kapitel 11–12 Wortnetz word map — done 2026-07-14 (`word_maps/wortnetz_k11_12.html` → `Wortnetz_Kapitel11-12.pdf`), closes the ziehen-family and oben/unten threads the K8–10 map left open

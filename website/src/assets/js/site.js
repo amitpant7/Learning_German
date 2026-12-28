@@ -111,3 +111,57 @@ function sampleCard(el, data) {
   });
   draw();
 }
+
+// ---------- who's downloading: ask for a name once (shared with the Hören portal), then remember it
+const VISITOR_KEY = 'deutsch.visitor.v1';
+function getVisitor() {
+  try { const v = JSON.parse(localStorage.getItem(VISITOR_KEY) || 'null'); if (v?.id && v?.name) return v; } catch {}
+  const c = Object.fromEntries(document.cookie.split('; ').filter(Boolean).map(p => { const i = p.indexOf('='); return [p.slice(0, i), decodeURIComponent(p.slice(i + 1))]; }));
+  return c.dv_id && c.dv_name ? { id: c.dv_id, name: c.dv_name } : null;
+}
+function saveVisitor(v) {
+  try { localStorage.setItem(VISITOR_KEY, JSON.stringify(v)); } catch {}
+  const opts = `; path=/; max-age=31536000; SameSite=Lax${location.protocol === 'https:' ? '; Secure' : ''}`;
+  document.cookie = 'dv_id=' + encodeURIComponent(v.id) + opts;
+  document.cookie = 'dv_name=' + encodeURIComponent(v.name) + opts;
+}
+function askName(onDone, title) {
+  const dlg = document.createElement('dialog');
+  dlg.className = 'ask-name';
+  dlg.innerHTML = `<form method="dialog">
+    <h3></h3>
+    <input name="n" required minlength="2" maxlength="40" autocomplete="name" placeholder="Your Name" aria-label="Your Name">
+    <div class="btn-row"><button class="btn primary" value="ok">Download</button><button class="btn" value="cancel" formnovalidate>Cancel</button></div></form>`;
+  dlg.querySelector('h3').textContent = title;
+  dlg.addEventListener('close', () => {
+    const name = dlg.querySelector('input').value.trim();
+    dlg.remove();
+    if (dlg.returnValue === 'ok' && name.length >= 2) {
+      const v = { id: crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random().toString(36).slice(2), name };
+      saveVisitor(v);
+      fetch('/api/visit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...v, page: 'download' }) }).catch(() => {});
+      onDone();
+    }
+  });
+  document.body.append(dlg);
+  dlg.addEventListener('close', () => {
+    const name = dlg.querySelector('input').value.trim();
+    dlg.remove();
+    if (dlg.returnValue === 'ok' && name.length >= 2) {
+      const v = { id: crypto.randomUUID ? crypto.randomUUID() : String(Date.now()) + Math.random().toString(36).slice(2), name };
+      saveVisitor(v);
+      fetch('/api/visit', { method: 'POST', headers: { 'Content-Type': 'application/json' }, body: JSON.stringify({ ...v, page: 'download' }) }).catch(() => {});
+      onDone();
+    }
+  });
+  dlg.showModal();
+  dlg.querySelector('input').focus();
+}
+document.addEventListener('click', e => {
+  const a = e.target.closest('a[href^="/download/"]');
+  if (!a || e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey) return;
+  const v = getVisitor();
+  if (v) { saveVisitor(v); return; }          // refresh the cookies, then the normal download goes ahead
+  e.preventDefault();
+  askName(() => { location.href = a.href; }, 'One quick thing before you download 🙂');
+});

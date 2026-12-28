@@ -1,0 +1,11 @@
+# Cloudflare Pages config for de.amitpant.com.np (read by `wrangler pages deploy` / `pages dev`)
+name = "deutsch"
+pages_build_output_dir = "./dist"
+compatibility_date = "2025-12-01"
+
+# Who uses the site: names (asked once, stored in the visitor's browser), finished Hören tests, deck downloads.
+# Schema: schema.sql. Private view: /admin (password = Pages secret ADMIN_PASSWORD).
+[[d1_databases]]
+binding = "DB"
+database_name = "deutsch"
+database_id = "1436c5e0-69fc-4895-89fc-bb769d8e8869"
